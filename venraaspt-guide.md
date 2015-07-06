@@ -1,8 +1,6 @@
 # Include  venraaspt javascript
 <pre><code>
 (function() {
-  
-  
   var myVenraasLogs = function() {
     venraas.init_uuid();
     // Here callback, do venraas log here
@@ -14,7 +12,7 @@ var venraas_script = document.createElement('script');
 venraas_script.type = 'text/javascript'; 
 venraas_script.src = 
   ('https:' == document.location.protocol ? 'https://' : 'http://') + 
-  'libs.venraas.tw/js/venraaspt-1.1.js';
+  'libs.venraas.tw/js/1.0/venraaspt-min.js';
 venraas_script.async = true;
 venraas_script.onreadystatechange = myVenraasLogs;
 venraas_script.onload = myVenraasLogs;
