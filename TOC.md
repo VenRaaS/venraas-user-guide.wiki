@@ -1,2 +1,2 @@
 ### Data Injestion
-#### Batch Data Upload
+#### [Batch Data Upload](#batch-data-upload)
