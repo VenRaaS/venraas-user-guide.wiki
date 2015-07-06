@@ -48,11 +48,8 @@ Var myVenraasCode = function(){
 #####init_uuid()
 Creates a 3rd party cookie **UUID** under the domain of **venraas.tw**.
 
-In order to access 3rd party cookie from your domain, this method creates an invisible iframe as a child of page's <body>.
+In order to access 3rd party cookie from your domain, this method creates an invisible iframe and appends as a child of your page <body>.
 
-創立訪客的 venraas uuid 於 Domain ‘.venraas.tw’ 中。函式預設會再
-<body> 的 DOM childs append 一個隱形(style="display: none;")的 iframe
-以保證第三方 venraas.tw Cookie 可以在您的網域中被運用。
 
 
 # API Definition:
