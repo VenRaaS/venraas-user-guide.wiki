@@ -21,7 +21,7 @@
 
 the package folder struct shows as below:
 
-<img src="https://drive.google.com/uc?id=0B78KhWqVkVmtR3RidGNfVFJLM00" width="500">
+<img src="https://drive.google.com/uc?id=0B78KhWqVkVmtR3RidGNfVFJLM00" width="400">
 
 #### import public key
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
