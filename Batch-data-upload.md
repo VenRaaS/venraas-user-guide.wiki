@@ -33,4 +33,3 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 
 `source upload.sh`
 
-### User Behavior Logging - Page Tagging
