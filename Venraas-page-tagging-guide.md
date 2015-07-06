@@ -5,7 +5,7 @@
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
     * [tracking()](#tracking)
-    * [ecTransaction()](#ecTransaction)
+    * [ecTransaction()](#ectransaction)
 
 * [Glossary of terms](#glossary-of-terms)
 
