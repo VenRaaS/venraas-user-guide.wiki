@@ -4,7 +4,7 @@
 * [Installation](#installation)
  * [Unpack package](#unpack-package)
  * [Import public key](#import-public-key)
-* [Preparation of upload data](#preparation-of-uploading-data)
+* [Preparation of uploading data](#preparation-of-uploading-data)
 * [Upload with single command](#upload-with-single-command)
 * [Appendix](#appendix)
  * [Data column definition](#data-column-definition)
