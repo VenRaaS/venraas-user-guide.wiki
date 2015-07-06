@@ -36,7 +36,7 @@ The main object `venraas` provides APIs for weblog tracking.
 
 It also provides UUID cookie setup, and is able to create one or multiple tracking and transaction (ecTransaction) logs on a single page.
 
-All programming code should be placed as below.
+All APIs invocation should be placed as below.
 ```
 Var myVenraasCode = function(){
 //-- invokes venraas's api
