@@ -1,6 +1,8 @@
 ### TOC
 * [Overview](#Overview)
 * [Include venraaspt javascript](#include-venraaspt-javascript)
+* [Venraas object](#venraas object)
+ * Medthods
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
