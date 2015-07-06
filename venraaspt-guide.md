@@ -1,11 +1,3 @@
-### TOC
-* [Overview](#Overview)
-* [Include venraaspt javascript](#include-venraaspt-javascript)
-* [Glossary of terms](#glossary-of-terms)
-
-### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtX2tQMWo5b05NOEE)
-
 ### Include venraaspt javascript
 ```
 (function() {
