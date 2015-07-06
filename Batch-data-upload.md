@@ -19,7 +19,7 @@
 #### unpack package
 `tar -xvf batch_data_up_down.tar`
 
-the package folder struct shows as below:
+the package folder struct should show as below:
 
 <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtR3RidGNfVFJLM00" width="400">
 
