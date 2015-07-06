@@ -1,11 +1,12 @@
 ### TOC
 * [Prerequisite](#prerequisite)
 * [Installation](#installation)
- * [unpack package](#unpack-package)
- * [import public key](#import-public-key)
+ * [Unpack package](#unpack-package)
+ * [Import public key](#import-public-key)
 * [Upload data preparation](#upload-data-preparation)
 * [Upload with single command](#upload-with-single-command)
 * [Appendix](#appendix)
+ * [Data column definition](#data-column-definition)
 
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmteGpxU2FTRjFEYTQ)
@@ -18,14 +19,14 @@
 * python 2.6+
 
 ### Installation
-#### unpack package
+#### Unpack package
 `tar -xvf batch_data_up_down.tar`
 
 the package folder struct should show as below:
 
 <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtR3RidGNfVFJLM00" width="400">
 
-#### import public key
+#### Import public key
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
 
 `gpg --import venkey.pub`
@@ -54,7 +55,7 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 ---
 ### Appendix
 #### Data column definition
-##### Goods.tsv #####
+##### Goods.tsv
 Column name | Description
 --- | ---
 GID | 商品碼(考量到物品可能會上下架, 編碼要確認不可與過去重複)
@@ -72,7 +73,7 @@ BARCODE_UPC | barcode UPC ([https://en.wikipedia.org/wiki/Universal_Product_Code
 FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
 
-##### Category.tsv #####
+##### Category.tsv
 Column name | Description
 --- | ---
 CATEGORY_NAME | 分類名稱
@@ -81,7 +82,7 @@ P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係)
 LE | [正整數值] 1, 2, 3, 4.....此分類所屬階層，Explain：1=大/2=中/3=小/…細分類
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
 
-##### GoodsCateCode.tsv #####
+##### GoodsCateCode.tsv
 Column name | Description
 --- | ---
 GID | 商品代碼
@@ -92,3 +93,33 @@ DISPLAY_START_DATE | 商品於分類上架時間(時間格式yyyy-MM-dd hh:mm:ss
 DISPLAY_END_DATE | 商品於分類下架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
 
+##### Orderlist.tsv
+Column name | Description
+--- | ---
+UID | 客編
+ORDER_NO | 訂單編號
+SEQ | [正整數值] 訂單中物品被給予的順序號, EX: 1, 2, 3, …
+ORDER_DATE | 訂單日期時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+GID | 商品碼
+CURRENCY | ISO 4217貨幣代碼, EX: TWD
+SALE_PRICE | [數值] 物品單價
+FINAL_PRICE | [數值] 最後結帳物品單價
+QTY | [數值] 數量
+FINAL_AMT | [數值] 小計 (AMOUNT)
+PROMO_ID | 活動(促銷/行銷)代碼
+DC_PRICE | [數值] 折價金額
+DELIVERY_TYPE | 配送方式
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+
+
+
+##### Customer.tsv
+Column name | Description
+--- | ---
+UID | 客編
+GENDER | M, F 性別 (Explain: M=男 ;F=女)
+B_DATE | 出生年-月-日(時間格式yyyy-MM-dd)
+COUNTRY | ISO 3166-1 標準國家代碼, EX: TW
+AREA_1 | 居住地縣市區域1, ex. 新竹縣
+AREA_2 | 居住地縣市區域2, ex. 竹東鎮
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
