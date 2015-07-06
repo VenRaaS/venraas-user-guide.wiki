@@ -6,6 +6,7 @@
     * [init_uuid()](#init_uuid)
     * [tracking()](#tracking)
 
+
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
@@ -50,21 +51,22 @@ Var myVenraasCode = function(){
 ##### init_uuid()
 Creates a 3rd party cookie **UUID** under the domain of **venraas.tw**.
 
-In order to access 3rd party cookie from your domain, this method creates an invisible iframe and appends as a child of your page <body>.
+In order to access 3rd party cookie from your domain, this method creates an invisible <iframe> and appends as a child of your page <body>.
 
-##### tracking()
-
-
-
-**Example**
+*Example*
 ```
 // default, append to <body>
 venraas.init_uuid();
 
 // or append to the object which is specified by id, e.g. append to <footer id=’web_footer’>
 venraas.init_uuid(’web_footer’);
-
 ```
+
+##### tracking()
+Creates user behavior log and sends to venraas log api service.
+
+
+
 
 
 # API Definition:
