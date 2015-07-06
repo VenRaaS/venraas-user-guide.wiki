@@ -45,7 +45,7 @@ Goods.tsv | goods detail  |
 Category.tsv | category structure |
 GoodsCateCode.tsv | the mapping table of goods and its category |
 OderList_${yyyyMMdd}.tsv | order information |
-Customer.tsv | consumer information | optional
+[Customer.tsv](#customer.tsv) | consumer information | optional
 
 ### Upload with single command
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
@@ -110,8 +110,6 @@ PROMO_ID | 活動(促銷/行銷)代碼
 DC_PRICE | [數值] 折價金額
 DELIVERY_TYPE | 配送方式
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
-
-
 
 ##### Customer.tsv
 Column name | Description
