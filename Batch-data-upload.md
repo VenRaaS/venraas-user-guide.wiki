@@ -33,7 +33,7 @@ the package folder structure shows as below:
 the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
 
 ### Preparation of uploading data 
-#### File format description
+#### Files and format description
 There're 4 required and 1 optional table files to be prepared before you execute upload script.
 * column delimiter: `TAB`
 * file extension: .tsv
