@@ -3,7 +3,7 @@
 * [Installation](#installation)
  * [Unpack package](#unpack-package)
  * [Import public key](#import-public-key)
-* [Preparation of upload data](#preparation-of-upload-data)
+* [Preparation of upload data](#preparation-of-uploading-data)
 * [Upload with single command](#upload-with-single-command)
 * [Appendix](#appendix)
  * [Data column definition](#data-column-definition)
@@ -31,7 +31,7 @@ the package folder structure shows as below:
 
 the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
 
-### Preparation of upload data 
+### Preparation of uploading data 
 #### File format description
 There're 4 required and 1 optional table files to be prepared before you execute upload script.
 * column delimiter: `TAB`
