@@ -1,8 +1,8 @@
 ### TOC
 * [Overview](#Overview)
 * [Include venraaspt javascript](#include-venraaspt-javascript)
-* [Venraas object](#venraas object)
- * Medthods
+* [Venraas object](#venraas-object)
+ * [Methods](#methods)
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
@@ -31,7 +31,7 @@
 })();
 ```
 
-### venraas object
+### Venraas object
 The main object `venraas` provides APIs for weblog tracking.
 
 It also provides UUID cookie setup, and is able to create one or multiple tracking and transaction (ecTransaction) logs on a single page.
@@ -43,6 +43,7 @@ Var myVenraasCode = function(){
 };
 ```
 
+####Methods
 
 
 # API Definition:
