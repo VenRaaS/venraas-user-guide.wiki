@@ -36,11 +36,6 @@ the instruction should be executed under the the path of `$CompanyName/batch_dat
 ### Preparation of uploading data 
 #### Files and format description
 There're 4 required and 1 optional table files to be prepared before you execute upload script.
-* column delimiter: `TAB`
-* file extension: .tsv
-* file encoding: UTF-8
-* fewline character: `LF` (0Ah - ASCII)
-* column definition: check [data column definition](#data-column-definition) under Appendix session below
 
 Filename | Description | Comments
 --- | --- | ---
@@ -49,6 +44,14 @@ Filename | Description | Comments
 [GoodsCateCode.tsv](#goodscatecodetsv) | the mapping table of goods and its category |
 [OrderList_${yyyyMMdd}.tsv](#orderlisttsv) | order information |
 [Customer.tsv](#customertsv) | consumer information | optional
+
+* column definition: check [data column definition](#data-column-definition) under Appendix session below
+
+All files should follows the format below:
+* column delimiter: `TAB`
+* file extension: .tsv
+* file encoding: UTF-8
+* fewline character: `LF` (0Ah - ASCII)
 
 ### Upload with single command
 `source upload.sh`
