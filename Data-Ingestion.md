@@ -14,7 +14,9 @@
 
 #### Installation
 ##### Unpack package
-`tar -xvf batch_data_up_down.tar`c
+`tar -xvf batch_data_up_down.tar`
+
+<img src="https://drive.google.com/uc?id=0B78KhWqVkVmtR3RidGNfVFJLM00" width="500">
 
 ##### Import public key
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
