@@ -9,6 +9,7 @@
 * CentOS 6.6 or Ubuntu 14.04
 * bash shell
 * java runtime 1.7+
+* python 2.6+
 
 #### Installation
 ##### Unpack package
