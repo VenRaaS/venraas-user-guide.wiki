@@ -3,6 +3,7 @@
 * [Include venraaspt javascript](#include-venraaspt-javascript)
 * [Venraas object](#venraas-object)
  * [Methods](#methods)
+  * [init_uuid()](#init_uuid())
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
@@ -45,6 +46,11 @@ Var myVenraasCode = function(){
 
 ####Methods
 #####init_uuid()
+說明: 允許 venraaspt 在訪客瀏覽器端處於未禁用第三方 Cookie 狀態下，
+創立訪客的 venraas uuid 於 Domain ‘.venraas.tw’ 中。函式預設會再
+<body> 的 DOM childs append 一個隱形(style="display: none;")的 iframe
+以保證第三方 venraas.tw Cookie 可以在您的網域中被運用。
+
 
 # API Definition:
 ## Initial Option: If you allow third party cookie to setting a small uuid string in client side from venraas service, then you can initial uuid in your portal page, like this:
