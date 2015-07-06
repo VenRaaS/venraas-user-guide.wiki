@@ -1,13 +1,7 @@
 ### TOC
 * [Overview](#Overview)
 * [Include venraaspt javascript](#include-venraaspt-javascript)
-* [Installation](#installation)
- * [Unpack package](#unpack-package)
- * [Import public key](#import-public-key)
-* [Preparation of upload data](#preparation-of-uploading-data)
-* [Upload with single command](#upload-with-single-command)
-* [Appendix](#appendix)
- * [Data column definition](#data-column-definition)
+* [Glossary of terms](#glossary-of-terms)
 
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtX2tQMWo5b05NOEE)
@@ -303,3 +297,6 @@ venraas.ecTransaction('orderload|add_item',{
 ```
 venraas.tracking('orderload|send');
 ```
+
+
+### Glossary of terms
