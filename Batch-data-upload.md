@@ -41,11 +41,11 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 
 Filename | Description | Comments
 --- | --- | ---
-Goods.tsv | goods detail  |
-Category.tsv | category structure |
-GoodsCateCode.tsv | the mapping table of goods and its category |
-OderList_${yyyyMMdd}.tsv | order information |
-[Customer.tsv](#customer.tsv) | consumer information | optional
+[Goods.tsv](#goodstsv) | goods detail  |
+[Category.tsv](#categorytsv) | category structure |
+[GoodsCateCode.tsv](#goodscatecodetsv) | the mapping table of goods and its category |
+[OrderList_${yyyyMMdd}.tsv](#orderlisttsv) | order information |
+[Customer.tsv](#customertsv) | consumer information | optional
 
 ### Upload with single command
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
