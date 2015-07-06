@@ -3,6 +3,7 @@
 * [Installation](#installation)
  * [unpack package](#unpack-package)
  * [import public key](#import-public-key)
+* [Upload data preparation](#upload-data-preparation)
 * [Upload with single command](#upload-with-single-command)
 
 ### Overview
