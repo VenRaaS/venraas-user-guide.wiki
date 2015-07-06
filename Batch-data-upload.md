@@ -30,10 +30,19 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 `gpg --import venkey.pub`
 
 ### Upload data preparation
+#### file format description
 * column delimiter: `TAB`
 * file extension: .tsv
 * file encoding: UTF-8
 * fewline character: `LF` (0Ah - ASCII)
+
+Filename | Description | Comments
+--- | --- | ---
+Goods.tsv | goods detail  |
+Category.tsv | category structure |
+GoodsCateCode.tsv | the mapping table of goods and its category |
+OderList_${yyyyMMdd}.tsv | order information |
+Customer.tsv | consumer information | optional
 
 ### Upload with single command
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
