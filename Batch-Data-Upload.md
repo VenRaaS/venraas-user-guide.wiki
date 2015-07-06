@@ -8,8 +8,7 @@
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmteGpxU2FTRjFEYTQ)
 
-### Batch Data Upload
-#### Prerequisite
+### Prerequisite
 * CentOS 6.6 or Ubuntu 14.04 with at least 3GB main memory
 * bash shell
 * gpg 2.0.14+
