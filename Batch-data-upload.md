@@ -3,7 +3,7 @@
 * [Installation](#installation)
  * [Unpack package](#unpack-package)
  * [Import public key](#import-public-key)
-* [Upload data preparation](#upload-data-preparation)
+* [Preparation of upload data](#preparation-of-upload-data)
 * [Upload with single command](#upload-with-single-command)
 * [Appendix](#appendix)
  * [Data column definition](#data-column-definition)
@@ -31,7 +31,7 @@ the package folder structure shows as below:
 
 the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
 
-### Upload data preparation
+### Preparation of upload data 
 #### File format description
 There're 4 required and 1 optional table files to be prepared before you execute upload script.
 * column delimiter: `TAB`
@@ -49,9 +49,9 @@ Filename | Description | Comments
 [Customer.tsv](#customertsv) | consumer information | optional
 
 ### Upload with single command
-execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
-
 `source upload.sh`
+
+the instruction should be executed under the the path of `$CompanyName/batch_data_upload
 
 ---
 ### Appendix
