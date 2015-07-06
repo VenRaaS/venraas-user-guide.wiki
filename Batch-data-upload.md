@@ -30,11 +30,12 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 `gpg --import venkey.pub`
 
 ### Upload data preparation
-#### file format description
+#### File format description
 * column delimiter: `TAB`
 * file extension: .tsv
 * file encoding: UTF-8
 * fewline character: `LF` (0Ah - ASCII)
+* column definition: check [Column definition](#column-definition) session below
 
 Filename | Description | Comments
 --- | --- | ---
@@ -50,4 +51,4 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 `source upload.sh`
 
 
-###
+#### Column definition
