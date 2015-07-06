@@ -33,6 +33,7 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 
 ### Upload data preparation
 #### File format description
+There're 4 required and 1 optional table files to be prepared before you execute upload script.
 * column delimiter: `TAB`
 * file extension: .tsv
 * file encoding: UTF-8
