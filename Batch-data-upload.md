@@ -28,6 +28,8 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 
 `gpg --import venkey.pub`
 
+### Upload data preparation
+
 ### Upload with single command
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
 
