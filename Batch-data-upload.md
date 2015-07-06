@@ -5,6 +5,7 @@
  * [Unpack package](#unpack-package)
  * [Import public key](#import-public-key)
 * [Preparation of uploading data](#preparation-of-uploading-data)
+ * [File format description](#file-format-description)
 * [Upload with single command](#upload-with-single-command)
 * [Appendix](#appendix)
  * [Data column definition](#data-column-definition)
