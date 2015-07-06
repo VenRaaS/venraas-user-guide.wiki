@@ -35,7 +35,7 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 * file extension: .tsv
 * file encoding: UTF-8
 * fewline character: `LF` (0Ah - ASCII)
-* column definition: check [Column definition](#column-definition) session below
+* column definition: check [Column definition](#column-definition) under Appendix session below
 
 Filename | Description | Comments
 --- | --- | ---
@@ -51,4 +51,5 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 `source upload.sh`
 
 ---
+### Appendix
 #### Column definition
