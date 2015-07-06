@@ -50,6 +50,15 @@ Creates a 3rd party cookie **UUID** under the domain of **venraas.tw**.
 
 In order to access 3rd party cookie from your domain, this method creates an invisible iframe and appends as a child of your page <body>.
 
+**Example**
+```
+// default, append to <body>
+venraas.init_uuid();
+
+// or append to the object which is specified by id, e.g. append to <footer id=’web_footer’>
+venraas.init_uuid(’web_footer’);
+
+```
 
 
 # API Definition:
