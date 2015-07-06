@@ -13,7 +13,7 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtX2tQMWo5b05NOEE)
 
 ### Include venraaspt javascript
-<pre><code>
+```
 (function() {
   var myVenraasLogs = function() {
     venraas.init_uuid();
@@ -34,7 +34,7 @@ venraas_script.onload = myVenraasLogs;
 var head = document.getElementsByTagName('head')[0];
 head.appendChild(venraas_script);
  })();
-</code></pre>
+```
 
 # API Definition:
 ## Initial Option: If you allow third party cookie to setting a small uuid string in client side from venraas service, then you can initial uuid in your portal page, like this:
