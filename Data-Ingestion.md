@@ -9,4 +9,5 @@
 * CentOS 6.6 or Ubuntu 14.04
 * bash shell
 * java runtime 1.7+
+
 ### User Behavior Logging - Page Tagging
