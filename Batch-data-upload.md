@@ -9,7 +9,7 @@
  * [Data column definition](#data-column-definition)
 
 ### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmteGpxU2FTRjFEYTQ)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtdF9BSU1tLVQ4U2M)
 
 ### Prerequisite
 * CentOS 6.6 or Ubuntu 14.04 with at least 3GB main memory
@@ -22,14 +22,14 @@
 #### Unpack package
 `tar -xvf batch_data_up_down.tar`
 
-the package folder struct should show as below:
+the package folder structure shows as below:
 
 <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtR3RidGNfVFJLM00" width="400">
 
 #### Import public key
-execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
-
 `gpg --import venkey.pub`
+
+the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
 
 ### Upload data preparation
 #### File format description
