@@ -2,8 +2,8 @@
 * [Overview](#Overview)
 * [Include venraaspt javascript](#include-venraaspt-javascript)
 * [Venraas object](#venraas-object)
- * [Methods](#methods)
-  * [init_uuid()](#init_uuid())
+  * [Methods](#methods)
+    * [init_uuid()](#init_uuid)
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
@@ -46,7 +46,10 @@ Var myVenraasCode = function(){
 
 ####Methods
 #####init_uuid()
-說明: 允許 venraaspt 在訪客瀏覽器端處於未禁用第三方 Cookie 狀態下，
+Creates a 3rd party cookie **UUID** under the domain of **venraas.tw**.
+
+In order to access 3rd party cookie from your domain, this method creates an invisible iframe as a child of page's <body>.
+
 創立訪客的 venraas uuid 於 Domain ‘.venraas.tw’ 中。函式預設會再
 <body> 的 DOM childs append 一個隱形(style="display: none;")的 iframe
 以保證第三方 venraas.tw Cookie 可以在您的網域中被運用。
