@@ -44,7 +44,7 @@ Var myVenraasCode = function(){
 ```
 
 ####Methods
-
+#####init_uuid()
 
 # API Definition:
 ## Initial Option: If you allow third party cookie to setting a small uuid string in client side from venraas service, then you can initial uuid in your portal page, like this:
