@@ -54,8 +54,7 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 ---
 ### Appendix
 #### Data column definition
-* Goods
-
+##### Goods.tsv #####
 Column name | Description
 --- | ---
 GID | 商品碼(考量到物品可能會上下架, 編碼要確認不可與過去重複)
@@ -72,4 +71,3 @@ BARCODE_EAN13 | barcode EAN-13 ([https://en.wikipedia.org/wiki/International_Art
 BARCODE_UPC | barcode UPC ([https://en.wikipedia.org/wiki/Universal_Product_Code Universal Product Code])
 FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
-
