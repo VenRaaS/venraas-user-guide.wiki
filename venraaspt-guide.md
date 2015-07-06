@@ -1,6 +1,6 @@
 ### TOC
 * [Overview](#Overview)
-* [Prerequisite](#prerequisite)
+* [Include venraaspt javascript](#include-venraaspt-javascript)
 * [Installation](#installation)
  * [Unpack package](#unpack-package)
  * [Import public key](#import-public-key)
@@ -12,7 +12,7 @@
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtX2tQMWo5b05NOEE)
 
-# Include  venraaspt javascript
+### Include venraaspt javascript
 <pre><code>
 (function() {
   var myVenraasLogs = function() {
