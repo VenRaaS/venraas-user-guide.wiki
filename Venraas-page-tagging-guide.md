@@ -29,6 +29,20 @@
 })();
 ```
 
+### venraas object
+The main object `venraas` provides APIs for weblog tracking.
+
+It also provides UUID cookie setup, and is able to create one or multiple tracking and transaction (ecTransaction) logs on a single page.
+
+All programming code should be placed as below.
+```
+Var myVenraasCode = function(){
+//-- invokes venraas's api
+};
+```
+
+
+
 # API Definition:
 ## Initial Option: If you allow third party cookie to setting a small uuid string in client side from venraas service, then you can initial uuid in your portal page, like this:
 <pre><code>
