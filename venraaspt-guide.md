@@ -21,9 +21,6 @@ venraas_script.onload = myVenraasLogs;
 
 var head = document.getElementsByTagName('head')[0];
 head.appendChild(venraas_script);
-  
-
- 
  })();
 </code></pre>
 
