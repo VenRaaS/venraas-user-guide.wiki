@@ -18,10 +18,12 @@
 
 ##### Import public key
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
+
 `gpg --import venkey.pub`
 
 ##### Upload with single command
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
+
 `source upload.sh`
 
 ### User Behavior Logging - Page Tagging
