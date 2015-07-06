@@ -29,7 +29,10 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 `gpg --import venkey.pub`
 
 ### Upload data preparation
-* column delimiter: TAB
+* column delimiter: `TAB`
+* file extension: .tsv
+* file encoding: UTF-8
+* fewline character: `LF` (0Ah - ASCII)
 
 ### Upload with single command
 execute folloing instruction under the the path of `$CompanyName/batch_data_upload`
