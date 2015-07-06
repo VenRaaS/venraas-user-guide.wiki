@@ -10,4 +10,17 @@
 * bash shell
 * java runtime 1.7+
 
+#### Installation
+##### Import private key
+`gpg --import ${private key}`
+
+##### Un-tar
+TODO...
+
+##### Import public key
+`gpg --import venkey.pub`
+
+##### Upload with single command
+`source upload.sh`
+
 ### User Behavior Logging - Page Tagging
