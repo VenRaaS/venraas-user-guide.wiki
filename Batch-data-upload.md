@@ -54,3 +54,20 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 ---
 ### Appendix
 #### Data column definition
+* Goods
+Column name | Description
+GID | 商品碼(考量到物品可能會上下架, 編碼要確認不可與過去重複)
+GOODS_NAME | 商品名稱
+GOODS_KEYWORD | 商品關鍵字串(關鍵字間用分號;分隔)
+GOODS_BRAND | 商品品牌
+GOODS_DESCRIBE | 商品描述
+GOODS_SPEC | 商品規格
+AVAILABILITY | [正整數值] 0, 1 or 2. (Explain: 0='out of stock';1='in stock';2='preorder')
+CURRENCY | ISO 4217貨幣代碼, EX: TWD
+SALE_PRICE | [數值] 價格
+PROVIDER | 供應商ID
+BARCODE_EAN13 | barcode EAN-13 ([https://en.wikipedia.org/wiki/International_Article_Number_(EAN) EAN - International Article Number])
+BARCODE_UPC | barcode UPC ([https://en.wikipedia.org/wiki/Universal_Product_Code Universal Product Code])
+FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+
