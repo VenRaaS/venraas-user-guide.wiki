@@ -71,3 +71,24 @@ BARCODE_EAN13 | barcode EAN-13 ([https://en.wikipedia.org/wiki/International_Art
 BARCODE_UPC | barcode UPC ([https://en.wikipedia.org/wiki/Universal_Product_Code Universal Product Code])
 FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+
+##### Category.tsv #####
+Column name | Description
+--- | ---
+CATEGORY_NAME | 分類名稱
+CATEGORY_CODE | 分類代碼
+P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係)
+LE | [正整數值] 1, 2, 3, 4.....此分類所屬階層，Explain：1=大/2=中/3=小/…細分類
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+
+##### GoodsCateCode.tsv #####
+Column name | Description
+--- | ---
+GID | 商品代碼
+CATEGORY_CODE | 分類代碼
+FUNC_TYPE | 自訂分類邏輯，例如：功能分類、品牌分類、行銷分類...etc
+INSERT_DATE | 商品置入分類時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+DISPLAY_START_DATE | 商品於分類上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+DISPLAY_END_DATE | 商品於分類下架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+
