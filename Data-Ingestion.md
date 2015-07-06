@@ -11,11 +11,8 @@
 * java runtime 1.7+
 
 #### Installation
-##### Import private key
-`gpg --import ${private key}`
-
-##### Un-tar
-TODO...
+##### Unpack package
+`tar -xvf batch_data_up_down.tar`
 
 ##### Import public key
 `gpg --import venkey.pub`
