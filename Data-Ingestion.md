@@ -9,7 +9,7 @@
 * CentOS 6.6 or Ubuntu 14.04 with at least 3GB main memory
 * bash shell
 * gpg 2.0.14+
-* java 7+
+* java runtime 1.7+
 * python 2.6+
 
 #### Installation
