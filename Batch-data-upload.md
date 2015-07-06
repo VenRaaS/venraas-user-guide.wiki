@@ -52,4 +52,4 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 
 ---
 ### Appendix
-#### Column definition
+#### Data column definition
