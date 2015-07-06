@@ -6,7 +6,7 @@
 
 ### Batch Data Upload
 #### Prerequisite
-* CentOS 6.6 or Ubuntu 14.04
+* CentOS 6.6 or Ubuntu 14.04 with at least 3GB memory
 * bash shell
 * java runtime 1.7+
 * python 2.6+
