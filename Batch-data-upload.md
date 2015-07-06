@@ -55,7 +55,9 @@ execute folloing instruction under the the path of `$CompanyName/batch_data_uplo
 ### Appendix
 #### Data column definition
 * Goods
+
 Column name | Description
+--- | ---
 GID | 商品碼(考量到物品可能會上下架, 編碼要確認不可與過去重複)
 GOODS_NAME | 商品名稱
 GOODS_KEYWORD | 商品關鍵字串(關鍵字間用分號;分隔)
