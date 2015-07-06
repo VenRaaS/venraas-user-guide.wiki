@@ -5,7 +5,7 @@
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
     * [tracking()](#tracking)
-
+    * [ecTransaction()](#ecTransaction)
 
 * [Glossary of terms](#glossary-of-terms)
 
@@ -65,8 +65,10 @@ venraas.init_uuid(’web_footer’);
 ##### tracking()
 Creates user behavior log and sends to venraas log api service.
 
+TODO...
+*Example*
 
-
+##### ecTransaction()
 
 
 # API Definition:
