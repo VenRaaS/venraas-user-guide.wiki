@@ -51,7 +51,7 @@ Filename | Description | Comments
 ### Upload with single command
 `source upload.sh`
 
-the instruction should be executed under the the path of `$CompanyName/batch_data_upload
+the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
 
 ---
 ### Appendix
