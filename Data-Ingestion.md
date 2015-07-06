@@ -5,5 +5,7 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtaU5DUUo2S0d0WWM)
 
 ### Batch Data Upload
+#### prerequisite
+* CentOS 6.6 or Ubuntu 14.04
 
 ### User Behavior Logging - Page Tagging
