@@ -6,6 +6,7 @@
     * [init_uuid()](#init_uuid)
     * [tracking()](#tracking)
     * [ecTransaction()](#ectransaction)
+  * [Parameters definition](#parameters-definition)
   * [Example of pages](#example-of-pages)
 * [Glossary of terms](#glossary-of-terms)
 
