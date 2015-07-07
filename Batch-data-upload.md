@@ -69,7 +69,7 @@ GOODS_NAME | 商品名稱
 GOODS_KEYWORD | 商品關鍵字串(關鍵字間用分號;分隔)
 GOODS_BRAND | 商品品牌
 GOODS_DESCRIBE | 商品描述
-GOODS_SPEC | 商品規格
+GOODS_SPEC | 商品規格 (Format : Json Object ,ex: {key1:val1, "尺寸":"M", "成分":"100%羊毛" ....})
 AVAILABILITY | [正整數值] 0, 1 or 2. (Explain: 0='out of stock';1='in stock';2='preorder')
 CURRENCY | ISO 4217貨幣代碼, EX: TWD
 SALE_PRICE | [數值] 價格
