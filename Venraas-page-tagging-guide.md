@@ -42,7 +42,6 @@ var myVenraasLogs = function() {
   venraas.init_uuid();
   // DO TRACKING LOG HERE ...
 };
-
 ```
 
 ### Example of pages
