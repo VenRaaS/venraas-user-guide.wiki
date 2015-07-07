@@ -22,10 +22,11 @@
     venraas.init_uuid();
     // callback, DO TRACKING LOG HERE ...
   };
-
+  
+  var venraas_dt= Math.floor(Date.now()/86400000);
   var venraas_script = document.createElement('script');
   venraas_script.type = 'text/javascript';
-  venraas_script.src = ('https:' == document.location.protocol ? 'https://' :'http://') + 'libs.venraas.tw/js/venraaspt.min.js';
+  venraas_script.src = ('https:' == document.location.protocol ? 'https://' :'http://') + 'libs.venraas.tw/js/venraaspt.min.js?_='+venraas_dt;
   venraas_script.async = true;
   venraas_script.onreadystatechange = myVenraasLogs;
   venraas_script.onload = myVenraasLogs;
