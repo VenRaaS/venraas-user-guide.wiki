@@ -2,6 +2,7 @@
 * [Overview](#Overview)
 * [Include venraaspt javascript](#include-venraaspt-javascript)
 * [Example of pages](#example-of-pages)
+  * portal browsing (訪客瀏覽首頁)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
