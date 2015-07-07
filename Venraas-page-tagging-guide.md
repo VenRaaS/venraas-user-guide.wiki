@@ -3,6 +3,7 @@
 * [Include venraaspt javascript](#include-venraaspt-javascript)
 * [Example of pages](#example-of-pages)
   * [portal browsing](#portal-browsing-訪客瀏覽首頁)
+  * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -86,7 +87,6 @@ venraas.tracking('pageload|create',{
   'gid':'${product/goods id}',
   'from_rec':'${this page is from referrer page’s recommendation id}',
   'device':'${device type}',
-
   'web':'${web service id}'
 });
 
