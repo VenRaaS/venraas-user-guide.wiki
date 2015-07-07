@@ -1,6 +1,6 @@
 ### TOC
 * [Overview](#Overview)
-  * Include venraaspt javascript
+  * [Include venraaspt javascript](#include-venraaspt-javascript)
   * Set up behavioral tracking (examples guide)
     * Basic
     * Advanced
