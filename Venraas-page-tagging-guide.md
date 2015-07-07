@@ -9,6 +9,7 @@
     * [ecTransaction()](#ectransaction)
   * [Parameters definition](#parameters-definition)
     * [autosend](#autosend)
+    * [${action}](#$action)
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
