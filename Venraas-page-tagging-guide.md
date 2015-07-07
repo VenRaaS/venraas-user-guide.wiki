@@ -91,9 +91,10 @@ venraas.tracking('send');
 
 ##### ecTransaction()
 
+
+#### Parameters definition
+
 #### Example of pages
-
-
 
 
 ### Glossary of terms
