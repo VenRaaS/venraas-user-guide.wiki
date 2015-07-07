@@ -51,7 +51,7 @@ It also provides UUID cookie setup, and is able to create one or multiple tracki
 ##### init_uuid()
 Creates a 3rd party cookie **UUID** under the domain of **venraas.tw**.
 
-In order to access 3rd party cookie from your domain, this method creates an invisible <iframe> and appends as a child of your page <body>.
+In order to access 3rd party cookie from your domain, this method creates an invisible `<iframe style="display: none;">`, and appends as a child of your page `<body>`.
 
 ###### Example
 ```
@@ -95,6 +95,16 @@ venraas.tracking('send');
 ### Glossary of terms
 ##### venraaspt
 * venraas page tag, 代表 venraas 團隊開發的網頁追蹤碼(page tag).
+
+
+
+
+
+
+
+
+
+
 
 
 # API Definition:
