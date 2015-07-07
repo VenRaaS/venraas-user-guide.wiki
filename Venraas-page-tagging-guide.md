@@ -61,7 +61,7 @@ var myVenraasLogs = function() {
 ```
 
 #### Set up behavioral tracking (guide examples)
-#### portal browsing (訪客瀏覽首頁)
+##### portal browsing (訪客瀏覽首頁)
 ```
 venraas.tracking('pageload|create',{
   'uid':'${client id}',
@@ -73,7 +73,7 @@ venraas.tracking('pageload|create',{
 });
 ```
 
-#### category page browsing (訪客瀏覽分類頁)
+##### category page browsing (訪客瀏覽分類頁)
 ```
 venraas.tracking('pageload|create',{
   'uid':'${client id}',
@@ -86,7 +86,7 @@ venraas.tracking('pageload|create',{
 });
 ```
 
-#### goods page browsing (訪客瀏覽商品頁)
+##### goods page browsing (訪客瀏覽商品頁)
 ``` 
 venraas.tracking('pageload|create',{
   'autosend':false,
@@ -110,7 +110,7 @@ venraas.tracking('pageload|add_rec',{
 venraas.tracking('pageload|send');
 ```
 
-#### shopping cart page browsing (訪客瀏覽購物車頁面)
+##### shopping cart page browsing (訪客瀏覽購物車頁面)
 ```
 venraas.tracking('cartload|create',{
   'autosend':false,
@@ -135,7 +135,7 @@ venraas.ecTransaction('cartload|add_item',{
 venraas.tracking('cartload|send');
 ```
 
-#### checkout completely (訪客結帳完成)
+##### checkout completely (訪客結帳完成)
 ```
 venraas.tracking('checkout|create',{
   'autosend':false,
@@ -160,7 +160,7 @@ venraas.ecTransaction('checkout|add_item',{
 venraas.tracking('checkout|send');
 ```
 
-#### add an item to shopping cart (訪客將商品加入購物車)
+##### add an item to shopping cart (訪客將商品加入購物車)
 ```
 venraas.tracking('cartadd|create',{
   'uid':'${client id}',
@@ -175,7 +175,7 @@ venraas.tracking('cartadd|create',{
 });
 ```
 
-#### remove an item from shopping cart (訪客將商品移除購物車)
+##### remove an item from shopping cart (訪客將商品移除購物車)
 ```
 venraas.tracking('cartrm|create',{
   'uid':'${client id}',
@@ -190,7 +190,7 @@ venraas.tracking('cartrm|create',{
 });
 ```
 
-#### add an item to favorites (訪客將商品加入最愛)
+##### add an item to favorites (訪客將商品加入最愛)
 ```
 venraas.tracking('favadd|create',{
 'uid':'${client id}',
@@ -205,7 +205,7 @@ venraas.tracking('favadd|create',{
 });
 ```
 
-#### remove an item from favorites (訪客將商品移除最愛)
+##### remove an item from favorites (訪客將商品移除最愛)
 ```
 venraas.tracking('favrm|create',{
   'uid':'${client id}',
