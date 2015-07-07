@@ -1,8 +1,8 @@
 ### TOC
 * [Overview](#overview)
 * [Tagging page by 2 steps](#tagging-page-by-2-steps)
-  # [Include venraaspt javascript](#include-venraaspt-javascript)
-  # [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
+  * [Include venraaspt javascript](#include-venraaspt-javascript)
+  * [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
     * Basic
     * Advanced
       * [portal visited](#portal-visited-訪客瀏覽首頁)
