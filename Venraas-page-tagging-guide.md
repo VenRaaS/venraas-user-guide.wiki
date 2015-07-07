@@ -99,6 +99,7 @@ venraas.tracking('send');
 set as ${key-value object} form.
 
 `'autosend':false`
+
 this create action won't be sent to log server immediately until `venraas.tracking('send');` is executed.
 
 `'autosend':true`
