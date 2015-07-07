@@ -30,6 +30,9 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtajJBWXFRZk5Ld0E)
 
 ### Quickstart
+1. [Include venraaspt javascript](#include-venraaspt-javascript)
+2. [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
+
 #### Include [venraaspt](#venraaspt) javascript
 ```
 <script> 
