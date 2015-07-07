@@ -353,22 +353,15 @@ venraas.ecTransaction('${action}|add_item', {
 });
 ```
 
-###### Examples
-
-
-
-
 #### Parameters definition
 ##### autosend 
-set as ${key-value object} form.
+`'autosend':true` (default)
+
+an action will be sent immediately once the action is created.
 
 `'autosend':false`
 
 the action won't be sent to server immediately until `venraas.tracking('send');` is executed.
-
-`'autosend':true`
-
-an action will be sent immediately once the action is created.
 
 ##### ${action}
 
