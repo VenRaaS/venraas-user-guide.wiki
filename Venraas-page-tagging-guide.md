@@ -107,6 +107,12 @@ the action won't be sent to server immediately until `venraas.tracking('send');`
 
 an action will be sent immediately once the action is created.
 
+##### ${action}
+Code | Name | Description
+--- | --- | --- 
+
+##### ${action}
+
 #### Example of pages
 
 
