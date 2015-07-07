@@ -20,7 +20,7 @@
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtX2tQMWo5b05NOEE)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtajJBWXFRZk5Ld0E)
 
 ### Include [venraaspt](#venraaspt) javascript
 ```
