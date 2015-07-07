@@ -101,7 +101,7 @@ set as ${key-value object} form.
 
 `'autosend':false`
 
-the creating action won't be sent to server immediately until `venraas.tracking('send');` is executed.
+the action won't be sent to server immediately until `venraas.tracking('send');` is executed.
 
 `'autosend':true`
 
