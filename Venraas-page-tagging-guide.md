@@ -18,7 +18,7 @@
 (function() {
   var myVenraasLogs = function() {
     venraas.init_uuid();
-    // Here callback, do venraas log here
+    // callback, DO TRACKING LOG HERE ...
   };
 
   var venraas_script = document.createElement('script');
