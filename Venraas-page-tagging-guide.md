@@ -87,7 +87,7 @@ venraas.tracking('${action}|send');
 venraas.tracking('send');
 ```
 
-*Example*
+###### Example
 
 ##### ecTransaction()
 
