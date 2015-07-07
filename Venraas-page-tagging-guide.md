@@ -8,7 +8,6 @@
     * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
     * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
     * [cart page browsing](#cart-page-browsing-訪客瀏覽購物車頁面)
-    * [checkout page browsing](#checkout-page-browsing-訪客瀏覽訂單結帳頁面)
     * [checkout completely](#checkout-completely-訪客結帳完成)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
@@ -105,7 +104,7 @@ venraas.tracking('pageload|add_rec',{
 venraas.tracking('pageload|send');
 ```
 
-#### cart page browsing (訪客瀏覽購物車頁面)
+#### shopping cart page browsing (訪客瀏覽購物車頁面)
 ```
 venraas.tracking('cartload|create',{
   'autosend':false,
@@ -128,31 +127,6 @@ venraas.ecTransaction('cartload|add_item',{
 });
 
 venraas.tracking('cartload|send');
-```
-
-#### checkout page browsing (訪客瀏覽訂單結帳頁面)
-```
-venraas.tracking('orderload|create',{
-  'autosend':false,
-  'uid':'${client id}',
-  'cc_session':'${ session}',
-  'cc_guid':'${global unique id}',
-  'page_type':'orp',
-  'device':'${device type}',
-  'web':'${web service id}'
-});
-
-venraas.ecTransaction('orderload|add',{
-  'id':'${order id if exists}'
-});
-
-venraas.ecTransaction('orderload|add_item',{
-  'id':'${product/goods id}',
-  'rec':'${click product/goods from recommendation id}',
-  'method':'${method of recommendation id}'
-});
-
-venraas.tracking('orderload|send');
 ```
 
 #### checkout completely (訪客結帳完成)
