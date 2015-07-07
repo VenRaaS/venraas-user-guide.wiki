@@ -61,6 +61,19 @@ venraas.tracking('pageload|create',{
 });
 ```
 
+#### category page browsing (訪客瀏覽分類頁)
+```
+venraas.tracking('pageload|create',{
+  'uid':'${client id}',
+  'cc_session':'${ session}',
+  'cc_guid':'${ global unique id}',
+  'page_type':'cap',
+  'categ_code':'${category id}',
+  'device':'${ device type}',
+  'web':'${web service id}'
+});
+```
+
 
 ### Venraas object
 The main object `venraas` consists of methods and properties for weblog tracking tasks.
