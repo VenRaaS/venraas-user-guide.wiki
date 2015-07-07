@@ -139,6 +139,15 @@ edm | edm page | edm 頁面
 login | login page | 帳號登入頁面
 logout | logout page | 帳號登出頁面
 
+##### device
+
+Code | Name | Description
+--- | --- | --- 
+pc | page view for PC browser | 電腦
+mb | page view for mobile browser | 手機
+mbe | page view for app's mobile embed browser | 手機app 嵌入式網頁
+tb | page view for tablet browser | 平板
+tbe | page view for tablet app's embed browser | 平板app 嵌入式網頁
 
 ### Glossary of terms
 ##### venraaspt
