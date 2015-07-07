@@ -1,7 +1,7 @@
 ### TOC
 * [Overview](#Overview)
   * [Include venraaspt javascript](#include-venraaspt-javascript)
-  * Set up behavioral tracking (examples guide)()
+  * [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
     * Basic
     * Advanced
       * [portal browsing](#portal-browsing-訪客瀏覽首頁)
