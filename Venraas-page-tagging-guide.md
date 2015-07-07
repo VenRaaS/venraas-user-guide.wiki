@@ -95,6 +95,8 @@ venraas.tracking('send');
 ```
 
 ###### Example
+####### Create a main page log and auto. send it
+
 
 ##### ecTransaction()
 
@@ -170,4 +172,3 @@ tbe | page view for tablet app's embed browser | 平板app 嵌入式網頁
 ### Glossary of terms
 ##### venraaspt
 * venraas page tag, 代表 venraas 團隊開發的網頁追蹤碼(page tag).
-
