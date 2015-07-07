@@ -74,6 +74,62 @@ venraas.tracking('pageload|create',{
 });
 ```
 
+#### goods page browsing (訪客瀏覽商品頁)
+``` 
+venraas.tracking('pageload|create',{
+  'autosend':false,
+  'uid':'${client id}',
+  'cc_session':'${ session}',
+  'cc_guid':'${global unique id}',
+  'page_type':'gop',
+  'categ_code':'${category id}',
+  'gid':'${product/goods id}',
+  'from_rec':'${this page is from referrer page’s recommendation id}',
+  'device':'${device type}',
+
+  'web':'${web service id}'
+});
+
+venraas.tracking('pageload|add_rec',{
+  'id':'${recomd id_1}',
+  'method':'${recomd method_1}',
+  'list':'${item_1};${item_2};${item_3};...'
+});
+
+venraas.tracking('pageload|send');
+```
+
+#### 訪客瀏覽購物車頁面
+```
+venraas.tracking('cartload|create',{
+  'autosend':false,
+  'uid':'${client id}',
+  'cc_session':'${session}',
+  'cc_guid':'${global unique id}',
+  'page_type':'scp',
+  'device':'${device type}',
+  'web':'${web service id}'
+});
+
+venraas.ecTransaction('cartload|add',{
+  'id':'${cart id if exists}'
+});
+
+venraas.ecTransaction('cartload|add_item',{
+  'id':'${product/goods id}',
+  'rec':'${click product/goods from recommendation id}',
+  'method':'${method of recommendation id}'
+});
+
+venraas.tracking('cartload|send');
+```
+
+
+
+
+
+
+
 
 ### Venraas object
 The main object `venraas` consists of methods and properties for weblog tracking tasks.
