@@ -6,8 +6,6 @@
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
     * [tracking()](#tracking)
-      * [Invoking template](#invoking-template)
-      * [Example](#example)
     * [ecTransaction()](#ectransaction)
   * [Parameters definition](#parameters-definition)
     * [autosend](#autosend)
