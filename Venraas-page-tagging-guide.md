@@ -95,7 +95,7 @@ venraas.tracking('send');
 ```
 
 ###### Example
-* Create a main page log and send it immediately
+####### Create a main page log and send it immediately
 ```
 // 建立一筆頁面讀取(${action} = pageload)紀錄
 venraas.tracking('pageload|create',{
