@@ -37,17 +37,17 @@
 </script>
 ```
 
-### Venraas object
-The main object `venraas` consists of methods and properties for weblog tracking tasks.
-
-It also provides UUID cookie setup, and is able to create one or multiple tracking and transaction (ecTransaction) logs on a single page.
-
-All methods invocation should be placed as below.
+All methods invocation should be placed into callback function block, see as below.
 ```
 Var myVenraasCode = function(){
 //-- invokes venraas's api
 };
 ```
+
+### Venraas object
+The main object `venraas` consists of methods and properties for weblog tracking tasks.
+
+It also provides UUID cookie setup, and is able to create one or multiple tracking and transaction (ecTransaction) logs on a single page.
 
 #### Methods
 ##### init_uuid()
