@@ -11,7 +11,7 @@
  * [Data column definition](#data-column-definition)
 
 ### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtdF9BSU1tLVQ4U2M)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjJra3lZc2dyc1k)
 
 ### Prerequisite
 * CentOS 6.6 or Ubuntu 14.04 with at least 3GB main memory
