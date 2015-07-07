@@ -109,6 +109,23 @@ the action won't be sent to server immediately until `venraas.tracking('send');`
 an action will be sent immediately once the action is created.
 
 ##### ${action}
+
+Code | Name | Description
+pageload | browsing general page | 瀏覽一般網頁
+cartload | browsing shopping cart page | 瀏覽購物車網頁
+orderload | browsing order/checkout page | 瀏覽結帳網頁
+po | posting | 撰寫/發表內容
+rep | replying | 回應內容
+favadd | add item into favorite | 將商品加入最愛
+favrm | remove item from favorite | 將商品從最愛移除
+cartadd | add item into shopping cart | 將商品加入購物車
+cartrm | remove item from shopping cart | 將商品從購物車移除
+checkout | checkout order | 結帳行為
+login | login page | 帳號登入
+logout | logout page | 帳號登出
+
+##### page_type
+
 Code | Name | Description
 --- | --- | --- 
 p | portal | 網站入口首頁
@@ -120,12 +137,15 @@ edm | edm page | edm 頁面
 login | login page | 帳號登入頁面
 logout | logout page | 帳號登出頁面
 
-##### ${action}
-
 
 ### Glossary of terms
 ##### venraaspt
 * venraas page tag, 代表 venraas 團隊開發的網頁追蹤碼(page tag).
+
+
+
+
+
 
 
 
