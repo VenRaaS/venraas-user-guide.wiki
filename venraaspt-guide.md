@@ -4,7 +4,6 @@
   var myVenraasLogs = function() {
     venraas.init_uuid();
     // Here callback, do venraas log here
-    // Reference : https://github.com/VenRaaS/venraaspt/wiki/Using-Javascript-Tracking---'venraaspt'
   };
   
   var venraas_script = document.createElement('script'); 
