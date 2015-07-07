@@ -69,16 +69,20 @@ Creates user behavior tracking log and sends to venraas log api service.
 ```
 // create an ${action} log 
 venraas.tracking('${action}|create',${key-value object});
+
 // 於行為紀錄${action} 中另外再加入(add)其他參數
 venraas.tracking('${action}|add',${key-value object});
+
 // 於行為紀錄${action} 中加入一筆 推薦 id 紀錄
 venraas.tracking('${action}|add_rec',{
 'id':'${recomd id_#}', // 必要
 'method':'${recomd method_#}', // Optional
 'list':'${item_#};${item_#};${item_#};...' // Optional
 });
+
 // 指定送出行為紀錄${action} 至 venraas api service, 
 venraas.tracking('${action}|send');
+
 // 送出全部行為紀錄至 venraas api service
 venraas.tracking('send');
 ```
