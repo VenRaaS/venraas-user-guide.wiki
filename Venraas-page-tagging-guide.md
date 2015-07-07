@@ -11,6 +11,7 @@
       * [checkout completely](#checkout-completely-訪客結帳完成)
       * [add item to shopping cart](#add-item-to-shopping-cart-訪客將商品加入購物車)
       * [remove item from shopping cart](#remove-item-from-shopping-cart-訪客將商品移除購物車)
+      * [add an item to favorites](#add-an-item-to-favorites-訪客將商品加入最愛)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -156,7 +157,7 @@ venraas.ecTransaction('checkout|add_item',{
 venraas.tracking('checkout|send');
 ```
 
-#### add item to shopping cart (訪客將商品加入購物車)
+#### add an item to shopping cart (訪客將商品加入購物車)
 ```
 venraas.tracking('cartadd|create',{
   'uid':'${client id}',
@@ -171,7 +172,7 @@ venraas.tracking('cartadd|create',{
 });
 ```
 
-#### remove item from shopping cart (訪客將商品移除購物車)
+#### remove an item from shopping cart (訪客將商品移除購物車)
 ```
 venraas.tracking('cartrm|create',{
   'uid':'${client id}',
@@ -186,7 +187,7 @@ venraas.tracking('cartrm|create',{
 });
 ```
 
-#### add an item into favorites 訪客將商品加入最愛
+#### add an item to favorites (訪客將商品加入最愛)
 ```
 venraas.tracking('favadd|create',{
 'uid':'${client id}',
@@ -201,7 +202,7 @@ venraas.tracking('favadd|create',{
 });
 ```
 
-#### 訪客將商品移除最愛
+#### remove an item from favorites (訪客將商品移除最愛)
 ```
 venraas.tracking('favrm|create',{
   'uid':'${client id}',
