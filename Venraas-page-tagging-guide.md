@@ -5,10 +5,10 @@
   * [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
     * Basic
     * Advanced
-      * [portal browsing](#portal-browsing-訪客瀏覽首頁)
-      * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
-      * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
-      * [shopping cart page browsing](#shopping-cart-page-browsing-訪客瀏覽購物車頁面)
+      * [portal visited](#portal-visited-訪客瀏覽首頁)
+      * [category page visited](#category-page-visited-訪客瀏覽分類頁)
+      * [goods page visited](#goods-page-visited-訪客瀏覽商品頁)
+      * [shopping cart page visited](#shopping-cart-page-visited-訪客瀏覽購物車頁面)
       * [checkout completely](#checkout-completely-訪客結帳完成)
       * [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車)
       * [remove an item from shopping cart](#remove-an-item-from-shopping-cart-訪客將商品移除購物車)
