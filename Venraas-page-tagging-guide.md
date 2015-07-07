@@ -1,6 +1,7 @@
 ### TOC
 * [Overview](#Overview)
 * [Include venraaspt javascript](#include-venraaspt-javascript)
+* [Example of pages](#example-of-pages)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -8,7 +9,6 @@
     * [ecTransaction()](#ectransaction)
   * [Parameters definition](#parameters-definition)
     * [autosend](#autosend)
-  * [Example of pages](#example-of-pages)
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
@@ -44,6 +44,8 @@ var myVenraasLogs = function() {
 };
 
 ```
+
+### Example of pages
 
 ### Venraas object
 The main object `venraas` consists of methods and properties for weblog tracking tasks.
@@ -120,8 +122,6 @@ login | login page | 帳號登入頁面
 logout | logout page | 帳號登出頁面
 
 ##### ${action}
-
-#### Example of pages
 
 
 ### Glossary of terms
