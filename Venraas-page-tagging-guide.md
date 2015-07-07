@@ -124,6 +124,30 @@ venraas.ecTransaction('cartload|add_item',{
 venraas.tracking('cartload|send');
 ```
 
+#### 訪客瀏覽訂單結帳頁面
+```
+venraas.tracking('orderload|create',{
+  'autosend':false,
+  'uid':'${client id}',
+  'cc_session':'${ session}',
+  'cc_guid':'${global unique id}',
+  'page_type':'orp',
+  'device':'${device type}',
+  'web':'${web service id}'
+});
+
+venraas.ecTransaction('orderload|add',{
+  'id':'${order id if exists}'
+});
+
+venraas.ecTransaction('orderload|add_item',{
+  'id':'${product/goods id}',
+  'rec':'${click product/goods from recommendation id}',
+  'method':'${method of recommendation id}'
+});
+
+venraas.tracking('orderload|send');
+```
 
 
 
