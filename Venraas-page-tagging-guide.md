@@ -12,7 +12,7 @@
       * [add item to shopping cart](#add-item-to-shopping-cart-訪客將商品加入購物車)
       * [remove item from shopping cart](#remove-item-from-shopping-cart-訪客將商品移除購物車)
       * [add an item to favorites](#add-an-item-to-favorites-訪客將商品加入最愛)
-      * [remove an item from favorites][#remove-an-item-from-favorites-訪客將商品移除最愛)
+      * [remove an item from favorites](#remove-an-item-from-favorites-訪客將商品移除最愛)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
