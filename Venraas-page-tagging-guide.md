@@ -95,7 +95,7 @@ venraas.tracking('send');
 ```
 
 ###### Example
-####### Create a main page log and send it immediately
+*Create a main page log and send it immediately*
 ```
 // 建立一筆頁面讀取(${action} = pageload)紀錄
 venraas.tracking('pageload|create',{
@@ -108,7 +108,7 @@ venraas.tracking('pageload|create',{
 });
 ```
 
-* Create a main page log, add the others key-value, and then executes `venraas.tracking('pageload|send');` send the log to server.
+*Create a main page log, add the others key-value, and then executes `venraas.tracking('pageload|send');` send the log to server*
 ```
 // 建立一筆頁面讀取(${action} = pageload)紀錄, 但不送出
 venraas.tracking('pageload|create',{
@@ -127,6 +127,11 @@ venraas.tracking('pageload|add', {
 
 // 送出頁面讀取(pageload)紀錄
 venraas.tracking('pageload|send');
+```
+
+*Create a main page log with recommendation logs.*
+```
+test
 ```
 
 
