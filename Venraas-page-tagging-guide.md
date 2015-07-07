@@ -1,6 +1,6 @@
 ### TOC
-* [Overview](#Overview)
-* Tagging page by 2 steps
+* [Overview](#overview)
+* Tagging page by 2 steps(#tagging-page-by-2-steps)
   * [Include venraaspt javascript](#include-venraaspt-javascript)
   * [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
     * Basic
@@ -29,6 +29,7 @@
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtajJBWXFRZk5Ld0E)
 
+### Tagging page by 2 steps
 #### Include [venraaspt](#venraaspt) javascript
 ```
 <script> 
