@@ -94,7 +94,7 @@ venraas.tracking('${action}|send');
 venraas.tracking('send');
 ```
 
-###### Example
+###### Examples
 *Create a main page log and send it immediately*
 ```
 // 建立一筆頁面讀取(${action} = pageload)紀錄
@@ -151,7 +151,6 @@ venraas.tracking('pageload|add_rec',{
   'list':'${item_1};${item_2};${item_3};...'
 });
 
-
 venraas.tracking('pageload|add_rec',{
   'id':'${recomd id_2}',
   'method':'${recomd method_2}',
@@ -180,7 +179,10 @@ venraas.ecTransaction('${action}|add_item', {
 });
 ```
 
-###### Example
+###### Examples
+
+
+
 
 #### Parameters definition
 ##### autosend 
