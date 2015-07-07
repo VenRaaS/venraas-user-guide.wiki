@@ -1,18 +1,19 @@
 ### TOC
 * [Overview](#Overview)
-  * [Include venraaspt javascript](#include-venraaspt-javascript)
-  * [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
-    * Basic
-    * Advanced
-      * [portal browsing](#portal-browsing-訪客瀏覽首頁)
-      * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
-      * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
-      * [shopping cart page browsing](#shopping-cart-page-browsing-訪客瀏覽購物車頁面)
-      * [checkout completely](#checkout-completely-訪客結帳完成)
-      * [add item to shopping cart](#add-item-to-shopping-cart-訪客將商品加入購物車)
-      * [remove item from shopping cart](#remove-item-from-shopping-cart-訪客將商品移除購物車)
-      * [add an item to favorites](#add-an-item-to-favorites-訪客將商品加入最愛)
-      * [remove an item from favorites](#remove-an-item-from-favorites-訪客將商品移除最愛)
+* 
+* [Include venraaspt javascript](#include-venraaspt-javascript)
+* [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
+  * Basic
+  * Advanced
+    * [portal browsing](#portal-browsing-訪客瀏覽首頁)
+    * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
+    * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
+    * [shopping cart page browsing](#shopping-cart-page-browsing-訪客瀏覽購物車頁面)
+    * [checkout completely](#checkout-completely-訪客結帳完成)
+    * [add item to shopping cart](#add-item-to-shopping-cart-訪客將商品加入購物車)
+    * [remove item from shopping cart](#remove-item-from-shopping-cart-訪客將商品移除購物車)
+    * [add an item to favorites](#add-an-item-to-favorites-訪客將商品加入最愛)
+    * [remove an item from favorites](#remove-an-item-from-favorites-訪客將商品移除最愛)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
