@@ -61,7 +61,7 @@ var myVenraasLogs = function() {
 ```
 
 #### Set up behavioral tracking (guide examples)
-##### portal browsing (訪客瀏覽首頁)
+##### portal visited (訪客瀏覽首頁)
 ```
 venraas.tracking('pageload|create',{
   'uid':'${client id}',
@@ -73,7 +73,7 @@ venraas.tracking('pageload|create',{
 });
 ```
 
-##### category page browsing (訪客瀏覽分類頁)
+##### category page visited (訪客瀏覽分類頁)
 ```
 venraas.tracking('pageload|create',{
   'uid':'${client id}',
@@ -86,7 +86,7 @@ venraas.tracking('pageload|create',{
 });
 ```
 
-##### goods page browsing (訪客瀏覽商品頁)
+##### goods page visited (訪客瀏覽商品頁)
 ``` 
 venraas.tracking('pageload|create',{
   'autosend':false,
@@ -110,7 +110,7 @@ venraas.tracking('pageload|add_rec',{
 venraas.tracking('pageload|send');
 ```
 
-##### shopping cart page browsing (訪客瀏覽購物車頁面)
+##### shopping cart page visited (訪客瀏覽購物車頁面)
 ```
 venraas.tracking('cartload|create',{
   'autosend':false,
