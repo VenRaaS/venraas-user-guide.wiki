@@ -131,7 +131,35 @@ venraas.tracking('pageload|send');
 
 *Create a main page log with recommendation logs.*
 ```
-test
+//建立一筆頁面讀取(pageload)紀錄, 但不送出
+venraas.tracking('pageload|create',{
+  'autosend':false,
+  'uid':'${client id}',
+  'cc_session':'${client session}',
+  'cc_guid':'${client global unique id}',
+  'page_type':'p',
+  'device':'${client device type}',
+  'web':'${web service id}'
+});
+
+// 假設此頁面有兩行不同的推薦欄位(${recomd id_1}與${recomd id_2})，
+// 加入這兩行推薦欄位的資訊於頁面讀取(pageload)紀錄，
+// id 為必填欄位，method 與 list 為可選項。
+venraas.tracking('pageload|add_rec',{
+  'id':'${recomd id_1}',
+  'method':'${recomd method_1}',
+  'list':'${item_1};${item_2};${item_3};...'
+});
+
+
+venraas.tracking('pageload|add_rec',{
+  'id':'${recomd id_2}',
+  'method':'${recomd method_2}',
+  'list':'${item_4};${item_5};${item_6};...'
+});
+
+// 送出紀錄
+venraas.tracking('send');
 ```
 
 
