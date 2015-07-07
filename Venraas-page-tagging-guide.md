@@ -111,6 +111,7 @@ an action will be sent immediately once the action is created.
 ##### ${action}
 
 Code | Name | Description
+--- | --- | --- 
 pageload | browsing general page | 瀏覽一般網頁
 cartload | browsing shopping cart page | 瀏覽購物車網頁
 orderload | browsing order/checkout page | 瀏覽結帳網頁
