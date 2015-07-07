@@ -2,7 +2,7 @@
 * [Overview](#Overview)
 * [Include venraaspt javascript](#include-venraaspt-javascript)
 * [Example of pages](#example-of-pages)
-  * portal browsing (訪客瀏覽首頁)
+  * [portal browsing](#portal-browsing)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -49,7 +49,8 @@ var myVenraasLogs = function() {
 ```
 
 ### Example of pages
-#### portal browsing (訪客瀏覽首頁)
+#### portal browsing 
+(訪客瀏覽首頁)
 ```
 venraas.tracking('pageload|create',{
   'uid':'${client id}',
