@@ -53,7 +53,7 @@ Creates a 3rd party cookie **UUID** under the domain of **venraas.tw**.
 
 In order to access 3rd party cookie from your domain, this method creates an invisible <iframe> and appends as a child of your page <body>.
 
-*Example*
+###### Example
 ```
 // default, append to <body>
 venraas.init_uuid();
@@ -65,21 +65,21 @@ venraas.init_uuid(’web_footer’);
 ##### tracking()
 Creates user behavior tracking log and sends to venraas log api service.
 
-*Invoking template*
+###### Invoking template
 ```
-//產生(create) 一筆 行為紀錄${action} , 參範例 4.2-(A)
+// create an ${action} log 
 venraas.tracking('${action}|create',${key-value object});
-//於行為紀錄${action} 中另外再加入(add)其他參數, 參範例 4.2-(B)
+// 於行為紀錄${action} 中另外再加入(add)其他參數
 venraas.tracking('${action}|add',${key-value object});
-//於行為紀錄${action} 中加入一筆 推薦 id 紀錄, 參範例 4.2-(C)
+// 於行為紀錄${action} 中加入一筆 推薦 id 紀錄
 venraas.tracking('${action}|add_rec',{
-'id':'${recomd id_#}', //必要
+'id':'${recomd id_#}', // 必要
 'method':'${recomd method_#}', // Optional
 'list':'${item_#};${item_#};${item_#};...' // Optional
 });
-//指定送出行為紀錄${action} 至 venraas api service, 參範例 4.2-(B)(C)
+// 指定送出行為紀錄${action} 至 venraas api service, 
 venraas.tracking('${action}|send');
-//送出全部行為紀錄至 venraas api service
+// 送出全部行為紀錄至 venraas api service
 venraas.tracking('send');
 ```
 
