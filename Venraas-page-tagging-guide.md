@@ -1,7 +1,7 @@
 ### TOC
 * [Overview](#Overview)
   * [Include venraaspt javascript](#include-venraaspt-javascript)
-  * Set up behavioral tracking (examples guide)
+  * Set up behavioral tracking (examples guide)()
     * Basic
     * Advanced
       * [portal browsing](#portal-browsing-訪客瀏覽首頁)
@@ -56,7 +56,7 @@ var myVenraasLogs = function() {
 };
 ```
 
-#### Set up behavioral tracking (example guide)
+#### Set up behavioral tracking (guide examples)
 ##### portal browsing (訪客瀏覽首頁)
 ```
 venraas.tracking('pageload|create',{
