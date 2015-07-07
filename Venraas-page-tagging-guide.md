@@ -14,6 +14,7 @@
 
 ### Include venraaspt javascript
 ```
+<script>
 (function() {
   var myVenraasLogs = function() {
     venraas.init_uuid();
@@ -33,6 +34,7 @@
   var head = document.getElementsByTagName('head')[0];
   head.appendChild(venraas_script);
 })();
+</script>
 ```
 
 ### Venraas object
