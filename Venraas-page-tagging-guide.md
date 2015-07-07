@@ -63,9 +63,26 @@ venraas.init_uuid(’web_footer’);
 ```
 
 ##### tracking()
-Creates user behavior log and sends to venraas log api service.
+Creates user behavior tracking log and sends to venraas log api service.
 
-TODO...
+*Invoking template*
+```
+//產生(create) 一筆 行為紀錄${action} , 參範例 4.2-(A)
+venraas.tracking('${action}|create',${key-value object});
+//於行為紀錄${action} 中另外再加入(add)其他參數, 參範例 4.2-(B)
+venraas.tracking('${action}|add',${key-value object});
+//於行為紀錄${action} 中加入一筆 推薦 id 紀錄, 參範例 4.2-(C)
+venraas.tracking('${action}|add_rec',{
+'id':'${recomd id_#}', //必要
+'method':'${recomd method_#}', // Optional
+'list':'${item_#};${item_#};${item_#};...' // Optional
+});
+//指定送出行為紀錄${action} 至 venraas api service, 參範例 4.2-(B)(C)
+venraas.tracking('${action}|send');
+//送出全部行為紀錄至 venraas api service
+venraas.tracking('send');
+```
+
 *Example*
 
 ##### ecTransaction()
