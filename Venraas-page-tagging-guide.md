@@ -10,8 +10,8 @@
       * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
       * [shopping cart page browsing](#shopping-cart-page-browsing-訪客瀏覽購物車頁面)
       * [checkout completely](#checkout-completely-訪客結帳完成)
-      * [add item to shopping cart](#add-item-to-shopping-cart-訪客將商品加入購物車)
-      * [remove item from shopping cart](#remove-item-from-shopping-cart-訪客將商品移除購物車)
+      * [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車)
+      * [remove an item from shopping cart](#remove-an-item-from-shopping-cart-訪客將商品移除購物車)
       * [add an item to favorites](#add-an-item-to-favorites-訪客將商品加入最愛)
       * [remove an item from favorites](#remove-an-item-from-favorites-訪客將商品移除最愛)
 * [Venraas object](#venraas-object)
@@ -174,7 +174,7 @@ venraas.tracking('cartadd|create',{
   'web':'${web service id}'
 });
 ```
-
+      
 ##### remove an item from shopping cart (訪客將商品移除購物車)
 ```
 venraas.tracking('cartrm|create',{
