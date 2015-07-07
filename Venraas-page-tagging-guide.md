@@ -7,6 +7,7 @@
   * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
   * [cart page browsing](#cart-page-browsing-訪客瀏覽購物車頁面)
   * [checkout page browsing](#checkout-page-browsing-訪客瀏覽訂單結帳頁面)
+  * [checkout completely](#checkout-completely-訪客結帳完成)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -152,7 +153,7 @@ venraas.ecTransaction('orderload|add_item',{
 venraas.tracking('orderload|send');
 ```
 
-### 訪客結帳完成
+#### checkout completely (訪客結帳完成)
 ```
 venraas.tracking('checkout|create',{
   'autosend':false,
