@@ -38,7 +38,7 @@
 ```
 
 ### Venraas object
-The main object `venraas` consists of methods and properties for weblog tracking.
+The main object `venraas` consists of methods and properties for weblog tracking tasks.
 
 It also provides UUID cookie setup, and is able to create one or multiple tracking and transaction (ecTransaction) logs on a single page.
 
