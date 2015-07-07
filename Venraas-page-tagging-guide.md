@@ -4,6 +4,8 @@
 * [Example of pages](#example-of-pages)
   * [portal browsing](#portal-browsing-訪客瀏覽首頁)
   * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
+  * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
+  * [cart page browsing](#cart-page-browsing-訪客瀏覽購物車頁面)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -99,7 +101,7 @@ venraas.tracking('pageload|add_rec',{
 venraas.tracking('pageload|send');
 ```
 
-#### 訪客瀏覽購物車頁面
+#### cart page browsing (訪客瀏覽購物車頁面)
 ```
 venraas.tracking('cartload|create',{
   'autosend':false,
