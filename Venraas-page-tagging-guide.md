@@ -48,6 +48,18 @@ var myVenraasLogs = function() {
 ```
 
 ### Example of pages
+#### portal browsing (訪客瀏覽首頁)
+```
+venraas.tracking('pageload|create',{
+  'uid':'${client id}',
+  'cc_session':'${ session}',
+  'cc_guid':'${global unique id}',
+  'page_type':'p',
+  'device':'${device type}',
+  'web':'${web service id}'
+});
+```
+
 
 ### Venraas object
 The main object `venraas` consists of methods and properties for weblog tracking tasks.
