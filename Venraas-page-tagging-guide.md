@@ -7,6 +7,7 @@
     * [tracking()](#tracking)
     * [ecTransaction()](#ectransaction)
   * [Parameters definition](#parameters-definition)
+    * [autosend](#autosend)
   * [Example of pages](#example-of-pages)
 * [Glossary of terms](#glossary-of-terms)
 
