@@ -6,7 +6,7 @@
   * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
   * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
   * [cart page browsing](#cart-page-browsing-訪客瀏覽購物車頁面)
-
+  * [checkout page browsing](#checkout-page-browsing-訪客瀏覽訂單結帳頁面)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -127,7 +127,7 @@ venraas.ecTransaction('cartload|add_item',{
 venraas.tracking('cartload|send');
 ```
 
-#### 訪客瀏覽訂單結帳頁面
+#### checkout page browsing (訪客瀏覽訂單結帳頁面)
 ```
 venraas.tracking('orderload|create',{
   'autosend':false,
