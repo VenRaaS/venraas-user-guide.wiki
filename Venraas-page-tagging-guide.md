@@ -98,6 +98,22 @@ venraas.tracking('send');
 
 ##### ecTransaction()
 
+###### Invoking template
+```
+// 附加 交易紀錄 於 行為紀錄${action} 中
+venraas.ecTransaction('${action}|add', {
+  'id':'${action id if exists}' // 購物車狀態為 Optional，訂單狀態為必要
+});
+
+// 加入一項 物品(item) 至 交易紀錄 中 , 參範例 ??
+venraas.ecTransaction('${action}|add_item', {
+  'id':'${product/goods id}',                            // 必要
+  'rec':'${click product/goods from recommendation id}', // 必要
+  'method':'${method of recommendation id}'              // Optional
+});
+```
+
+###### Example
 
 #### Parameters definition
 ##### autosend 
@@ -154,7 +170,6 @@ tbe | page view for tablet app's embed browser | 平板app 嵌入式網頁
 ### Glossary of terms
 ##### venraaspt
 * venraas page tag, 代表 venraas 團隊開發的網頁追蹤碼(page tag).
-
 
 
 
