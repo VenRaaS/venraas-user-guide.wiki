@@ -1,16 +1,16 @@
 ### TOC
 * [Overview](#Overview)
-* [Include venraaspt javascript](#include-venraaspt-javascript)
-* [Example of pages](#example-of-pages)
-  * Basic
-  * Advanced
-    * [portal browsing](#portal-browsing-訪客瀏覽首頁)
-    * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
-    * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
-    * [shopping cart page browsing](#shopping-cart-page-browsing-訪客瀏覽購物車頁面)
-    * [checkout completely](#checkout-completely-訪客結帳完成)
-    * [add item to shopping cart](#add-item-to-shopping-cart-訪客將商品加入購物車)
-    * [remove item from shopping cart](#remove-item-from-shopping-cart-訪客將商品移除購物車)
+  * Include venraaspt javascript
+  * Set up behavioral tracking (examples guide)
+    * Basic
+    * Advanced
+      * [portal browsing](#portal-browsing-訪客瀏覽首頁)
+      * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
+      * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
+      * [shopping cart page browsing](#shopping-cart-page-browsing-訪客瀏覽購物車頁面)
+      * [checkout completely](#checkout-completely-訪客結帳完成)
+      * [add item to shopping cart](#add-item-to-shopping-cart-訪客將商品加入購物車)
+      * [remove item from shopping cart](#remove-item-from-shopping-cart-訪客將商品移除購物車)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -26,7 +26,7 @@
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtajJBWXFRZk5Ld0E)
 
-### Include [venraaspt](#venraaspt) javascript
+#### Include [venraaspt](#venraaspt) javascript
 ```
 <script> 
 (function() {
@@ -56,8 +56,8 @@ var myVenraasLogs = function() {
 };
 ```
 
-### Example of pages
-#### portal browsing (訪客瀏覽首頁)
+#### Set up behavioral tracking (example guide)
+##### portal browsing (訪客瀏覽首頁)
 ```
 venraas.tracking('pageload|create',{
   'uid':'${client id}',
