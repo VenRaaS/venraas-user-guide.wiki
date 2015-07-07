@@ -35,9 +35,11 @@
 
 All methods invocation should be placed into callback function block, see as below.
 ```
-Var myVenraasCode = function(){
-//-- invokes venraas's api
+var myVenraasLogs = function() {
+  venraas.init_uuid();
+  // DO TRACKING LOG HERE ...
 };
+
 ```
 
 ### Venraas object
