@@ -94,6 +94,19 @@ venraas.tracking('send');
 
 
 #### Parameters definition
+##### autosend 
+`'autosend':false`
+
+`'autosend':true`
+
+represents 
+於 ${key-value object} 中設置
+
+代表此次建立(create) 的行為紀錄，不會自動送出給 server 端，所以
+可以在後續反覆多次的進行新增 key-value 值或是交易紀錄等操作，
+注意最後必須執行:
+venraas.tracking('send');
+才會將資料送出給 server 端。
 
 #### Example of pages
 
