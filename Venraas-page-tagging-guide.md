@@ -7,7 +7,7 @@
     * [portal browsing](#portal-browsing-訪客瀏覽首頁)
     * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
     * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
-    * [cart page browsing](#cart-page-browsing-訪客瀏覽購物車頁面)
+    * [shopping cart page browsing](#cart-page-browsing-訪客瀏覽購物車頁面)
     * [checkout completely](#checkout-completely-訪客結帳完成)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
