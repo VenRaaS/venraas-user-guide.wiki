@@ -7,8 +7,9 @@
     * [portal browsing](#portal-browsing-訪客瀏覽首頁)
     * [category page browsing](#category-page-browsing-訪客瀏覽分類頁)
     * [goods page browsing](#goods-page-browsing-訪客瀏覽商品頁)
-    * [shopping cart page browsing](#cart-page-browsing-訪客瀏覽購物車頁面)
+    * [shopping cart page browsing](#shopping-cart-page-browsing-訪客瀏覽購物車頁面)
     * [checkout completely](#checkout-completely-訪客結帳完成)
+    * [add item to shopping cart](#add-item to-shopping-cart-訪客將商品加入購物車)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
     * [init_uuid()](#init_uuid)
@@ -154,7 +155,7 @@ venraas.ecTransaction('checkout|add_item',{
 venraas.tracking('checkout|send');
 ```
 
-#### add item to shipping cart (訪客將商品加入購物車)
+#### add item to shopping cart (訪客將商品加入購物車)
 ```
 venraas.tracking('cartadd|create',{
   'uid':'${client id}',
