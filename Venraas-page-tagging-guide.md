@@ -149,11 +149,90 @@ venraas.ecTransaction('orderload|add_item',{
 venraas.tracking('orderload|send');
 ```
 
+### 訪客結帳完成
+```
+venraas.tracking('checkout|create',{
+  'autosend':false,
+  'uid':'${client id}',
+  'cc_session':'${ session}',
+  'cc_guid':'${global unique id}',
+  'page_type':'orp',
+  'device':'${device type}',
+  'web':'${web service id}'
+});
 
+venraas.ecTransaction('checkout|add',{
+  'id':'${order id if exists}'
+});
 
+venraas.ecTransaction('checkout|add_item',{
+  'id':'${product/goods id}',
+  'rec':'${click product/goods from recommendation id}',
+  'method':'${method of recommendation id}'
+});
 
+venraas.tracking('checkout|send');
+```
 
+#### 訪客將商品加入購物車
+```
+venraas.tracking('cartadd|create',{
+  'uid':'${client id}',
+  'cc_session':'${session}',
+  'cc_guid':'${global unique id}',
+  'page_type':'${this page type}',
+  'categ_code':'${category id}',
+  'gid':'${product/goods id}',
+  'from_rec':'${this page is from referrer page’s recommendation id}',
+  'device':'${device type}',
+  'web':'${web service id}'
+});
+```
 
+#### 訪客將商品移除購物車
+```
+venraas.tracking('cartrm|create',{
+  'uid':'${client id}',
+  'cc_session':'${session}',
+  'cc_guid':'${global unique id}',
+  'page_type':'${this page type}',
+  'categ_code':'${category id}',
+  'gid':'${product/goods id}',
+  'from_rec':'${this page is from referrer page’s recommendation id}',
+  'device':'${device type}',
+  'web':'${web service id}'
+});
+```
+
+#### 訪客將商品加入最愛
+```
+venraas.tracking('favadd|create',{
+'uid':'${client id}',
+'cc_session':'${session}',
+'cc_guid':'${global unique id}',
+'page_type':'${this page type}',
+'categ_code':'${category id}',
+'gid':'${product/goods id}',
+'from_rec':'${this page is from referrer page’s recommendation id}',
+'device':'${device type}',
+'web':'${web service id}'
+});
+```
+
+#### 訪客將商品移除最愛
+```
+venraas.tracking('favrm|create',{
+  'uid':'${client id}',
+  'cc_session':'${session}',
+  'cc_guid':'${global unique id}',
+  'page_type':'${this page type}',
+  'categ_code':'${category id}',
+  'gid':'${product/goods id}',
+  'from_rec':'${this page is from referrer page’s recommendation id}',
+  'device':'${device type}',
+  'web':'${web service id}'
+});
+```
 
 ### Venraas object
 The main object `venraas` consists of methods and properties for weblog tracking tasks.
