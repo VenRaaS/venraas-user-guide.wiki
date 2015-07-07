@@ -95,7 +95,40 @@ venraas.tracking('send');
 ```
 
 ###### Example
-####### Create a main page log and auto. send it
+* Create a main page log and send it immediately
+```
+// 建立一筆頁面讀取(${action} = pageload)紀錄
+venraas.tracking('pageload|create',{
+  'uid':'${customer's id}',
+  'cc_session':'${customer's session}',
+  'cc_guid':'${customer's global unique id}',
+  'page_type':'p',
+  'device':'${customer's device type}',
+  'web':'${web service id}'
+});
+```
+
+* Create a main page log, add the others key-value, and then executes `venraas.tracking('pageload|send');` send the log to server.
+'''
+//建立一筆頁面讀取(${action} = pageload)紀錄, 但不送出
+venraas.tracking('pageload|create',{
+  'autosend':false,
+  'uid':'${customer's id}',
+  'cc_session':'${customer's session}',
+  'cc_guid':'${customer's global unique id}',
+  'page_type':'p'
+});
+
+// 額外新增兩個 key-value 給頁面讀取紀錄(pageload)
+venraas.tracking('pageload|add', {
+  'device':'${customer's device type}',
+  'web':'${web service id}'
+}
+);
+
+// 送出頁面讀取(pageload)紀錄
+venraas.tracking('pageload|send');
+'''
 
 
 ##### ecTransaction()
