@@ -178,7 +178,7 @@ venraas.ecTransaction('checkout|add_item',{
 venraas.tracking('checkout|send');
 ```
 
-#### 訪客將商品加入購物車
+#### add item to shipping cart (訪客將商品加入購物車)
 ```
 venraas.tracking('cartadd|create',{
   'uid':'${client id}',
