@@ -6,7 +6,7 @@
     * [init_uuid()](#init_uuid)
     * [tracking()](#tracking)
     * [ecTransaction()](#ectransaction)
-
+  * [Example of pages](#example-of-pages)
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
@@ -69,6 +69,12 @@ TODO...
 *Example*
 
 ##### ecTransaction()
+
+#### Example of pages
+
+
+
+
 
 
 # API Definition:
