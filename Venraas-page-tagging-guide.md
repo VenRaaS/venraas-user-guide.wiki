@@ -57,7 +57,7 @@ var myVenraasLogs = function() {
 ```
 
 #### Set up behavioral tracking (guide examples)
-##### portal browsing (訪客瀏覽首頁)
+#### portal browsing (訪客瀏覽首頁)
 ```
 venraas.tracking('pageload|create',{
   'uid':'${client id}',
@@ -186,7 +186,7 @@ venraas.tracking('cartrm|create',{
 });
 ```
 
-#### 訪客將商品加入最愛
+#### add an item into favorites 訪客將商品加入最愛
 ```
 venraas.tracking('favadd|create',{
 'uid':'${client id}',
