@@ -110,7 +110,7 @@ venraas.tracking('pageload|create',{
 
 * Create a main page log, add the others key-value, and then executes `venraas.tracking('pageload|send');` send the log to server.
 ```
-//建立一筆頁面讀取(${action} = pageload)紀錄, 但不送出
+// 建立一筆頁面讀取(${action} = pageload)紀錄, 但不送出
 venraas.tracking('pageload|create',{
   'autosend':false,
   'uid':'${customer's id}',
