@@ -4,8 +4,8 @@
   * [Include venraaspt javascript](#include-venraaspt-javascript)
   * [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
     * [Basic](#basic)
-      * [general page visited with auto send](#general-page-with-auto-send-訪客瀏覽一般頁面)
-      * [general page visited without auto send](#general-page-without-auto-send-訪客瀏覽一般頁面)
+      * [general page visited with auto send](#general-page-with-auto-send-自動送出訪客瀏覽一般頁面)
+      * [general page visited with manual send](#general-page-with-manual-send-手動送出訪客瀏覽一般頁面)
       * [shopping cart page visited](#shopping-cart-page-visited-訪客瀏覽購物車頁面)
       * [checkout completely](#checkout-completely-訪客結帳完成)
     * [Advanced]
@@ -20,9 +20,9 @@
     * [ecTransaction()](#ectransaction)
   * [Parameters definition](#parameters-definition)
     * [autosend](#autosend)
-    * [${action}](#action)
-    * [page_type](#page_type)
-    * [device](#device)
+    * [${action}](#definition-of-action)
+    * [${page type}](#definition-of-page-type)
+    * [${device type}](#definition-of-device-type)
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
@@ -64,7 +64,8 @@ var myVenraasLogs = function() {
 
 #### Set up behavioral tracking (guide examples)
 ##### Basic
-###### general page with auto send (訪客瀏覽一般頁面)
+###### general page with auto send (自動送出訪客瀏覽一般頁面)
+可選項的參數定義參照[${page type}](#definition-of-page-type) , [${device type}](#definition-of-device-type)
 ``` 
 venraas.tracking('pageload|create',{
   'uid':'${client id}',               //Require if user login
@@ -74,19 +75,20 @@ venraas.tracking('pageload|create',{
   'categ_code':'${category id}',      //Require in goods page and category page
   'gid':'${product/goods id}',        //Require in goods page
   'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
-  'page_type':'${this page's type}',  //Optional
+  'page_type':'${page type}',         //Optional
   'device':'${device type}',          //Optional
   'web':'${web service id}'           //Optional
 });
 
 ```
-###### general page without auto send (訪客瀏覽一般頁面)
+
+###### general page with manual send (手動送出訪客瀏覽一般頁面)
+如果額外加入推薦欄位的資訊, 請建立log時先將['autosend':false](#autosend)豎立起來, 
+後續接著可如下示意的for迴圈中加入所有推薦欄位的資訊.
 ``` 
 //If the page has resom'd fields,  and you want to log what recom'd info was provided,
 //set 'autosend':false
 //and add recom'd info 
-//如果要記錄中額外加入推薦欄位的資訊, 請將'autosend':false豎立起來, 
-//接著可以如下示意的for迴圈中加入所有推薦欄位的資訊.
 venraas.tracking('pageload|create',{
   'autosend':false,
   'uid':'${client id}',               //Require if user login
@@ -96,7 +98,7 @@ venraas.tracking('pageload|create',{
   'categ_code':'${category id}',      //Require in goods page and category page
   'gid':'${product/goods id}',        //Require in goods page
   'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
-  'page_type':'${this page's type}',  //Optional
+  'page_type':'${page type}',         //Optional
   'device':'${device type}',          //Optional
   'web':'${web service id}'           //Optional
 });
@@ -172,10 +174,10 @@ venraas.tracking('cartadd|create',{
   'uid':'${client id}',
   'cc_session':'${session}',
   'cc_guid':'${global unique id}',
-  'page_type':'${this page type}',
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
   'from_rec':'${this page is from referrer page’s recommendation id}',
+  'page_type':'${page type}',         //Optional
   'device':'${device type}',
   'web':'${web service id}'
 });
@@ -187,10 +189,10 @@ venraas.tracking('cartrm|create',{
   'uid':'${client id}',
   'cc_session':'${session}',
   'cc_guid':'${global unique id}',
-  'page_type':'${this page type}',
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
   'from_rec':'${this page is from referrer page’s recommendation id}',
+  'page_type':'${page's type}',       //Optional
   'device':'${device type}',
   'web':'${web service id}'
 });
@@ -202,10 +204,10 @@ venraas.tracking('favadd|create',{
 'uid':'${client id}',
 'cc_session':'${session}',
 'cc_guid':'${global unique id}',
-'page_type':'${this page type}',
 'categ_code':'${category id}',
 'gid':'${product/goods id}',
 'from_rec':'${this page is from referrer page’s recommendation id}',
+'page_type':'${page type}',         //Optional
 'device':'${device type}',
 'web':'${web service id}'
 });
@@ -217,10 +219,10 @@ venraas.tracking('favrm|create',{
   'uid':'${client id}',
   'cc_session':'${session}',
   'cc_guid':'${global unique id}',
-  'page_type':'${this page type}',
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
   'from_rec':'${this page is from referrer page’s recommendation id}',
+  'page_type':'${page type}',         //Optional
   'device':'${device type}',
   'web':'${web service id}'
 });
@@ -250,6 +252,7 @@ venraas.init_uuid(’web_footer’);
 Creates user behavior tracking log and sends to venraas log api service.
 
 ###### Invoking template
+venraas.tracking 函式是依據定義[${action}](#definition-of-action) 來建立不同類型的使用者行為紀錄.
 ```
 // create an ${action} log 
 venraas.tracking('${action}|create',${key-value object});
@@ -357,7 +360,7 @@ venraas.ecTransaction('${action}|add_item', {
 ```
 
 #### Parameters definition
-##### autosend 
+##### autosend
 `'autosend':true` (default)
 
 an action will be sent immediately once the action is created.
@@ -366,7 +369,7 @@ an action will be sent immediately once the action is created.
 
 the action won't be sent to server immediately until `venraas.tracking('send');` is executed.
 
-##### ${action}
+##### definition of action
 
 Code | Name | Description
 --- | --- | --- 
@@ -383,7 +386,7 @@ checkout | checkout order | 結帳行為
 login | login page | 帳號登入
 logout | logout page | 帳號登出
 
-##### page_type
+##### definition of page type
 
 Code | Name | Description
 --- | --- | --- 
@@ -396,7 +399,7 @@ edm | edm page | edm 頁面
 login | login page | 帳號登入頁面
 logout | logout page | 帳號登出頁面
 
-##### device
+##### definition of device type
 
 Code | Name | Description
 --- | --- | --- 
