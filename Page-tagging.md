@@ -85,6 +85,8 @@ venraas.tracking('pageload|create',{
 //If the page has resom'd fields,  and you want to log what recom'd info was provided,
 //set 'autosend':false
 //and add recom'd info 
+//如果要記錄頁面中推薦欄位的資訊, 請將'autosend':false豎立起來, 
+//接著可以如下示意的for迴圈中加入所有推薦欄位的資訊.
 venraas.tracking('pageload|create',{
   'autosend':false,
   'uid':'${client id}',               //Require if user login
@@ -101,13 +103,14 @@ venraas.tracking('pageload|create',{
 
 for (i = 0; i < recomd_fileds.length; i++) {
   venraas.tracking('pageload|add_rec',{
-    'id':'${recomd id_1}',
-    'method':'${recomd method_1}',
-    'list':'${goods id_1};${goods id_2};${goods id_3};...'
+    'id':'${recomd_fileds[i]  id}',           //Require
+    'method':'${recomd_fileds[i]  method}',   //Optional
+    'list':'${goods id};${goods id};...'      //Optional
   });
 }
 
 //Don't forget to send the log in final
+//最後記得送出log.
 venraas.tracking('pageload|send');
 ```
 
