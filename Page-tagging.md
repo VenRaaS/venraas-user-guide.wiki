@@ -85,7 +85,7 @@ venraas.tracking('pageload|create',{
 //If the page has resom'd fields,  and you want to log what recom'd info was provided,
 //set 'autosend':false
 //and add recom'd info 
-//如果要記錄頁面中推薦欄位的資訊, 請將'autosend':false豎立起來, 
+//如果要記錄中額外加入推薦欄位的資訊, 請將'autosend':false豎立起來, 
 //接著可以如下示意的for迴圈中加入所有推薦欄位的資訊.
 venraas.tracking('pageload|create',{
   'autosend':false,
