@@ -67,42 +67,49 @@ var myVenraasLogs = function() {
 ###### general page with auto send (訪客瀏覽一般頁面)
 ``` 
 venraas.tracking('pageload|create',{
-  'uid':'${client id}',
-  'cc_session':'${ session}',
-  'cc_guid':'${global unique id}',
-  'categ_code':'${category id}',
-  'gid':'${product/goods id}',
-  'from_rec':'${this page is from referrer page’s recommendation id}',
-  'page_type':'${this page's type}',
-  'device':'${device type}',
-  'web':'${web service id}'
+  'uid':'${client id}',               //Require if user login
+  'cc_session':'${ session}',         //Require
+  'cc_guid':'${global unique id}',    //Require
+  'categ_le':'${category level}',     //Optional
+  'categ_code':'${category id}',      //Require in goods page and category page
+  'gid':'${product/goods id}',        //Require in goods page
+  'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
+  'page_type':'${this page's type}',  //Optional
+  'device':'${device type}',          //Optional
+  'web':'${web service id}'           //Optional
 });
 
 ```
 ###### general page without auto send (訪客瀏覽一般頁面)
 ``` 
+//If the page has resom'd fields,  and you want to log what recom'd info was provided,
+//set 'autosend':false
+//and add recom'd info 
 venraas.tracking('pageload|create',{
   'autosend':false,
-  'uid':'${client id}',
-  'cc_session':'${ session}',
-  'cc_guid':'${global unique id}',
-  'categ_code':'${category id}',
-  'gid':'${product/goods id}',
-  'from_rec':'${this page is from referrer page’s recommendation id}',
-  'page_type':'${this page's type}',
-  'device':'${device type}',
-  'web':'${web service id}'
+  'uid':'${client id}',               //Require if user login
+  'cc_session':'${ session}',         //Require
+  'cc_guid':'${global unique id}',    //Require
+  'categ_le':'${category level}',     //Optional
+  'categ_code':'${category id}',      //Require in goods page and category page
+  'gid':'${product/goods id}',        //Require in goods page
+  'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
+  'page_type':'${this page's type}',  //Optional
+  'device':'${device type}',          //Optional
+  'web':'${web service id}'           //Optional
 });
 
-venraas.tracking('pageload|add_rec',{
-  'id':'${recomd id_1}',
-  'method':'${recomd method_1}',
-  'list':'${item_1};${item_2};${item_3};...'
-});
+for (i = 0; i < recomd_fileds.length; i++) {
+  venraas.tracking('pageload|add_rec',{
+    'id':'${recomd id_1}',
+    'method':'${recomd method_1}',
+    'list':'${goods id_1};${goods id_2};${goods id_3};...'
+  });
+}
 
+//Don't forget to send the log in final
 venraas.tracking('pageload|send');
 ```
-
 
 ###### shopping cart page visited (訪客瀏覽購物車頁面)
 ```
