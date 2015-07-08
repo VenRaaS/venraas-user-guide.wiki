@@ -23,6 +23,7 @@
     * [${action}](#definition-of-action)
     * [${page type}](#definition-of-page-type)
     * [${device type}](#definition-of-device-type)
+    * [${category level}](#definition-of-category-level)
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
@@ -65,7 +66,7 @@ var myVenraasLogs = function() {
 #### Set up behavioral tracking (guide examples)
 ##### Basic
 ###### general page with auto send (自動送出訪客瀏覽一般頁面)
-可選項的參數定義參照[${page type}](#definition-of-page-type) , [${device type}](#definition-of-device-type)
+可選項(Optional)的參數定義參照[${category level}](#definition-of-category-level) ,[${page type}](#definition-of-page-type) , [${device type}](#definition-of-device-type)
 ``` 
 venraas.tracking('pageload|create',{
   'uid':'${client id}',               //Require if user login
@@ -408,6 +409,18 @@ mb | page view for mobile browser | 手機
 mbe | page view for app's mobile embed browser | 手機app 嵌入式網頁
 tb | page view for tablet browser | 平板
 tbe | page view for tablet app's embed browser | 平板app 嵌入式網頁
+
+##### definition of category level
+
+其值定義為正整數 1, 2, 3, 4.....此分類所屬階層，
+Explain：1=大/2=中/3=小/…以此類推由大而小。
+譬如分類編號 78978 所屬階層為第二層 :
+```
+ ...
+  'categ_le':'2'
+  'categ_code':'78978'
+ ...
+```
 
 ### Glossary of terms
 ##### venraaspt
