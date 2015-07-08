@@ -8,7 +8,7 @@
       * [general page visited with manual send](#general-page-with-manual-send-手動送出訪客瀏覽一般頁面)
       * [shopping cart page visited](#shopping-cart-page-visited-訪客瀏覽購物車頁面)
       * [checkout completely](#checkout-completely-訪客結帳完成)
-    * [Advanced]
+    * [Advanced](#advanced)
       * [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車)
       * [remove an item from shopping cart](#remove-an-item-from-shopping-cart-訪客將商品移除購物車)
       * [add an item to favorites](#add-an-item-to-favorites-訪客將商品加入最愛)
