@@ -3,13 +3,12 @@
 * [Quickstart](#quickstart)
   * [Include venraaspt javascript](#include-venraaspt-javascript)
   * [Set up behavioral tracking (examples guide)](#set-up-behavioral-tracking-guide-examples)
-    * Basic
-    * Advanced
-      * [portal visited](#portal-visited-訪客瀏覽首頁)
-      * [category page visited](#category-page-visited-訪客瀏覽分類頁)
-      * [goods page visited](#goods-page-visited-訪客瀏覽商品頁)
+    * [Basic](#basic)
+      * [general page visited with auto send](#general-page-with-auto-send-訪客瀏覽一般頁面)
+      * [general page visited without auto send](#general-page-without-auto-send-訪客瀏覽一般頁面)
       * [shopping cart page visited](#shopping-cart-page-visited-訪客瀏覽購物車頁面)
       * [checkout completely](#checkout-completely-訪客結帳完成)
+    * [Advanced]
       * [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車)
       * [remove an item from shopping cart](#remove-an-item-from-shopping-cart-訪客將商品移除購物車)
       * [add an item to favorites](#add-an-item-to-favorites-訪客將商品加入最愛)
@@ -64,42 +63,33 @@ var myVenraasLogs = function() {
 ```
 
 #### Set up behavioral tracking (guide examples)
-##### portal visited (訪客瀏覽首頁)
-```
+##### Basic
+###### general page with auto send (訪客瀏覽一般頁面)
+``` 
 venraas.tracking('pageload|create',{
   'uid':'${client id}',
   'cc_session':'${ session}',
   'cc_guid':'${global unique id}',
-  'page_type':'p',
+  'categ_code':'${category id}',
+  'gid':'${product/goods id}',
+  'from_rec':'${this page is from referrer page’s recommendation id}',
+  'page_type':'${this page's type}',
   'device':'${device type}',
   'web':'${web service id}'
 });
-```
 
-##### category page visited (訪客瀏覽分類頁)
 ```
-venraas.tracking('pageload|create',{
-  'uid':'${client id}',
-  'cc_session':'${ session}',
-  'cc_guid':'${ global unique id}',
-  'page_type':'cap',
-  'categ_code':'${category id}',
-  'device':'${ device type}',
-  'web':'${web service id}'
-});
-```
-
-##### goods page visited (訪客瀏覽商品頁)
+###### general page without auto send (訪客瀏覽一般頁面)
 ``` 
 venraas.tracking('pageload|create',{
   'autosend':false,
   'uid':'${client id}',
   'cc_session':'${ session}',
   'cc_guid':'${global unique id}',
-  'page_type':'gop',
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
   'from_rec':'${this page is from referrer page’s recommendation id}',
+  'page_type':'${this page's type}',
   'device':'${device type}',
   'web':'${web service id}'
 });
@@ -113,7 +103,8 @@ venraas.tracking('pageload|add_rec',{
 venraas.tracking('pageload|send');
 ```
 
-##### shopping cart page visited (訪客瀏覽購物車頁面)
+
+###### shopping cart page visited (訪客瀏覽購物車頁面)
 ```
 venraas.tracking('cartload|create',{
   'autosend':false,
@@ -138,7 +129,7 @@ venraas.ecTransaction('cartload|add_item',{
 venraas.tracking('cartload|send');
 ```
 
-##### checkout completely (訪客結帳完成)
+###### checkout completely (訪客結帳完成)
 ```
 venraas.tracking('checkout|create',{
   'autosend':false,
@@ -162,6 +153,9 @@ venraas.ecTransaction('checkout|add_item',{
 
 venraas.tracking('checkout|send');
 ```
+
+##### Advanced
+
 
 ##### add an item to shopping cart (訪客將商品加入購物車)
 ```
