@@ -118,22 +118,23 @@ venraas.tracking('pageload|send');
 ```
 venraas.tracking('cartload|create',{
   'autosend':false,
-  'uid':'${client id}',
-  'cc_session':'${session}',
-  'cc_guid':'${global unique id}',
-  'page_type':'scp',
-  'device':'${device type}',
-  'web':'${web service id}'
+  'uid':'${client id}',            //Require
+  'cc_session':'${session}',       //Require
+  'cc_guid':'${global unique id}', //Require
+  'page_type':'scp',          
+  'device':'${device type}',       //Optional
+  'web':'${web service id}'        //Optional
 });
 
+//填入購物車編號, 如果沒編號則留空值
 venraas.ecTransaction('cartload|add',{
-  'id':'${cart id if exists}'
+  'id':'${cart id}'               //Require if cart id exist Or let it be blank like this( 'id':'')
 });
 
 venraas.ecTransaction('cartload|add_item',{
-  'id':'${product/goods id}',
-  'rec':'${click product/goods from recommendation id}',
-  'method':'${method of recommendation id}'
+  'id':'${product/goods id}',                             //Require
+  'rec':'${click product/goods from recommendation id}',  //Require
+  'method':'${method of recommendation id}'               //Optional
 });
 
 venraas.tracking('cartload|send');
@@ -143,31 +144,29 @@ venraas.tracking('cartload|send');
 ```
 venraas.tracking('checkout|create',{
   'autosend':false,
-  'uid':'${client id}',
-  'cc_session':'${ session}',
-  'cc_guid':'${global unique id}',
+  'uid':'${client id}',            //Require
+  'cc_session':'${ session}',      //Require
+  'cc_guid':'${global unique id}', //Require
   'page_type':'orp',
-  'device':'${device type}',
-  'web':'${web service id}'
+  'device':'${device type}',       //Optional
+  'web':'${web service id}'        //Optional
 });
 
 venraas.ecTransaction('checkout|add',{
-  'id':'${order id if exists}'
+  'id':'${order id if exists}'     //Require
 });
 
 venraas.ecTransaction('checkout|add_item',{
-  'id':'${product/goods id}',
-  'rec':'${click product/goods from recommendation id}',
-  'method':'${method of recommendation id}'
+  'id':'${product/goods id}',                            //Require
+  'rec':'${click product/goods from recommendation id}', //Require
+  'method':'${method of recommendation id}'              //Optional
 });
 
 venraas.tracking('checkout|send');
 ```
 
 ##### Advanced
-
-
-##### add an item to shopping cart (訪客將商品加入購物車)
+###### add an item to shopping cart (訪客將商品加入購物車)
 ```
 venraas.tracking('cartadd|create',{
   'uid':'${client id}',
@@ -182,7 +181,7 @@ venraas.tracking('cartadd|create',{
 });
 ```
       
-##### remove an item from shopping cart (訪客將商品移除購物車)
+######  remove an item from shopping cart (訪客將商品移除購物車)
 ```
 venraas.tracking('cartrm|create',{
   'uid':'${client id}',
@@ -197,7 +196,7 @@ venraas.tracking('cartrm|create',{
 });
 ```
 
-##### add an item to favorites (訪客將商品加入最愛)
+######  add an item to favorites (訪客將商品加入最愛)
 ```
 venraas.tracking('favadd|create',{
 'uid':'${client id}',
@@ -212,7 +211,7 @@ venraas.tracking('favadd|create',{
 });
 ```
 
-##### remove an item from favorites (訪客將商品移除最愛)
+######  remove an item from favorites (訪客將商品移除最愛)
 ```
 venraas.tracking('favrm|create',{
   'uid':'${client id}',
