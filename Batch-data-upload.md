@@ -37,13 +37,13 @@ the instruction should be executed under the the path of `$CompanyName/batch_dat
 #### Files and format description
 There're 4 required and 1 optional table files to be prepared before you execute upload script.
 
-Filename | Description | Comments
+Filename | Description | Required
 --- | --- | ---
-[Goods.tsv](#goodstsv) | goods detail  |
-[Category.tsv](#categorytsv) | category structure |
-[GoodsCateCode.tsv](#goodscatecodetsv) | the mapping table of goods and its category |
-[OrderList_${yyyyMMdd}.tsv](#orderlisttsv) | order information |
-[Customer.tsv](#customertsv) | consumer information | optional
+[Goods.tsv](#goodstsv) | goods detail  | v
+[Category.tsv](#categorytsv) | category structure | v
+[GoodsCateCode.tsv](#goodscatecodetsv) | the mapping table of goods and its category | v
+[OrderList_${yyyyMMdd}.tsv](#orderlisttsv) | order information | v
+[Customer.tsv](#customertsv) | consumer information |
 
 * column definition: check [data column definition](#data-column-definition) under Appendix session below
 
