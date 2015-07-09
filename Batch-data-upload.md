@@ -64,60 +64,60 @@ the instruction should be executed under the the path of `$CompanyName/batch_dat
 ##### Goods.tsv
 Column name | Description
 --- | ---
-GID | 商品碼 (GID永久唯一，不同商品GID不同)
-GOODS_NAME | 商品名稱
-GOODS_KEYWORD | 商品關鍵字串(關鍵字間用分號;分隔)
-GOODS_BRAND | 商品品牌
-GOODS_DESCRIBE | 商品描述
-GOODS_SPEC | 商品規格 (Format : Json Object ,ex: {key1:val1, "尺寸":"M", "成分":"100%羊毛" ....})
-AVAILABILITY | [正整數值] 0, 1 or 2. (Explain: 0='out of stock';1='in stock';2='preorder')
-CURRENCY | ISO 4217貨幣代碼, EX: TWD
-SALE_PRICE | [數值] 價格
-PROVIDER | 供應商ID
-BARCODE_EAN13 | barcode EAN-13 ([https://en.wikipedia.org/wiki/International_Article_Number_(EAN) EAN - International Article Number])
+GID | 商品碼 (GID永久唯一，不同商品GID不同) | required
+GOODS_NAME | 商品名稱 | required
+GOODS_KEYWORD | 商品關鍵字串(關鍵字間用分號;分隔) | 
+GOODS_BRAND | 商品品牌 | 
+GOODS_DESCRIBE | 商品描述 | required
+GOODS_SPEC | 商品規格 (Format : Json Object ,ex: {key1:val1, "尺寸":"M", "成分":"100%羊毛" ....}) |
+AVAILABILITY | [正整數值] 0, 1 or 2. (Explain: 0='out of stock';1='in stock';2='preorder') | required
+CURRENCY | ISO 4217貨幣代碼, EX: TWD | required
+SALE_PRICE | [數值] 價格 | required
+PROVIDER | 供應商ID |
+BARCODE_EAN13 | barcode EAN-13 ([https://en.wikipedia.org/wiki/International_Article_Number_(EAN) EAN - International Article Number]) |
 BARCODE_UPC | barcode UPC ([https://en.wikipedia.org/wiki/Universal_Product_Code Universal Product Code])
-FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
 
 ##### Category.tsv
 Column name | Description
 --- | ---
-CATEGORY_NAME | 分類名稱
-CATEGORY_CODE | 分類代碼
-P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係)
-LE | [正整數值] 1, 2, 3, 4.....此分類所屬階層，Explain：1=大/2=中/3=小/…細分類
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+CATEGORY_NAME | 分類名稱 | required
+CATEGORY_CODE | 分類代碼 | required
+P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係) | required
+LE | [正整數值] 1, 2, 3, 4.....此分類所屬階層，Explain：1=大/2=中/3=小/…細分類 | required
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
 
 ##### GoodsCateCode.tsv
 Column name | Description
 --- | ---
-GID | 商品代碼
-CATEGORY_CODE | 分類代碼
-FUNC_TYPE | 自訂分類邏輯，例如：功能分類、品牌分類、行銷分類...etc
-INSERT_DATE | 商品置入分類時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
-DISPLAY_START_DATE | 商品於分類上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
-DISPLAY_END_DATE | 商品於分類下架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+GID | 商品代碼 | required
+CATEGORY_CODE | 分類代碼 | required
+FUNC_TYPE | 自訂分類邏輯，例如：功能分類、品牌分類、行銷分類...etc |
+INSERT_DATE | 商品置入分類時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
+DISPLAY_START_DATE | 商品於分類上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
+DISPLAY_END_DATE | 商品於分類下架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
 
 ##### Orderlist.tsv
 Column name | Description
 --- | ---
-UID | 客編
-ORDER_NO | 訂單編號
-SEQ | [正整數值] 訂單中物品被給予的順序號, EX: 1, 2, 3, …
-ORDER_DATE | 訂單日期時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
-GID | 商品碼
-CURRENCY | ISO 4217貨幣代碼, EX: TWD
-SALE_PRICE | [數值] 物品單價
-FINAL_PRICE | [數值] 最後結帳物品單價
-QTY | [數值] 數量
-FINAL_AMT | [數值] 小計 (AMOUNT)
-PROMO_ID | 活動(促銷/行銷)代碼
-DC_PRICE | [數值] 折價金額
-DELIVERY_TYPE | 配送方式
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+UID | 客編 | required
+ORDER_NO | 訂單編號 | required
+SEQ | [正整數值] 訂單中物品被給予的順序號, EX: 1, 2, 3, … | required
+ORDER_DATE | 訂單日期時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
+GID | 商品碼 | required
+CURRENCY | ISO 4217貨幣代碼, EX: TWD | required
+SALE_PRICE | [數值] 物品單價 | required
+FINAL_PRICE | [數值] 最後結帳物品單價 | required
+QTY | [數值] 數量 | required
+FINAL_AMT | [數值] 小計 (AMOUNT) |
+PROMO_ID | 活動(促銷/行銷)代碼 |
+DC_PRICE | [數值] 折價金額 |
+DELIVERY_TYPE | 配送方式 |
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
 
-##### Customer.tsv
+##### Customer.tsv (optional)
 Column name | Description
 --- | ---
 UID | 客編
