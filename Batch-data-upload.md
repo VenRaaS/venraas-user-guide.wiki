@@ -62,7 +62,7 @@ the instruction should be executed under the the path of `$CompanyName/batch_dat
 ### Appendix
 #### Data column definition
 ##### Goods.tsv
-Column name | Description | Required | 
+Column name | Description | Required 
 --- | --- | ---
 GID | 商品碼 (GID永久唯一，不同商品GID不同) | v
 GOODS_NAME | 商品名稱 | v
