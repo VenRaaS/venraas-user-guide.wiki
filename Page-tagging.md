@@ -107,7 +107,7 @@ venraas.tracking('pageload|create',{
 
 for (i = 0; i < recomd_fileds.length; i++) {
   venraas.tracking('pageload|add_rec',{
-    'id':'${recomd_fileds[i]  id}',           //Require
+    'rec':'${recomd_fileds[i]  id}',           //Require
     'method':'${recomd_fileds[i]  method}',   //Optional
     'list':'${goods id};${goods id};...'      //Optional
   });
