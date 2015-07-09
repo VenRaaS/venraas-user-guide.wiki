@@ -80,24 +80,24 @@ FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
 
 ##### Category.tsv
-Column name | Description | Comment
+Column name | Description | Required
 --- | --- | ---
-CATEGORY_NAME | 分類名稱 | required
-CATEGORY_CODE | 分類代碼 | required
-P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係) | required
-LE | [正整數值] 1, 2, 3, 4.....此分類所屬階層，Explain：1=大/2=中/3=小/…細分類 | required
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
+CATEGORY_NAME | 分類名稱 | v
+CATEGORY_CODE | 分類代碼 | v
+P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係) | v
+LE | [正整數值] 1, 2, 3, 4.....此分類所屬階層，Explain：1=大/2=中/3=小/…細分類 | v
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
 ##### GoodsCateCode.tsv
-Column name | Description
---- | --- 
-GID | 商品代碼 | required
-CATEGORY_CODE | 分類代碼 | required
+Column name | Description | Required
+--- | --- | ---
+GID | 商品代碼 | v
+CATEGORY_CODE | 分類代碼 | v
 FUNC_TYPE | 自訂分類邏輯，例如：功能分類、品牌分類、行銷分類...etc |
 INSERT_DATE | 商品置入分類時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
 DISPLAY_START_DATE | 商品於分類上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
 DISPLAY_END_DATE | 商品於分類下架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
 ##### Orderlist.tsv
 Column name | Description | 
