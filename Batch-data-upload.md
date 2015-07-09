@@ -80,7 +80,7 @@ FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
 
 ##### Category.tsv
-Column name | Description | 
+Column name | Description | Comment
 --- | --- | ---
 CATEGORY_NAME | 分類名稱 | required
 CATEGORY_CODE | 分類代碼 | required
@@ -90,7 +90,7 @@ UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09
 
 ##### GoodsCateCode.tsv
 Column name | Description
---- | ---
+--- | --- 
 GID | 商品代碼 | required
 CATEGORY_CODE | 分類代碼 | required
 FUNC_TYPE | 自訂分類邏輯，例如：功能分類、品牌分類、行銷分類...etc |
