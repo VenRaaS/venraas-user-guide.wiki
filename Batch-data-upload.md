@@ -62,22 +62,22 @@ the instruction should be executed under the the path of `$CompanyName/batch_dat
 ### Appendix
 #### Data column definition
 ##### Goods.tsv
-Column name | Description
---- | ---
-GID | 商品碼 (GID永久唯一，不同商品GID不同) | required
-GOODS_NAME | 商品名稱 | required
+Column name | Description | Required
+--- | --- | ---
+GID | 商品碼 (GID永久唯一，不同商品GID不同) | v
+GOODS_NAME | 商品名稱 | v
 GOODS_KEYWORD | 商品關鍵字串(關鍵字間用分號;分隔) | 
 GOODS_BRAND | 商品品牌 | 
-GOODS_DESCRIBE | 商品描述 | required
-GOODS_SPEC | 商品規格 (Format : Json Object ,ex: {key1:val1, "尺寸":"M", "成分":"100%羊毛" ....}) |
-AVAILABILITY | [正整數值] 0, 1 or 2. (Explain: 0='out of stock';1='in stock';2='preorder') | required
-CURRENCY | ISO 4217貨幣代碼, EX: TWD | required
-SALE_PRICE | [數值] 價格 | required
+GOODS_DESCRIBE | 商品描述 | v
+GOODS_SPEC | 商品規格 (Format : Json Object ,ex: {key1:val1, "尺寸":"M", "成分":"100%羊毛" ....}) | 
+AVAILABILITY | [正整數值] 0, 1 or 2. (Explain: 0='out of stock';1='in stock';2='preorder') | v
+CURRENCY | ISO 4217貨幣代碼, EX: TWD | v
+SALE_PRICE | [數值] 價格 | v
 PROVIDER | 供應商ID |
 BARCODE_EAN13 | barcode EAN-13 ([https://en.wikipedia.org/wiki/International_Article_Number_(EAN) EAN - International Article Number]) |
 BARCODE_UPC | barcode UPC ([https://en.wikipedia.org/wiki/Universal_Product_Code Universal Product Code])
 FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
 ##### Category.tsv
 Column name | Description | Required
