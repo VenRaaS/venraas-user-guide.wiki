@@ -80,8 +80,8 @@ FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
 
 ##### Category.tsv
-Column name | Description
---- | ---
+Column name | Description | 
+--- | --- | ---
 CATEGORY_NAME | 分類名稱 | required
 CATEGORY_CODE | 分類代碼 | required
 P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係) | required
