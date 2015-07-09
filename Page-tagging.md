@@ -105,10 +105,10 @@ venraas.tracking('pageload|create',{
   'web':'${web service id}'           //Optional
 });
 
-for (i = 0; i < recomd_fileds.length; i++) {
+for (i = 0; i < recomd_fields.length; i++) {
   venraas.tracking('pageload|add_rec',{
-    'rec':'${recomd_fileds[i]  id}',           //Require
-    'method':'${recomd_fileds[i]  method}',   //Optional
+    'rec':'${recomd_fields[i]  id}',           //Require
+    'method':'${recomd_fields[i]  method}',   //Optional
     'list':'${goods id};${goods id};...'      //Optional
   });
 }
