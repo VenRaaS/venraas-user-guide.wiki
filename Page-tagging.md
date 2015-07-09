@@ -350,13 +350,13 @@ venraas.tracking('send');
 ```
 // 附加 交易紀錄 於 行為紀錄${action} 中
 venraas.ecTransaction('${action}|add', {
-  'id':'${action id if exists}' // 購物車狀態為 Optional，訂單狀態為必要
+  'id':'${action id if exists}' // 購物車狀態為可為空值('id':'')，訂單狀態為必要值
 });
 
-// 加入一項 物品(item) 至 交易紀錄 中 , 參範例 ??
+// 加入一項 物品(item) 至 交易紀錄 中 
 venraas.ecTransaction('${action}|add_item', {
   'id':'${product/goods id}',                            // 必要
-  'rec':'${click product/goods from recommendation id}', // 必要
+  'from_rec':'${click product/goods from recommendation id}', // 必要
   'rec_name':'${name of recommendation field}'              // Optional
 });
 ```
