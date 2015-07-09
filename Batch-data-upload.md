@@ -100,22 +100,22 @@ DISPLAY_END_DATE | 商品於分類下架時間(時間格式yyyy-MM-dd hh:mm:ss, 
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
 ##### Orderlist.tsv
-Column name | Description | 
---- | --- | 
-UID | 客編 | required
-ORDER_NO | 訂單編號 | required
-SEQ | [正整數值] 訂單中物品被給予的順序號, EX: 1, 2, 3, … | required
-ORDER_DATE | 訂單日期時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
-GID | 商品碼 | required
-CURRENCY | ISO 4217貨幣代碼, EX: TWD | required
-SALE_PRICE | [數值] 物品單價 | required
-FINAL_PRICE | [數值] 最後結帳物品單價 | required
-QTY | [數值] 數量 | required
-FINAL_AMT | [數值] 小計 (AMOUNT) |
+Column name | Description | Required
+--- | --- | ---
+UID | 客編 | v
+ORDER_NO | 訂單編號 | v
+SEQ | [正整數值] 訂單中物品被給予的順序號, EX: 1, 2, 3, … | v
+ORDER_DATE | 訂單日期時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
+GID | 商品碼 | v
+CURRENCY | ISO 4217貨幣代碼, EX: TWD | v
+SALE_PRICE | [數值] 物品單價 | v
+FINAL_PRICE | [數值] 最後結帳物品單價 | v
+QTY | [數值] 數量 | v
+FINAL_AMT | [數值] 小計 (AMOUNT) | v
 PROMO_ID | 活動(促銷/行銷)代碼 |
 DC_PRICE | [數值] 折價金額 |
 DELIVERY_TYPE | 配送方式 |
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
 ##### Customer.tsv (optional)
 Column name | Description
