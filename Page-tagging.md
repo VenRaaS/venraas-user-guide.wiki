@@ -108,7 +108,7 @@ venraas.tracking('pageload|create',{
 for (i = 0; i < recomd_fields.length; i++) {
   venraas.tracking('pageload|add_rec',{
     'rec':'${recomd_fields[i]  id}',           //Require
-    'method':'${recomd_fields[i]  method}',   //Optional
+    'rec_name':'${recomd_fields[i]  name}',   //Optional
     'list':'${goods id};${goods id};...'      //Optional
   });
 }
@@ -138,7 +138,7 @@ venraas.ecTransaction('cartload|add',{
 venraas.ecTransaction('cartload|add_item',{
   'id':'${product/goods id}',                             //Require
   'from_rec':'${click product/goods from recommendation id}',  //Require
-  'method':'${method of recommendation id}'               //Optional
+  'rec_name':'${name of recommendation field}'               //Optional
 });
 
 venraas.tracking('cartload|send');
@@ -163,7 +163,7 @@ venraas.ecTransaction('checkout|add',{
 venraas.ecTransaction('checkout|add_item',{
   'id':'${product/goods id}',                            //Require
   'from_rec':'${click product/goods from recommendation id}', //Require
-  'method':'${method of recommendation id}'              //Optional
+  'rec_name':'${name of recommendation field}'              //Optional
 });
 
 venraas.tracking('checkout|send');
@@ -264,8 +264,8 @@ venraas.tracking('${action}|add',${key-value object});
 
 // 於行為紀錄${action} 中加入一筆 推薦 id 紀錄
 venraas.tracking('${action}|add_rec',{
-'id':'${recomd id_#}', // 必要
-'method':'${recomd method_#}', // Optional
+'rec':'${recomd id_#}', // 必要
+'rec_name':'${recomd field's name_#}', // Optional
 'list':'${item_#};${item_#};${item_#};...' // Optional
 });
 
@@ -328,14 +328,14 @@ venraas.tracking('pageload|create',{
 // 加入這兩行推薦欄位的資訊於頁面讀取(pageload)紀錄，
 // id 為必填欄位，method 與 list 為可選項。
 venraas.tracking('pageload|add_rec',{
-  'id':'${recomd id_1}',
-  'method':'${recomd method_1}',
+  'rec':'${recomd id_1}',
+  'rec_name':'${recomd name_1}',
   'list':'${item_1};${item_2};${item_3};...'
 });
 
 venraas.tracking('pageload|add_rec',{
-  'id':'${recomd id_2}',
-  'method':'${recomd method_2}',
+  'rec':'${recomd id_2}',
+  'rec_name':'${recomd name_2}',
   'list':'${item_4};${item_5};${item_6};...'
 });
 
@@ -357,7 +357,7 @@ venraas.ecTransaction('${action}|add', {
 venraas.ecTransaction('${action}|add_item', {
   'id':'${product/goods id}',                            // 必要
   'rec':'${click product/goods from recommendation id}', // 必要
-  'method':'${method of recommendation id}'              // Optional
+  'rec_name':'${name of recommendation field}'              // Optional
 });
 ```
 
