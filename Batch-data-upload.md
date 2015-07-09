@@ -100,8 +100,8 @@ DISPLAY_END_DATE | 商品於分類下架時間(時間格式yyyy-MM-dd hh:mm:ss, 
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | required
 
 ##### Orderlist.tsv
-Column name | Description
---- | ---
+Column name | Description | 
+--- | --- | 
 UID | 客編 | required
 ORDER_NO | 訂單編號 | required
 SEQ | [正整數值] 訂單中物品被給予的順序號, EX: 1, 2, 3, … | required
