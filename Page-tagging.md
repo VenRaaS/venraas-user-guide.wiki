@@ -137,7 +137,7 @@ venraas.ecTransaction('cartload|add',{
 
 venraas.ecTransaction('cartload|add_item',{
   'id':'${product/goods id}',                             //Require
-  'rec':'${click product/goods from recommendation id}',  //Require
+  'from_rec':'${click product/goods from recommendation id}',  //Require
   'method':'${method of recommendation id}'               //Optional
 });
 
@@ -162,7 +162,7 @@ venraas.ecTransaction('checkout|add',{
 
 venraas.ecTransaction('checkout|add_item',{
   'id':'${product/goods id}',                            //Require
-  'rec':'${click product/goods from recommendation id}', //Require
+  'from_rec':'${click product/goods from recommendation id}', //Require
   'method':'${method of recommendation id}'              //Optional
 });
 
