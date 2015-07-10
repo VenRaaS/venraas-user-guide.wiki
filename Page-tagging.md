@@ -121,10 +121,9 @@ venraas.tracking('pageload|send');
 ###### add an item to shopping cart (訪客將商品加入購物車,ex:購物車按鈕)
 ```
 venraas.tracking('cartadd|create',{
-  'uid':'${client id}',
-  'cc_session':'${session}',
-  'cc_guid':'${global unique id}',
-  'categ_code':'${category id}',      
+  'uid':'${client id}',               //Require if user login
+  'cc_session':'${session}',          //Require 
+  'cc_guid':'${global unique id}',    //Require 
   'gid':'${product/goods id}',        //Require 
   'from_rec':'${this page is from referrer page’s recommendation id}'   //Require
 });
