@@ -135,11 +135,11 @@ venraas.ecTransaction('cartload|add',{
   'id':'${cart id}'               //Require if cart id exist Or let it be blank like this( 'id':'')
 });
 
-venraas.ecTransaction('cartload|add_item',{
-  'id':'${product/goods id}',                             //Require
-  'from_rec':'${click product/goods from recommendation id}',  //Require
-  'rec_name':'${name of recommendation field}'               //Optional
-});
+for(var item in items){
+  venraas.ecTransaction('cartload|add_item',{
+    'id':'${product/goods id}',         //Require
+  });
+}
 
 venraas.tracking('cartload|send');
 ```
@@ -160,11 +160,11 @@ venraas.ecTransaction('checkout|add',{
   'id':'${order id if exists}'     //Require
 });
 
-venraas.ecTransaction('checkout|add_item',{
-  'id':'${product/goods id}',                            //Require
-  'from_rec':'${click product/goods from recommendation id}', //Require
-  'rec_name':'${name of recommendation field}'              //Optional
-});
+for(var item in items){
+  venraas.ecTransaction('cartload|add_item',{
+    'id':'${product/goods id}',    //Require
+  });
+}
 
 venraas.tracking('checkout|send');
 ```
@@ -178,10 +178,7 @@ venraas.tracking('cartadd|create',{
   'cc_guid':'${global unique id}',
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
-  'from_rec':'${this page is from referrer page’s recommendation id}',
-  'page_type':'${page type}',         //Optional
-  'device':'${device type}',
-  'web':'${web service id}'
+  'from_rec':'${this page is from referrer page’s recommendation id}'
 });
 ```
       
@@ -193,10 +190,7 @@ venraas.tracking('cartrm|create',{
   'cc_guid':'${global unique id}',
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
-  'from_rec':'${this page is from referrer page’s recommendation id}',
-  'page_type':'${page's type}',       //Optional
-  'device':'${device type}',
-  'web':'${web service id}'
+  'from_rec':'${this page is from referrer page’s recommendation id}'
 });
 ```
 
@@ -208,10 +202,7 @@ venraas.tracking('favadd|create',{
 'cc_guid':'${global unique id}',
 'categ_code':'${category id}',
 'gid':'${product/goods id}',
-'from_rec':'${this page is from referrer page’s recommendation id}',
-'page_type':'${page type}',         //Optional
-'device':'${device type}',
-'web':'${web service id}'
+'from_rec':'${this page is from referrer page’s recommendation id}'
 });
 ```
 
@@ -223,10 +214,7 @@ venraas.tracking('favrm|create',{
   'cc_guid':'${global unique id}',
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
-  'from_rec':'${this page is from referrer page’s recommendation id}',
-  'page_type':'${page type}',         //Optional
-  'device':'${device type}',
-  'web':'${web service id}'
+  'from_rec':'${this page is from referrer page’s recommendation id}'
 });
 ```
 
