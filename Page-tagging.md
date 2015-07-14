@@ -138,11 +138,15 @@ venraas.ecTransaction('cartload|add',{
 for(var item in items){
   venraas.ecTransaction('cartload|add_item',{
     'id':'${product/goods id}',         //Require
+    'from_rec':'${recommendation id_1};${recommendation id_2};...',  // Optional, Ref PS.
+    'rec_name':'${name of recommendation field}'                     // Optional
   });
 }
 
 venraas.tracking('cartload|send');
 ```
+
+PS. If you don't record values of 'from_rec' , we suggest you log [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車) action.
 
 ###### checkout completely (訪客結帳完成)
 ```
@@ -171,7 +175,7 @@ venraas.tracking('checkout|send');
 
 ##### Advanced
 
-###### add an item to shopping cart (訪客將商品加入購物車,ex:購物車按鈕)
+###### add an item to shopping cart (訪客將商品加入購物車)
 ```
 venraas.tracking('cartadd|create',{
   'uid':'${client id}',               //Require if user login
