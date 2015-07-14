@@ -118,17 +118,6 @@ for (var recomd_field in recomd_fields) {
 venraas.tracking('pageload|send');
 ```
 
-###### add an item to shopping cart (訪客將商品加入購物車,ex:購物車按鈕)
-```
-venraas.tracking('cartadd|create',{
-  'uid':'${client id}',               //Require if user login
-  'cc_session':'${session}',          //Require 
-  'cc_guid':'${global unique id}',    //Require 
-  'gid':'${product/goods id}',        //Require 
-  'from_rec':'${this page is from referrer page’s recommendation id}'   //Require
-});
-```
-
 ###### shopping cart page visited (訪客瀏覽購物車頁面)
 ```
 venraas.tracking('cartload|create',{
@@ -181,6 +170,17 @@ venraas.tracking('checkout|send');
 ```
 
 ##### Advanced
+
+###### add an item to shopping cart (訪客將商品加入購物車,ex:購物車按鈕)
+```
+venraas.tracking('cartadd|create',{
+  'uid':'${client id}',               //Require if user login
+  'cc_session':'${session}',          //Require 
+  'cc_guid':'${global unique id}',    //Require 
+  'gid':'${product/goods id}',        //Require 
+  'from_rec':'${this page is from referrer page’s recommendation id}'   //Require
+});
+```
 
 ######  remove an item from shopping cart (訪客將商品移除購物車)
 ```
