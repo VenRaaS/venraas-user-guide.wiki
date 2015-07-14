@@ -138,7 +138,7 @@ venraas.ecTransaction('cartload|add',{
 for(var item in items){
   venraas.ecTransaction('cartload|add_item',{
     'id':'${product/goods id}',         //Require
-    'from_rec':'${recommendation id_1};${recommendation id_2};...',  // Optional, Ref PS.
+    'from_rec':'${recommendation id_1};${recommendation id_2};...',  // Optional, Ref PS.If you don't record values 
     'rec_name':'${name of recommendation field}'                     // Optional
   });
 }
@@ -146,7 +146,7 @@ for(var item in items){
 venraas.tracking('cartload|send');
 ```
 
-PS. If you don't record values of 'from_rec' , we suggest you log [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車) action.
+PS. If you don't record values of 'from_rec' , we suggest you record [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車) action.
 
 ###### checkout completely (訪客結帳完成)
 ```
@@ -167,15 +167,18 @@ venraas.ecTransaction('checkout|add',{
 for(var item in items){
   venraas.ecTransaction('cartload|add_item',{
     'id':'${product/goods id}',    //Require
+    'from_rec':'${recommendation id_1};${recommendation id_2};...',  // Optional, Ref PS.If you don't record values 
+    'rec_name':'${name of recommendation field}'                     // Optional
   });
 }
 
 venraas.tracking('checkout|send');
 ```
+PS. If you don't record values of 'from_rec' , we suggest you record [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車) action.
 
 ##### Advanced
 
-###### add an item to shopping cart (訪客將商品加入購物車)
+######  add an item to shopping cart (訪客將商品加入購物車)
 ```
 venraas.tracking('cartadd|create',{
   'uid':'${client id}',               //Require if user login
