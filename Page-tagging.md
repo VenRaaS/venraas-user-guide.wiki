@@ -146,7 +146,7 @@ for(var item in items){
 venraas.tracking('cartload|send');
 ```
 
-PS. If you don't record values of 'from_rec' , we suggest you record [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車) action.
+PS. If you don't record values of 'from_rec' in .ecTransaction(), we suggest you record [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車) action.
 
 ###### checkout completely (訪客結帳完成)
 ```
@@ -174,7 +174,7 @@ for(var item in items){
 
 venraas.tracking('checkout|send');
 ```
-PS. If you don't record values of 'from_rec' , we suggest you record [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車) action.
+PS. If you don't record values of 'from_rec' in .ecTransaction(), we suggest you record [add an item to shopping cart](#add-an-item-to-shopping-cart-訪客將商品加入購物車) action.
 
 ##### Advanced
 
