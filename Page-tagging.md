@@ -165,7 +165,7 @@ venraas.ecTransaction('checkout|add',{
 });
 
 for(var item in items){
-  venraas.ecTransaction('cartload|add_item',{
+  venraas.ecTransaction('checkout|add_item',{
     'id':'${product/goods id}',    //Require
     'from_rec':'${recommendation id_1};${recommendation id_2};...',  // Optional, Ref PS.If you don't record values 
     'rec_name':'${name of recommendation field}'                     // Optional
