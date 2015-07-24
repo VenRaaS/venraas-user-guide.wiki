@@ -70,7 +70,7 @@ the instruction should be executed under the the path of `$CompanyName/batch_dat
 Column name | Description | Required
 --- | --- | ---
 GID | 商品碼 (GID永久唯一，不同商品GID不同) | v
-PGID | 母商品的GID | v
+PGID | 母商品的GID | 
 GOODS_NAME | 商品名稱 | v
 GOODS_KEYWORD | 商品關鍵字串(關鍵字間用分號;分隔) | 
 GOODS_BRAND | 商品品牌 | 
