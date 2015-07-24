@@ -9,6 +9,7 @@
 * [Upload with single command](#upload-with-single-command)
 * [Appendix](#appendix)
  * [Data column definition](#data-column-definition)
+  * [Goods.tsv](#Goods.tsv)
 
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjJra3lZc2dyc1k)
