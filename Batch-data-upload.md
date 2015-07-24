@@ -13,7 +13,7 @@
     * [Category.tsv](#categorytsv)
     * [GoodsCateCode.tsv](#goodscatecodetsv)
     * [Orderlist.tsv](#orderlisttsv)
-    * [Customer.tsv](#customer.tsv)
+    * [Customer.tsv](#customertsv-optional)
 
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjJra3lZc2dyc1k)
