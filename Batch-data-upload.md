@@ -10,6 +10,7 @@
 * [Appendix](#appendix)
  * [Data column definition](#data-column-definition)
    * [Goods.tsv](#goodstsv)
+   * [Category.tsv](#categorytsv)
 
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjJra3lZc2dyc1k)
