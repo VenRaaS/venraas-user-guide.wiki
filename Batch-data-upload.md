@@ -93,6 +93,7 @@ Column name | Description | Required
 --- | --- | ---
 GID | 商品代碼 | v
 CATEGORY_CODE | 分類代碼 | v
+SORT | 分類順序| v
 FUNC_TYPE | 自訂分類邏輯，例如：功能分類、品牌分類、行銷分類...etc |
 INSERT_DATE | 商品置入分類時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 DISPLAY_START_DATE | 商品於分類上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
