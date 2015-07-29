@@ -15,7 +15,7 @@
       * [remove an item from favorites](#remove-an-item-from-favorites-訪客將商品移除最愛)
 * [Venraas object](#venraas-object)
   * [Methods](#methods)
-    * [init_uuid()](#init_uuid)
+    * [init()](#init)
     * [tracking()](#tracking)
     * [ecTransaction()](#ectransaction)
   * [Parameters definition](#parameters-definition)
@@ -236,7 +236,7 @@ The main object `venraas` consists of methods and properties for weblog tracking
 It also provides UUID cookie setup, and is able to create one or multiple tracking and transaction (ecTransaction) logs on a single page.
 
 #### Methods
-##### init_uuid()
+##### init()
 Creates a 3rd party cookie **UUID** under the domain of **venraas.tw**.
 
 In order to access 3rd party cookie from your domain, this method creates an invisible `<iframe style="display: none;">`, and appends as a child of your page `<body>`.
@@ -244,10 +244,10 @@ In order to access 3rd party cookie from your domain, this method creates an inv
 ###### Example
 ```
 // default, append to <body>
-venraas.init_uuid();
+venraas.init();
 
 // or append to the object which is specified by id, e.g. append to <footer id=’web_footer’>
-venraas.init_uuid(’web_footer’);
+venraas.init(’web_footer’);
 ```
 
 ##### tracking()
