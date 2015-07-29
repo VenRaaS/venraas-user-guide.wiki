@@ -39,8 +39,13 @@
 <script> 
 (function() {
   var myVenraasLogs = function() {
-    venraas.init_uuid();
-    // callback, DO TRACKING LOG HERE ...
+    venraas.init();  //init() is Required for each page loading
+
+    // DO TRACKING LOG HERE ...
+    venraas.tracking('pageload|create',{
+        'uid':'${client id}', 
+        ...
+    });
   };
   
   var venraas_dt= Math.floor(Date.now()/86400000);
@@ -71,8 +76,8 @@ var myVenraasLogs = function() {
 ``` 
 venraas.tracking('pageload|create',{
   'uid':'${client id}',               //Require if user login
-  'cc_session':'${ session}',         //Require
-  'cc_guid':'${global unique id}',    //Require
+  'cc_session':'${ session}',         //Optional
+  'cc_guid':'${global unique id}',    //Optional
   'categ_le':'${category level}',     //Optional
   'categ_code':'${category id}',      //Require in goods page and category page
   'gid':'${product/goods id}',        //Require in goods page
@@ -94,8 +99,8 @@ venraas.tracking('pageload|create',{
 venraas.tracking('pageload|create',{
   'autosend':false,
   'uid':'${client id}',               //Require if user login
-  'cc_session':'${ session}',         //Require
-  'cc_guid':'${global unique id}',    //Require
+  'cc_session':'${ session}',         //Optional
+  'cc_guid':'${global unique id}',    //Optional
   'categ_le':'${category level}',     //Optional
   'categ_code':'${category id}',      //Require in goods page and category page
   'gid':'${product/goods id}',        //Require in goods page
@@ -123,8 +128,8 @@ venraas.tracking('pageload|send');
 venraas.tracking('cartload|create',{
   'autosend':false,
   'uid':'${client id}',            //Require
-  'cc_session':'${session}',       //Require
-  'cc_guid':'${global unique id}', //Require
+  'cc_session':'${session}',       //Optional
+  'cc_guid':'${global unique id}', //Optional
   'page_type':'scp',          
   'device':'${device type}',       //Optional
   'web':'${web service id}'        //Optional
@@ -153,8 +158,8 @@ PS. If you don't record the value of 'from_rec' in .ecTransaction(), we suggest 
 venraas.tracking('checkout|create',{
   'autosend':false,
   'uid':'${client id}',            //Require
-  'cc_session':'${ session}',      //Require
-  'cc_guid':'${global unique id}', //Require
+  'cc_session':'${ session}',      //Optional
+  'cc_guid':'${global unique id}', //Optional
   'page_type':'orp',
   'device':'${device type}',       //Optional
   'web':'${web service id}'        //Optional
@@ -182,8 +187,8 @@ PS. If you don't record the value of 'from_rec' in .ecTransaction(), we suggest 
 ```
 venraas.tracking('cartadd|create',{
   'uid':'${client id}',               //Require if user login
-  'cc_session':'${session}',          //Require 
-  'cc_guid':'${global unique id}',    //Require 
+  'cc_session':'${session}',          //Optional
+  'cc_guid':'${global unique id}',    //Optional
   'gid':'${product/goods id}',        //Require 
   'from_rec':'${this page is from referrer page’s recommendation id}'   //Require
 });
