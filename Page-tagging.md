@@ -190,6 +190,7 @@ venraas.tracking('cartadd|create',{
   'cc_session':'${session}',          //Optional
   'cc_guid':'${global unique id}',    //Optional
   'gid':'${product/goods id}',        //Require 
+  'sub_gid':'${goods id};${goods id};...',   //Optional
   'from_rec':'${this page is from referrer page’s recommendation id}'   //Require
 });
 ```
