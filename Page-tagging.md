@@ -237,9 +237,8 @@ It also provides UUID cookie setup, and is able to create one or multiple tracki
 
 #### Methods
 ##### init()
-Creates a 3rd party cookie **UUID** under the domain of **venraas.tw**.
-
-In order to access 3rd party cookie from your domain, this method creates an invisible `<iframe style="display: none;">`, and appends as a child of your page `<body>`.
+Creates a 3rd party cookie **venguid** under the domain of **venraas.tw**. And it also creates first party cookie **vensession**, **venguid** under your domain.
+In order to access 3rd party cookie from your domain in browser, this method creates an invisible `<iframe style="display: none;">`, and appends as a child of your page `<body>`.
 
 ###### Example
 ```
