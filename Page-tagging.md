@@ -114,7 +114,7 @@ for (var recomd_field in recomd_fields) {
   venraas.tracking('pageload|add_rec',{
     'rec':'${recomd id}',                  //Require
     'rec_name':'${recomd_field name}',     //Optional
-    'list':'${goods id};${goods id};...'   //Optional
+    'list':'${goods id},${goods id},...'   //Optional
   });
 }
 
@@ -143,7 +143,7 @@ venraas.ecTransaction('cartload|add',{
 for(var item in items){
   venraas.ecTransaction('cartload|add_item',{
     'id':'${product/goods id}',         //Require
-    'from_rec':'${recommendation id_1};${recommendation id_2};...',  // Optional, Ref PS.If you don't record values 
+    'from_rec':'${recommendation id_1},${recommendation id_2},...',  // Optional, Ref PS.If you don't record values 
     'rec_name':'${name of recommendation field}'                     // Optional
   });
 }
@@ -172,7 +172,7 @@ venraas.ecTransaction('checkout|add',{
 for(var item in items){
   venraas.ecTransaction('checkout|add_item',{
     'id':'${product/goods id}',    //Require
-    'from_rec':'${recommendation id_1};${recommendation id_2};...',  // Optional, Ref PS.If you don't record values 
+    'from_rec':'${recommendation id_1},${recommendation id_2},...',  // Optional, Ref PS.If you don't record values 
     'rec_name':'${name of recommendation field}'                     // Optional
   });
 }
@@ -190,7 +190,7 @@ venraas.tracking('cartadd|create',{
   'cc_session':'${session}',          //Optional
   'cc_guid':'${global unique id}',    //Optional
   'gid':'${product/goods id}',        //Require 
-  'sub_gid':'${goods id};${goods id};...',   //Optional
+  'sub_gid':'${goods id},${goods id},...',   //Optional
   'from_rec':'${this page is from referrer page’s recommendation id}'   //Require
 });
 ```
@@ -266,7 +266,7 @@ venraas.tracking('${action}|add',${key-value object});
 venraas.tracking('${action}|add_rec',{
     'rec':'${recomd id}',                  //Require
     'rec_name':'${recomd_field name}',     //Optional
-    'list':'${goods id};${goods id};...'   //Optional
+    'list':'${goods id},${goods id},...'   //Optional
   });
 }
 
