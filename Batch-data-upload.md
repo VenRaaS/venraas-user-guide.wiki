@@ -72,7 +72,7 @@ Column name | Description | Required
 GID | 商品碼 (GID永久唯一，不同商品GID不同) | v
 PGID | 母商品的GID (若為多值，以逗號分隔) | 
 GOODS_NAME | 商品名稱 | v
-GOODS_KEYWORD | 商品關鍵字串(關鍵字間用分號;分隔) | 
+GOODS_KEYWORD | 商品關鍵字串(關鍵字間用逗號,分隔) | 
 GOODS_BRAND | 商品品牌 | 
 GOODS_DESCRIBE | 商品描述 | v
 GOODS_SPEC | 商品規格 (Format : Json Object ,ex: {key1:val1, "尺寸":"M", "成分":"100%羊毛" ....}) | 
