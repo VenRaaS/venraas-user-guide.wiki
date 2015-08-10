@@ -247,7 +247,10 @@ In order to access 3rd party cookie from your domain in browser, this method cre
 venraas.init();
 
 // or append to the object which is specified by id, e.g. append to <footer id=’web_footer’>
-venraas.init(’web_footer’);
+venraas.init({'tagID':'web_footer'});
+
+// or if your website cross more than one sub domain name, specify a domain name for venraas.
+venraas.init( {'domainName':'.yousite.com.tw', 'tagID':'web_footer'} );
 ```
 
 ##### tracking()
