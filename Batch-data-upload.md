@@ -56,7 +56,7 @@ All files should follows the format below:
 * column delimiter: `TAB`
 * file extension: .tsv
 * file encoding: UTF-8
-* fewline character: `LF` (0Ah - ASCII)
+* newline character: `LF` (0Ah - ASCII)
 
 ### Upload with single command
 `source upload.sh`
