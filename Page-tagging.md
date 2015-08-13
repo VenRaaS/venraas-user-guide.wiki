@@ -39,7 +39,7 @@
 <script> 
 (function() {
   var myVenraasLogs = function() {
-    venraas.init();  //init() is Required for each page loading
+    venraas.init({'domainName':'.yousite.com.tw'});  //init() is Required for each page loading
 
     // DO TRACKING LOG HERE ...
     venraas.tracking('pageload|create',{
@@ -244,13 +244,12 @@ In order to access 3rd party cookie from your domain in browser, this method cre
 ###### Example
 ```
 // default, append to <body>
-venraas.init();
+// your website may be cross more than one sub-domain name, specify your domain name for venraas.
+venraas.init({'domainName':'.yousite.com.tw'});
 
 // or append to the object which is specified by id, e.g. append to <footer id=’web_footer’>
-venraas.init({'tagID':'web_footer'});
+venraas.init({'domainName':'.yousite.com.tw', 'tagID':'web_footer'});
 
-// or if your website cross more than one sub domain name, specify a domain name for venraas.
-venraas.init( {'domainName':'.yousite.com.tw', 'tagID':'web_footer'} );
 ```
 
 ##### tracking()
