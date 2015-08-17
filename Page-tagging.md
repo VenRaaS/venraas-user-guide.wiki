@@ -53,13 +53,22 @@
   venraas_script.type = 'text/javascript';
   venraas_script.src = ('https:' == document.location.protocol ? 'https://' :'http://') + 'libs.venraas.tw/js/venraaspt.min.js?_='+venraas_dt;
   venraas_script.async = true;
-  venraas_script.onreadystatechange = function () {
-      //for ie7, 8
-      if (this.readyState == 'loaded') {  myVenraasLogs();  }
-   };
-  venraas_script.onload = myVenraasLogs;
+
+  // Handle Script loading
+  var venraas_script_done = false;
+  venraas_script.onload = venraas_script.onreadystatechange = function() {
+    if ( !venraas_script_done && (this.readyState === "loaded" || !this.readyState) ) {
+      venraas_script_done = true;
+      myVenraasLogs(); 
+      // Handle memory leak in IE
+      venraas_script.onload = venraas_script.onreadystatechange = null;
+    }
+  };
+
   var head = document.getElementsByTagName('head')[0];
-  head.appendChild(venraas_script);
+  if(head){  
+    head.appendChild(venraas_script);
+  }
 })();
 </script>
 ```
