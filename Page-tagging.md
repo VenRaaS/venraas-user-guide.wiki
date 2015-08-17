@@ -62,7 +62,6 @@
     if ( !venraas_script_done && (this.readyState === "loaded" || !this.readyState) ) {
       venraas_script_done = true;
       myVenraasLogs(); 
-      // Handle memory leak in IE
       venraas_script.onload = venraas_script.onreadystatechange = null;
     }
   };
