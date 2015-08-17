@@ -53,7 +53,10 @@
   venraas_script.type = 'text/javascript';
   venraas_script.src = ('https:' == document.location.protocol ? 'https://' :'http://') + 'libs.venraas.tw/js/venraaspt.min.js?_='+venraas_dt;
   venraas_script.async = true;
-  venraas_script.onreadystatechange = myVenraasLogs;
+  venraas_script.onreadystatechange = function () {
+      //for ie7, 8
+      if (this.readyState == 'loaded') {  myVenraasLogs();  }
+   };
   venraas_script.onload = myVenraasLogs;
   var head = document.getElementsByTagName('head')[0];
   head.appendChild(venraas_script);
