@@ -39,13 +39,15 @@
 <script> 
 (function() {
   var myVenraasLogs = function() {
-    venraas.init({'domainName':'.yousite.com.tw'});  //init() is Required for each page loading
+    try{
+      venraas.init({'domainName':'.yousite.com.tw'});  //init() is Required for each page loading
 
-    // DO TRACKING LOG HERE ...
-    venraas.tracking('pageload|create',{
+      // DO TRACKING LOG HERE ...
+      venraas.tracking('pageload|create',{
         'uid':'${client id}', 
         ...
-    });
+      });
+    }catch(e){}
   };
   
   var venraas_dt= Math.floor(Date.now()/86400000);
