@@ -53,7 +53,7 @@
   var venraas_dt= Math.floor(Date.now()/86400000);
   var venraas_script = document.createElement('script');
   venraas_script.type = 'text/javascript';
-  venraas_script.src = ('https:' == document.location.protocol ? 'https://' :'http://') + 'libs.venraas.tw/js/venraaspt.min.js?_='+venraas_dt;
+  venraas_script.src = 'https://libs.venraas.tw/js/venraaspt.min.js?_='+venraas_dt;
   venraas_script.async = true;
 
   // Handle Script loading
