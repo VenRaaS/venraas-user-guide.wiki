@@ -49,27 +49,31 @@
       });
     }catch(e){}
   };
-  
-  var venraas_dt= Math.floor((new Date()).getTime()/86400000);
-  var venraas_script = document.createElement('script');
-  venraas_script.type = 'text/javascript';
-  venraas_script.src = 'https://libs.venraas.tw/js/venraaspt.min.js?_='+venraas_dt;
-  venraas_script.async = true;
+  try{
+    var venraas_dt= Math.floor((new Date()).getTime()/86400000);
+    var venraas_script = document.createElement('script');
+    venraas_script.type = 'text/javascript';
+    venraas_script.src = 'https://libs.venraas.tw/js/venraaspt.min.js?_='+venraas_dt;
+    venraas_script.async = true;
 
-  // Handle Script loading
-  var venraas_script_done = false;
-  venraas_script.onload = venraas_script.onreadystatechange = function() {
-    if ( !venraas_script_done && (this.readyState === "loaded" || this.readyState === "complete" || !this.readyState) ) {
-      venraas_script_done = true;
-      myVenraasLogs(); 
-      venraas_script.onload = venraas_script.onreadystatechange = null;
+    // Handle Script loading
+    var venraas_script_done = false;
+    venraas_script.onload = venraas_script.onreadystatechange = function() {
+     if ( !venraas_script_done && (this.readyState === "loaded" || this.readyState === "complete" || !this.readyState) ) {
+        venraas_script_done = true;
+        myVenraasLogs(); 
+        venraas_script.onload = venraas_script.onreadystatechange = null;
+      }
+    };
+
+    var head = document.getElementsByTagName('head')[0];
+    if(head){  
+      head.appendChild(venraas_script);
     }
-  };
 
-  var head = document.getElementsByTagName('head')[0];
-  if(head){  
-    head.appendChild(venraas_script);
   }
+  catch(e){}
+  
 })();
 </script>
 ```
