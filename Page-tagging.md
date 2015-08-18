@@ -59,7 +59,7 @@
   // Handle Script loading
   var venraas_script_done = false;
   venraas_script.onload = venraas_script.onreadystatechange = function() {
-    if ( !venraas_script_done && (this.readyState === "loaded" || !this.readyState) ) {
+    if ( !venraas_script_done && (this.readyState === "loaded" || this.readyState === "complete" || !this.readyState) ) {
       venraas_script_done = true;
       myVenraasLogs(); 
       venraas_script.onload = venraas_script.onreadystatechange = null;
