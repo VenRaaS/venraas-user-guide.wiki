@@ -50,7 +50,7 @@
     }catch(e){}
   };
   
-  var venraas_dt= (new Date()).getFullYear().toString()+ (new Date()).getMonth().toString()+(new Date()).getDate().toString();
+  var venraas_dt= Math.floor((new Date()).getTime()/86400000);
   var venraas_script = document.createElement('script');
   venraas_script.type = 'text/javascript';
   venraas_script.src = 'https://libs.venraas.tw/js/venraaspt.min.js?_='+venraas_dt;
