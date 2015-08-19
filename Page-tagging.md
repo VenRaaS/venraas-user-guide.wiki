@@ -81,7 +81,7 @@
 All methods invocation should be placed into callback function block, see as below.
 ```
 var myVenraasLogs = function() {
-  venraas.init();
+  venraas.init({'domainName':'.yousite.com.tw'});
   // DO TRACKING LOG HERE ...
 };
 ```
