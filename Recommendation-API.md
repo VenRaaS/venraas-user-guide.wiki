@@ -1,6 +1,20 @@
 ### TOC
 
 ### Input Format
+Parameters | Description | Comments
+--- | --- | ---
+gid | Goods Code |
+uid | Customer Number | 
+page_type | p | {p, cap, gop, ...}
+categ_code | category code | 
+vensession | session ID	|
+venguid	| globally unique identifier |
+topk | number of response goods object |
+device_id | recognition flag |	{1:PC, 2:Mobile}
+coords_lat | Latitude of device coordinates	
+coords_lon | Longitude of device coordinates
+#### Example
+
 
 ### Output Format
 #### Field definition
