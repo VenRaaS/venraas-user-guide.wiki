@@ -1,11 +1,12 @@
 ### TOC
-* [Overview](#Overview)
+* [Request format](#input-format)
+* [Response format](#output-format)
 
-### Input Format
+### Request format
 #### Example
 ```
 GET
-https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319vensession=&venguid=&device_id=1&token=GlaHquq0
+https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319&vensession=&venguid=&device_id=1&token=GlaHquq0
 ```
 
 #### Parameters definition
@@ -27,7 +28,7 @@ geo_lat | Latitude of the device | |
 geo_lon | Longitude of the device | |
 token | the company ID which is generated from VenRaaS | | v
 
-### Output Format
+### Response format
 
 #### Example
 ```
