@@ -29,7 +29,7 @@ https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop
 
 
 #### Parameters definition
-Parameter | Description | Sample | Required
+Name| Description | Sample | Required
 --- | --- | --- | ---
 gid | goods code | | 
 uid | customer id | |
@@ -77,7 +77,7 @@ token | the company ID | | v
 ```
 
 #### Fields definition
-Field | Description 
+Name| Description 
 --- | --- 
 recomd_id | recommendation log id  
 recomd_list | an array which contains recommendation items
