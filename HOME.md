@@ -4,3 +4,4 @@
 
 * [Batch data upload](wiki/Batch-data-upload)
 * [Page tagging - user behavioral tracking](wiki/page-tagging)
+* [Recommendation API](wiki/recommendation-api)
