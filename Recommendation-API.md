@@ -26,7 +26,7 @@ topk | number of response objects | |
 device_id | device recognition flag |	{1:PC, 2:Mobile} | | v
 geo_lat | Latitude of the device | |
 geo_lon | Longitude of the device | |
-token | the company ID which is generated from VenRaaS | | v
+token | the company ID | | v
 
 ### Response format
 
