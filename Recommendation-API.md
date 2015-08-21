@@ -3,7 +3,7 @@
 ### Input Format
 #### Example
 ```
-http://venraas.org/cupido/api/recomd/goods?gid=&uid=&page_type=&categ_code=&categ_le=&w_categ_code
+http://venraas.org/cupido/api/recomd/goods?gid=&uid=&page_type=&categ_code=&categ_le=&w_categ_code=&w_categ_le=
 ```
 
 #### Field definition
