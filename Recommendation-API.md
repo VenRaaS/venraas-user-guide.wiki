@@ -3,6 +3,8 @@
 ### Input Format
 #### Example
 
+
+#### Field definition
 Parameters | Description | Comments
 --- | --- | ---
 gid | Goods Code |
@@ -18,18 +20,6 @@ coords_lon | Longitude of device coordinates
 
 
 ### Output Format
-#### Field definition
-Field | Description 
---- | --- 
-recomd_id | recommendation log id  
-recomd_list | an array which contains recommendation items
-id | item id
-name | item name
-score | item ranking score
-categ_code | null
-method | null
-why | null
-group_id | null
 
 #### Example
 ```
@@ -57,3 +47,16 @@ group_id | null
     ]
 }
 ```
+
+#### Field definition
+Field | Description 
+--- | --- 
+recomd_id | recommendation log id  
+recomd_list | an array which contains recommendation items
+id | item id
+name | item name
+score | item ranking score
+categ_code | null
+method | null
+why | null
+group_id | null
