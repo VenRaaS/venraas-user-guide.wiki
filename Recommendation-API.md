@@ -3,7 +3,7 @@
 ### Input Format
 #### Example
 ```
-http://localhost:9200/twitter/tweet/_search?q=user:kimchy'
+http://venraas.org/cupido/api/recomd/
 ```
 
 #### Field definition
