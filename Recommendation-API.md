@@ -1,6 +1,6 @@
 ### TOC
-* [Request format](#input-format)
-* [Response format](#output-format)
+* [Request format](#request-format)
+* [Response format](#response-format)
 
 ### Request format
 #### Example
