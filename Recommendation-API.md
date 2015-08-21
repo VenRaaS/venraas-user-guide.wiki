@@ -2,7 +2,9 @@
 
 ### Input Format
 #### Example
-
+```
+http://localhost:9200/twitter/tweet/_search?q=user:kimchy'
+```
 
 #### Field definition
 Parameters | Description | Comments
