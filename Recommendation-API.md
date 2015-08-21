@@ -15,7 +15,7 @@ Parameters | Description | Sample | Required
 gid | goods code | | 
 uid | customer id | |
 aid | algorithm id | |
-page_type | page type | {p, cap, gop, ...} | v
+page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type) | {p, cap, gop, ...} | v
 categ_code | category code | |
 categ_le | category level | |
 w_categ_code | white list category code | |
