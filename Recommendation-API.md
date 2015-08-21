@@ -11,6 +11,9 @@ gid | Goods Code |
 uid | Customer Number | 
 page_type | p | {p, cap, gop, ...}
 categ_code | category code | 
+categ_le | category code | 
+w_categ_code | category code | 
+w_categ_le | category code | 
 vensession | session ID	|
 venguid	| globally unique identifier |
 topk | number of response goods object |
