@@ -17,11 +17,11 @@ categ_le | category level | |
 w_categ_code | white list category code | |
 w_categ_le | white list category level | |
 vensession | session ID	| |
-venguid	| globally unique identifier | |
-topk | number of response goods object | |
-device_id | recognition flag |	{1:PC, 2:Mobile} | |
-geo_lat | Latitude of the device coordinates | |
-geo_lon | Longitude of device coordinates | |
+venguid	| globally unique identifier | | 
+topk | number of response objects | | 
+device_id | recognition flag |	{1:PC, 2:Mobile} | | v
+geo_lat | Latitude of the device | |
+geo_lon | Longitude of the device | |
 token | the company ID which is generated from VenRaaS | | v
 
 ### Output Format
