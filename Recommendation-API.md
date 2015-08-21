@@ -10,16 +10,16 @@ http://venraas.org/cupido/api/recomd/goods?gid=&uid=&page_type=&categ_code=&cate
 Parameters | Description | Sample | Required
 --- | --- | --- | ---
 gid | Goods Code | | 
-uid | Customer Number | |
-page_type | p | {p, cap, gop, ...} |
+uid | Customer Number if login | |
+page_type | page type | {p, cap, gop, ...} | v
 categ_code | category code | |
 categ_le | category level | |
 w_categ_code | white list category code | |
 w_categ_le | white list category level | |
-vensession | session ID	| |
-venguid	| globally unique identifier | | 
+vensession | session id	| | v
+venguid	| global unique id | |  v
 topk | number of response objects | | 
-device_id | recognition flag |	{1:PC, 2:Mobile} | | v
+device_id | device recognition flag |	{1:PC, 2:Mobile} | | v
 geo_lat | Latitude of the device | |
 geo_lon | Longitude of the device | |
 token | the company ID which is generated from VenRaaS | | v
