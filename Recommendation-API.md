@@ -3,7 +3,7 @@
 * [Response format](#response-format)
 
 ### Overview
-![](https://drive.google.com/open?id=0B78KhWqVkVmtNmY4eE1tckVYT0E)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtNmY4eE1tckVYT0E)
 
 ### Request format
 #### Examples
