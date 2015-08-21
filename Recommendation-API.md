@@ -1,9 +1,11 @@
 ### TOC
+* [Overview](#Overview)
 
 ### Input Format
 #### Example
 ```
-http://venraas.org/cupido/api/recomd/goods?gid=&uid=&page_type=&categ_code=&categ_le=&vensession=&venguid=&topk=&device_id=&token=GlaHquq0&
+GET
+https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319vensession=&venguid=&device_id=1&token=GlaHquq0
 ```
 
 #### Parameters definition
