@@ -13,7 +13,7 @@ gid | Goods Code |
 uid | Customer Number | 
 page_type | p | {p, cap, gop, ...}
 categ_code | category code | 
-categ_le | category code | 
+categ_le | category level | 
 w_categ_code | category code | 
 w_categ_le | category code | 
 vensession | session ID	|
