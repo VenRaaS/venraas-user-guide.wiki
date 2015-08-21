@@ -6,8 +6,8 @@
 http://venraas.org/cupido/api/recomd/goods?gid=&uid=&page_type=&categ_code=&categ_le=&vensession=&venguid=&topk=&device_id=&coords_lat=&coords_lon=
 ```
 
-#### Field definition
-Parameters | Description | Comments
+#### Parameters definition
+Parameters | Description | Sample | Required
 --- | --- | ---
 gid | Goods Code |
 uid | Customer Number | 
