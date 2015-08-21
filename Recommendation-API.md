@@ -14,8 +14,8 @@ uid | Customer Number |
 page_type | p | {p, cap, gop, ...}
 categ_code | category code | 
 categ_le | category level | 
-w_categ_code | category code | 
-w_categ_le | category code | 
+w_categ_code | white list category code | 
+w_categ_le | white list category level | 
 vensession | session ID	|
 venguid	| globally unique identifier |
 topk | number of response goods object |
