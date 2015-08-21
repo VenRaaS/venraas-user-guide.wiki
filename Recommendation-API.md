@@ -3,26 +3,26 @@
 ### Input Format
 #### Example
 ```
-http://venraas.org/cupido/api/recomd/goods?gid=&uid=&page_type=&categ_code=&categ_le=&vensession=&venguid=&topk=&device_id=&coords_lat=&coords_lon=
+http://venraas.org/cupido/api/recomd/goods?gid=&uid=&page_type=&categ_code=&categ_le=&vensession=&venguid=&topk=&device_id=&token=GlaHquq0&
 ```
 
 #### Parameters definition
 Parameters | Description | Sample | Required
---- | --- | ---
-gid | Goods Code |
-uid | Customer Number | 
-page_type | p | {p, cap, gop, ...}
-categ_code | category code | 
-categ_le | category level | 
-w_categ_code | white list category code | 
-w_categ_le | white list category level | 
-vensession | session ID	|
-venguid	| globally unique identifier |
-topk | number of response goods object |
-device_id | recognition flag |	{1:PC, 2:Mobile}
-coords_lat | Latitude of device coordinates
-coords_lon | Longitude of device coordinates
-
+--- | --- | --- | ---
+gid | Goods Code | | 
+uid | Customer Number | |
+page_type | p | {p, cap, gop, ...} |
+categ_code | category code | |
+categ_le | category level | |
+w_categ_code | white list category code | |
+w_categ_le | white list category level | |
+vensession | session ID	| |
+venguid	| globally unique identifier | |
+topk | number of response goods object | |
+device_id | recognition flag |	{1:PC, 2:Mobile} | |
+geo_lat | Latitude of the device coordinates | |
+geo_lon | Longitude of device coordinates | |
+token | the company ID which is generated from VenRaaS | | v
 
 ### Output Format
 
