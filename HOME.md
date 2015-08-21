@@ -1,6 +1,6 @@
 ### Data Ingestion
          
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtTGNFRTBBT0dWU3c)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtb25qZnpQd0hMdFk)
 
 * [Batch data upload](wiki/Batch-data-upload)
 * [Page tagging - user behavioral tracking](wiki/page-tagging)
