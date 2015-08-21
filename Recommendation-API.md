@@ -9,8 +9,9 @@ http://venraas.org/cupido/api/recomd/goods?gid=&uid=&page_type=&categ_code=&cate
 #### Parameters definition
 Parameters | Description | Sample | Required
 --- | --- | --- | ---
-gid | Goods Code | | 
-uid | Customer Number if login | |
+gid | goods code | | 
+uid | customer id | |
+aid | algorithm id | |
 page_type | page type | {p, cap, gop, ...} | v
 categ_code | category code | |
 categ_le | category level | |
