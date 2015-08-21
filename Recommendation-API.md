@@ -3,15 +3,30 @@
 * [Response format](#response-format)
 
 ### Request format
-#### Example - GET with URI parameters
+#### Examples
+##### POST with Json form
+```
+POST
+https://venraas.org/cupido/api/recomd/goods
+
+{  
+    "gid":"3951090",
+    "uid":"u00101",
+    "page_type":"gop",
+    "categ_code":"c225319",
+    "vensession":"6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+    "venguid":"550e8400-e29b-41d4-a716-446655440000",
+    "device_id":1,
+    "token":"GlaHquq0"
+}
+```
+
+##### GET with URI parameters
 ```
 GET
 https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319&vensession=6c84fb90-12c4-11e1-840d-7b25c5ee775a&venguid=550e8400-e29b-41d4-a716-446655440000&device_id=1&token=GlaHquq0
 ```
 
-#### Example - POST with Json form
-```
-```
 
 #### Parameters definition
 Parameters | Description | Sample | Required
@@ -69,7 +84,7 @@ recomd_list | an array which contains recommendation items
 id | item id
 name | item name
 score | item ranking score
-categ_code | null
-method | null
-why | null
-group_id | null
+categ_code | the category code to which item belongs
+method | the methodology of the recommendation 
+why | recommendation reason
+group_id | recommendation group
