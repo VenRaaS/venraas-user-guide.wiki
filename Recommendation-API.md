@@ -35,23 +35,23 @@ https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop
 
 
 #### Parameters definition
-Name| Description | Sample | Required
---- | --- | --- | ---
-token | the company ID | | v
-page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | "p", "cap" or "gop" ... | v
-vensession | session id	| | v
-venguid	| global unique id | |  v
-device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type) | "pc", "mb" or "mbe" ... | | v
-gid | goods code | | 
-uid | customer id | |
-aid | algorithm id | |
-categ_code | category code | |
-categ_le | category level | |
-is_res | restrict recommendation item within $categ_code | true or false | 
-topk | number of response objects | | 
-geo_lat | Latitude of the device | |
-geo_lon | Longitude of the device | |
-checkout_list| checkout item list | ["g3234744", "g4150596", "g4780830"] | 
+Name| Description | default | Sample | Required
+--- | --- | --- | --- | ---
+token | the company ID | | | v
+page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | | "p", "cap" or "gop" ... | v
+vensession | session id	| | | v
+venguid	| global unique id | | |  v
+device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | | "pc", "mb" or "mbe" ... | | v
+gid | goods code | | | 
+uid | customer id | | |
+aid | algorithm id | | |
+categ_code | category code | | |
+categ_le | category level | | |
+is_res | restrict recommendation item within the $categ_code | false | | 
+topk | number of response objects | | | 
+geo_lat | Latitude of the device | | |
+geo_lon | Longitude of the device | | |
+checkout_list | checkout item list | | ["g3234744", "g4150596", "g4780830"] | 
 
 ### Response format
 
