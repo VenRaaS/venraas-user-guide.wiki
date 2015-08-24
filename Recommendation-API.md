@@ -52,6 +52,7 @@ device_id | device recognition flag |	{1:PC, 2:Mobile} | | v
 geo_lat | Latitude of the device | |
 geo_lon | Longitude of the device | |
 token | the company ID | | v
+checkout_list| checkout item list | | 
 
 ### Response format
 
