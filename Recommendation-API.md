@@ -48,7 +48,7 @@ aid | algorithm id | | |
 categ_code | category code | | |
 categ_le | category level | | |
 is_res | restrict recommendation item within the $categ_code | false | | 
-topk | number of response objects | | | 
+topk | number of response objects | 15 | | 
 geo_lat | Latitude of the device | | |
 geo_lon | Longitude of the device | | |
 checkout_list | checkout item list | | ["g3234744", "g4150596", "g4780830"] | 
