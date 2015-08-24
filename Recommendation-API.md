@@ -41,7 +41,7 @@ token | the company ID | | v
 page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | {p, cap, gop, ...} | v
 vensession | session id	| | v
 venguid	| global unique id | |  v
-device | [device type](#/venraas-user-guide/wiki/Page-tagging#definition-of-device-type) | {"pc", "mb", "mbe", ...} | | v
+device | [device type](#/wiki/Page-tagging#definition-of-device-type) | {"pc", "mb", "mbe", ...} | | v
 gid | goods code | | 
 uid | customer id | |
 aid | algorithm id | |
