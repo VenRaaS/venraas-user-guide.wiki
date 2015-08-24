@@ -38,10 +38,10 @@ https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop
 Name| Description | Sample | Required
 --- | --- | --- | ---
 token | the company ID | | v
-page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | {p, cap, gop, ...} | v
+page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | "p", "cap" or "gop" ... | v
 vensession | session id	| | v
 venguid	| global unique id | |  v
-device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type) | {"pc", "mb", "mbe", ...} | | v
+device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type) | "pc", "mb" or "mbe" ... | | v
 gid | goods code | | 
 uid | customer id | |
 aid | algorithm id | |
