@@ -37,21 +37,21 @@ https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop
 #### Parameters definition
 Name| Description | Sample | Required
 --- | --- | --- | ---
+token | the company ID | | v
+page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | {p, cap, gop, ...} | v
+vensession | session id	| | v
+venguid	| global unique id | |  v
+device_id | device recognition flag | {1:PC, 2:Mobile} | | v
 gid | goods code | | 
 uid | customer id | |
 aid | algorithm id | |
-page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | {p, cap, gop, ...} | v
 categ_code | category code | |
 categ_le | category level | |
 w_categ_code | white list category code | |
 w_categ_le | white list category level | |
-vensession | session id	| | v
-venguid	| global unique id | |  v
 topk | number of response objects | | 
-device_id | device recognition flag |	{1:PC, 2:Mobile} | | v
 geo_lat | Latitude of the device | |
 geo_lon | Longitude of the device | |
-token | the company ID | | v
 checkout_list| checkout item list | ["g3234744", "g4150596", "g4780830"] | 
 
 ### Response format
