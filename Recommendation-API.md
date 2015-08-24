@@ -47,8 +47,7 @@ uid | customer id | |
 aid | algorithm id | |
 categ_code | category code | |
 categ_le | category level | |
-w_categ_code | white list category code | |
-w_categ_le | white list category level | |
+is_res | restrict recommendation item within $categ_code | true or false | 
 topk | number of response objects | | 
 geo_lat | Latitude of the device | |
 geo_lon | Longitude of the device | |
