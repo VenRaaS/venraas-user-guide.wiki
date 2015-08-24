@@ -22,7 +22,7 @@ https://venraas.org/cupido/api/recomd/goods
     "categ_code":"c225319",
     "vensession":"6c84fb90-12c4-11e1-840d-7b25c5ee775a",
     "venguid":"550e8400-e29b-41d4-a716-446655440000",
-    "device_id":1,
+    "device":1,
     "token":"GlaHquq0"
 }
 ```
@@ -41,7 +41,7 @@ token | the company ID | | v
 page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | {p, cap, gop, ...} | v
 vensession | session id	| | v
 venguid	| global unique id | |  v
-device | device recognition flag | {1:PC, 2:Mobile} | | v
+device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type) | {1:PC, 2:Mobile} | | v
 gid | goods code | | 
 uid | customer id | |
 aid | algorithm id | |
