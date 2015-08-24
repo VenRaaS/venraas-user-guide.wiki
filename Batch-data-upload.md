@@ -81,7 +81,7 @@ AVAILABILITY | [正整數值] 0, 1 or 2. (Explain: 0='out of stock';1='in stock'
 CURRENCY | ISO 4217貨幣代碼, EX: TWD | v 
 SALE_PRICE | [數值] 價格 | v
 PROVIDER | 供應商ID | 
-BARCODE_EAN13 | barcode EAN-13 ([https://en.wikipedia.org/wiki/International_Article_Number_(EAN) EAN - International Article Number]) | 
+BARCODE_EAN13 | [EAN - International Article Number](https://en.wikipedia.org/wiki/International_Article_Number_(EAN))  | 
 BARCODE_UPC | barcode UPC ([https://en.wikipedia.org/wiki/Universal_Product_Code Universal Product Code])
 FIRST_RTS_DATE | 首次上架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | 
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
