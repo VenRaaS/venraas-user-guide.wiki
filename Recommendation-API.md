@@ -19,7 +19,7 @@ https://venraas.org/cupido/api/recomd/goods
     "gid":"3951090",
     "uid":"u00101",
     "page_type":"gop",
-    "categ_code":"c225319",
+    "category_code":"c225319",
     "vensession":"6c84fb90-12c4-11e1-840d-7b25c5ee775a",
     "venguid":"550e8400-e29b-41d4-a716-446655440000",
     "device":"pc",
@@ -30,7 +30,7 @@ https://venraas.org/cupido/api/recomd/goods
 ##### GET with URI parameters
 ```
 GET
-https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319&vensession=6c84fb90-12c4-11e1-840d-7b25c5ee775a&venguid=550e8400-e29b-41d4-a716-446655440000&device_id=1&token=GlaHquq0
+https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&category_code=c225319&vensession=6c84fb90-12c4-11e1-840d-7b25c5ee775a&venguid=550e8400-e29b-41d4-a716-446655440000&device_id=1&token=GlaHquq0
 ```
 
 
@@ -45,9 +45,9 @@ device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-t
 gid | goods code | | | 
 uid | customer id | | |
 aid | algorithm id | | |
-categ_code | category code | | |
-categ_le | category level | | |
-is_res | restrict recommendation item within the $categ_code | false | | 
+category_code | category code | | |
+category_le | category level | | |
+is_res | restrict recommendation item within the $category_code | false | | 
 topk | number of response objects | 15 | | 
 geo_lat | Latitude of the device | | |
 geo_lon | Longitude of the device | | |
@@ -64,7 +64,7 @@ checkout_list | checkout item list | | ["g3234744", "g4150596", "g4780830"] |
             "id":3364738,
             "name":"【Apacer宇瞻】32GB AH223白色達人隨身碟-速達",
             "score":0.0,
-            "categ_code":null,
+            "category_code":null,
             "method":null,
             "why":null,
             "group_id":null
@@ -73,7 +73,7 @@ checkout_list | checkout item list | | ["g3234744", "g4150596", "g4780830"] |
             "id":2427235,
             "name":"【wenstom】microUSB/USB雙頭 32G 手機隨身碟/雙頭碟",
             "score":0.0,
-            "categ_code":null,
+            "category_code":null,
             "method":null,
             "why":null,
             "group_id":null
@@ -90,7 +90,7 @@ recomd_list | an array which contains recommendation items
 id | item id
 name | item name
 score | item ranking score
-categ_code | the category code to which item belongs
+category_code | the category code which item belongs to
 method | the methodology of the recommendation 
 why | recommendation reason
 group_id | recommendation group
