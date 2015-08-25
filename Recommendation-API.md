@@ -42,7 +42,7 @@ page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-
 vensession | session id	| | | v
 venguid	| global unique id | | |  v
 device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | | "pc", "mb" or "mbe" ... | | v
-gid | goods code | | | 
+gid | goods id (goods code) | | | 
 uid | customer id | | |
 aid | algorithm id | | |
 category_code | category code | | |
@@ -87,9 +87,9 @@ Name| Description
 --- | --- 
 recomd_id | recommendation log id  
 recomd_list | an array which contains recommendation items
-id | item id
-name | item name
-score | item ranking score
+id | item (goods) id
+name | item (goods) name
+score | item (goods) ranking score
 category_code | the category code which item belongs to
 method | the methodology of the recommendation 
 why | recommendation reason
