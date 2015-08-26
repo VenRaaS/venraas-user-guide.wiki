@@ -47,7 +47,7 @@ uid | customer id | | |
 aid | algorithm id | | |
 category_code | category code | | |
 category_le | category level | | |
-res_category_code | restrict recommendation item belongs to the $category_code | | | 
+res_category_code | recommendation items belong to the $res_category_code | | | 
 topk | number of response objects | 15 | | 
 geo_lat | Latitude of the device | | |
 geo_lon | Longitude of the device | | |
