@@ -47,7 +47,7 @@ uid | customer id | | |
 aid | algorithm id | | |
 category_code | category code | | |
 category_le | category level | | |
-w_category_codes | white category code, the recommendation items must belong to the $w_category_code | | | the code should belongs with the direct ancestor of $category_code
+w_category_codes | white category code, the recommendation items must belong to the $w_category_code | | | the code should belongs with the direct ancestor of the $category_code
 w_category_codes_le | white category code level | | 
 b_category_codes | black category code, the recommendation can't derive from the $b_category_code | | | 
 b_category_codes_le | black category code level | | 
