@@ -48,7 +48,9 @@ aid | algorithm id | | |
 category_code | category code | | |
 category_le | category level | | |
 w_category_codes | white category code, the recommendation items must belong to the $w_category_code | | | 
+w_category_codes_le | | | 
 b_category_codes | black category code, the recommendation can't derive from the $b_category_code | | | 
+b_category_codes_le | | | 
 topk | number of response objects | 15 | | 
 geo_lat | Latitude of the device | | |
 geo_lon | Longitude of the device | | |
