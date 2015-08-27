@@ -19,7 +19,7 @@ https://venraas.org/cupido/api/recomd/goods
     "gid":"3951090",
     "uid":"u00101",
     "page_type":"gop",
-    "category_code":"c225319",
+    "categ_code":"c225319",
     "vensession":"6c84fb90-12c4-11e1-840d-7b25c5ee775a",
     "venguid":"550e8400-e29b-41d4-a716-446655440000",
     "device":"pc",
@@ -30,7 +30,7 @@ https://venraas.org/cupido/api/recomd/goods
 ##### GET with URI parameters
 ```
 GET
-https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&category_code=c225319&vensession=6c84fb90-12c4-11e1-840d-7b25c5ee775a&venguid=550e8400-e29b-41d4-a716-446655440000&device_id=1&token=GlaHquq0
+https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319&vensession=6c84fb90-12c4-11e1-840d-7b25c5ee775a&venguid=550e8400-e29b-41d4-a716-446655440000&device_id=1&token=GlaHquq0
 ```
 
 
@@ -45,12 +45,12 @@ device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-t
 gid | goods id (goods code) | | | 
 uid | customer id | | |
 aid | algorithm id | | |
-category_code | category code | | |
+categ_code | category code | | |
 category_le | category level | | |
-w_category_codes | white category code, the recommendation items must belong to the $w_category_code | | | the code should belongs with the direct ancestor of the $category_code
-w_category_codes_le | white category code level | | 
-b_category_codes | black category code, the recommendation can't derive from the $b_category_code | | | 
-b_category_codes_le | black category code level | | 
+w_categ_codes | white category code, the recommendation items must belong to the $w_categ_code | | | the code should belongs with the direct ancestor of the $categ_code
+w_categ_codes_le | white category code level | | 
+b_categ_codes | black category code, the recommendation items can't be derived from the $b_categ_code | | | 
+b_categ_codes_le | black category code level | | 
 topk | number of response objects | 15 | | 
 geo_lat | Latitude of the device | | |
 geo_lon | Longitude of the device | | |
