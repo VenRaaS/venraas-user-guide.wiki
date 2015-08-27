@@ -67,7 +67,7 @@ checkout_list | checkout item list | | ["g3234744", "g4150596", "g4780830"] |
             "id":3364738,
             "name":"【Apacer宇瞻】32GB AH223白色達人隨身碟-速達",
             "score":0.0,
-            "category_code":null,
+            "categ_code":null,
             "method":null,
             "why":null,
             "group_id":null
@@ -76,7 +76,7 @@ checkout_list | checkout item list | | ["g3234744", "g4150596", "g4780830"] |
             "id":2427235,
             "name":"【wenstom】microUSB/USB雙頭 32G 手機隨身碟/雙頭碟",
             "score":0.0,
-            "category_code":null,
+            "categ_code":null,
             "method":null,
             "why":null,
             "group_id":null
@@ -93,7 +93,7 @@ recomd_list | an array which contains recommendation items
 id | item (goods) id
 name | item (goods) name
 score | item (goods) ranking score
-category_code | the category code which item belongs to
+categ_code| the category code which item belongs to
 method | the methodology of the recommendation 
 why | recommendation reason
 group_id | recommendation group
