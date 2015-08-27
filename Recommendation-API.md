@@ -36,26 +36,26 @@ https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop
 
 
 #### Parameters definition
-Name| Description | default | Sample | Required
+Name| Description | Json type | Default | Required
 --- | --- | --- | --- | ---
 token | the company id| | | v
-page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | | "p", "cap" or "gop" ... | v
-vensession | session id	| | | v
-venguid	| global unique id | | |  v
-device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | | "pc", "mb" or "mbe" ... | | v
-gid | goods id (goods code) | | | 
-uid | customer id | | |
-aid | algorithm id | | |
-categ_code | category code | | |
-category_le | category level | | |
-w_categ_codes | white category code, the recommendation items must belong to the $w_categ_code | | | the code should belongs with the direct ancestor of the $categ_code
-w_categ_codes_le | white category code level | | 
-b_categ_codes | black category code, the recommendation items can't be derived from the $b_categ_code | | | 
-b_categ_codes_le | black category code level | | 
-topk | number of response objects | 15 | | 
-geo_lat | Latitude of the device | | |
-geo_lon | Longitude of the device | | |
-checkout_list | checkout item list | | ["g3234744", "g4150596", "g4780830"] | 
+page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | string | | v
+vensession | session id	| string | | v
+venguid	| global unique id | string | |  v
+device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | string | | | v
+gid | goods id (goods code) | string | | 
+uid | customer id | string | |
+aid | algorithm id | string | |
+categ_code | category code | string | |
+category_le | category level | string | |
+w_categ_codes | white category code, the recommendation items must belong to the $w_categ_code | string array | | the code should belongs with the direct ancestor of the $categ_code
+w_categ_code_les | white category code level | string array | | 
+b_categ_codes | black category code, the recommendation items can't be derived from the $b_categ_code | string array | | 
+b_categ_code_les | black category code level | string array | |
+topk | number of response objects | number | 15 | 
+geo_lat | Latitude of the device | number | |
+geo_lon | Longitude of the device | number | |
+chk_items | checkout item | string array | | 
 
 ### Response format
 
