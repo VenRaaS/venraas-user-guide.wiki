@@ -3,6 +3,7 @@
 * [Request format](#request-format)
   * [POST with Json form](#post-with-json-form)
   * [GET with URI parameters](#get-with-uri-parameters)  
+  * [Parameters definition](#parameters-definition)
 * [Response format](#response-format)
 
 ### Overview
