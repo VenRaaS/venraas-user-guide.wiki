@@ -38,7 +38,7 @@ https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop
 #### Parameters definition
 Name| Description | Json type | Default | Required
 --- | --- | --- | --- | ---
-token | the company id| | | v
+token | the company id| | string | v
 page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | string | | v
 vensession | session id	| string | | v
 venguid	| global unique id | string | |  v
