@@ -47,7 +47,7 @@ gid | goods id (goods code) | string | |
 uid | customer id | string | |
 aid | algorithm id | string | |
 categ_code | category code | string | |
-category_le | category level | string | |
+categ_le | category level | string | |
 w_categ_codes | white category code, the recommendation items must belong to the $w_categ_code | string array | | the code should belongs with the direct ancestor of the $categ_code
 w_categ_code_les | white category code level | string array | | 
 b_categ_codes | black category code, the recommendation items can't be derived from the $b_categ_code | string array | | 
