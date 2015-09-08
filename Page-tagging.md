@@ -40,7 +40,7 @@
 (function() {
   var myVenraasLogs = function() {
     try{
-      venraas.init({'domainName':'.yousite.com.tw','token':'a given token by venraas'});  //init() is Required for each page loading
+      venraas.init({'domainName':'.yoursite.com.tw','token':'a given token by venraas'});  //init() is Required for each page loading
 
       // DO TRACKING LOG HERE ...
       venraas.tracking('pageload|create',{
@@ -81,7 +81,7 @@
 All methods invocation should be placed into callback function block, see as below.
 ```
 var myVenraasLogs = function() {
-  venraas.init({'domainName':'.yousite.com.tw','token':'a given token by venraas'});
+  venraas.init({'domainName':'.yoursite.com.tw','token':'a given token by venraas'});
   // DO TRACKING LOG HERE ...
 };
 ```
@@ -262,10 +262,10 @@ In order to access 3rd party cookie from your domain in browser, this method cre
 ```
 // default, append to <body>
 // your website may be cross more than one sub-domain name, specify your domain name for venraas.
-venraas.init({'domainName':'.yousite.com.tw','token':'a given token by venraas'});
+venraas.init({'domainName':'.yoursite.com.tw','token':'a given token by venraas'});
 
 // or append to the object which is specified by id, e.g. append to <footer id=’web_footer’>
-venraas.init({'domainName':'.yousite.com.tw', 'tagID':'web_footer','token':'a given token by venraas'});
+venraas.init({'domainName':'.yoursite.com.tw', 'tagID':'web_footer','token':'a given token by venraas'});
 
 ```
 
