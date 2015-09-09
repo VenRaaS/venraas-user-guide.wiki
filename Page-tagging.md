@@ -183,7 +183,7 @@ venraas.tracking('checkout|create',{
 });
 
 venraas.ecTransaction('checkout|add',{
-  'id':'${order id if exists}'     //Require
+  'id':'${order id}'     //Require
 });
 
 for(var item in items){
