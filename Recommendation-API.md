@@ -92,6 +92,8 @@ Name| Description
 --- | --- 
 recomd_id | recommendation log id  
 recomd_list | an array which contains recommendation items
+
+--- | ---
 id | item (goods) id
 name | item (goods) name
 score | item (goods) ranking score
