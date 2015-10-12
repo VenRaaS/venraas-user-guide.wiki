@@ -88,16 +88,14 @@ algo_id | algorithm id (overwrite page_type) | string | |
 ```
 
 #### Fields definition
-Name| Description 
---- | --- 
-recomd_id | recommendation log id  
-recomd_list | an array which contains recommendation items
-
---- | ---
-id | item (goods) id
-name | item (goods) name
-score | item (goods) ranking score
-categ_code| the category code which item belongs to
-method | the methodology of the recommendation 
-why | recommendation reason
-group_id | recommendation group
+Name (outer) | Name (nested) | Description 
+--- | --- | --- 
+recomd_id | | recommendation log id  
+recomd_list | |an array which contains recommendation items
+ | id | item (goods) id
+ | name | item (goods) name
+ | score | item (goods) ranking score
+ | categ_code| the category code which item belongs to
+ | method | the methodology of the recommendation 
+ | why | recommendation reason
+ |group_id | recommendation group
