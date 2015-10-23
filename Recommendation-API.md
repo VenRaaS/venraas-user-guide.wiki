@@ -56,7 +56,7 @@ topk | number of response objects | number | 15 |
 geo_lat | Latitude of the device | number | |
 geo_lon | Longitude of the device | number | |
 chk_items | checkout item | string array | | 
-algo_id | algorithm id (overwrite page_type) | string | |
+fea_id | algorithm id (overwrite page_type) | string | |
 
 ### Response format
 
@@ -98,4 +98,4 @@ recomd_list | |an array which contains recommendation items
  | categ_code| the category code which item belongs to
  | method | the methodology of the recommendation 
  | why | recommendation reason
- |group_id | recommendation group
+ | group_id | recommendation group
