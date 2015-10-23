@@ -56,7 +56,7 @@ topk | number of response objects | number | 15 |
 geo_lat | Latitude of the device | number | |
 geo_lon | Longitude of the device | number | |
 chk_items | checkout item | string array | | 
-fea_id | algorithm id (overwrite page_type) | string | |
+fea_id | feature id (overwrite page_type) | string | |
 
 ### Response format
 
