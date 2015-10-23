@@ -99,8 +99,8 @@ venraas.tracking('pageload|create',{
   'categ_code':'${category id}',      //Require in goods page and category page
   'gid':'${product/goods id}',        //Require in goods page
   'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
-  'page_type':'${page type}',         //Optional
-  'device':'${device type}',          //Optional
+  'page_type':'${page type}',         //Require for evaluation
+  'device':'${device type}',          //Require for device evaluation
   'web':'${web service id}'           //Optional
 });
 
@@ -122,8 +122,8 @@ venraas.tracking('pageload|create',{
   'categ_code':'${category id}',      //Require in goods page and category page
   'gid':'${product/goods id}',        //Require in goods page
   'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
-  'page_type':'${page type}',         //Optional
-  'device':'${device type}',          //Optional
+  'page_type':'${page type}',         //Require for evaluation
+  'device':'${device type}',          //Require for device evaluation
   'web':'${web service id}'           //Optional
 });
 
@@ -148,7 +148,7 @@ venraas.tracking('cartload|create',{
   'cc_session':'${session}',       //Optional
   'cc_guid':'${global unique id}', //Optional
   'page_type':'scp',          
-  'device':'${device type}',       //Optional
+  'device':'${device type}',       //Require for device evaluation
   'web':'${web service id}'        //Optional
 });
 
@@ -178,7 +178,7 @@ venraas.tracking('checkout|create',{
   'cc_session':'${ session}',      //Optional
   'cc_guid':'${global unique id}', //Optional
   'page_type':'orp',
-  'device':'${device type}',       //Optional
+  'device':'${device type}',       //Require for device evaluation
   'web':'${web service id}'        //Optional
 });
 
