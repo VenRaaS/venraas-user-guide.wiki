@@ -45,7 +45,7 @@ venguid	| global unique id | string | |  v
 device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | string | | | v
 gid | goods id (goods code) | string | | 
 uid | customer id | string | |
-aid | algorithm id | string | |
+fea_id | feature id (overwrite page_type) | string | |
 categ_code | category code | string | |
 categ_le | category level | string | |
 w_categ_codes | white category code, the recommendation items must belong to the $w_categ_code | string array | | the code should belongs with the direct ancestor of the $categ_code
@@ -56,7 +56,6 @@ topk | number of response objects | number | 15 |
 geo_lat | Latitude of the device | number | |
 geo_lon | Longitude of the device | number | |
 chk_items | checkout item | string array | | 
-fea_id | feature id (overwrite page_type) | string | |
 
 ### Response format
 
