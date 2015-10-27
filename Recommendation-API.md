@@ -49,9 +49,7 @@ fea_id | feature id (overwrite page_type) | string | |
 categ_code | category code | string | |
 categ_le | category level | string | |
 w_categ_codes | white category code, the recommendation items must belong to the $w_categ_code | string array | | the code should belongs with the direct ancestor of the $categ_code
-w_categ_code_les | white category code level | string array | | 
 b_categ_codes | black category code, the recommendation items can't be derived from the $b_categ_code | string array | | 
-b_categ_code_les | black category code level | string array | |
 topk | number of response objects | number | 15 | 
 geo_lat | Latitude of the device | number | |
 geo_lon | Longitude of the device | number | |
