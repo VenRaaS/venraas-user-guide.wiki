@@ -14,24 +14,31 @@
 ##### POST with Json form
 ```
 POST
-https://venraas.org/cupido/api/recomd/goods
+https://apir.venraas.tw/cupid/api/goods/rank
 
 {  
-    "gid":"3951090",
-    "uid":"u00101",
-    "page_type":"gop",
-    "categ_code":"c225319",
-    "vensession":"6c84fb90-12c4-11e1-840d-7b25c5ee775a",
-    "venguid":"550e8400-e29b-41d4-a716-446655440000",
+    "uid":"u007",
+    "page_type":"p",
+    "venguid":"f9bc2f2f-be4c-47c8-82f9-75ee2f4053c0.api-group-n9t320150821",
     "device":"pc",
-    "token":"GlaHquq0"
+    "token":"5guOvNnKn2",
+    "b_categ_codes":[  
+        {  
+            "code":"314114",
+            "le":"4"
+        },
+        {  
+            "code":"312416",
+            "le":"4"
+        }
+    ]
 }
 ```
 
 ##### GET with URI parameters
 ```
 GET
-https://venraas.org/cupido/api/recomd/goods?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319&vensession=6c84fb90-12c4-11e1-840d-7b25c5ee775a&venguid=550e8400-e29b-41d4-a716-446655440000&device_id=1&token=GlaHquq0
+https://apir.venraas.tw/cupid/api/goods/rank?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319&vensession=6c84fb90-12c4-11e1-840d-7b25c5ee775a&venguid=550e8400-e29b-41d4-a716-446655440000&device_id=1&token=GlaHquq0
 ```
 
 
