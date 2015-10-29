@@ -16,8 +16,7 @@
 POST
 https://apir.venraas.tw/cupid/api/goods/rank
 
-{  
-    "uid":"u007",
+{
     "page_type":"p",
     "venguid":"d0200dfe-3592-40fa-a25b-0c1804247fee.api-group-n9t320150813",
     "device":"pc",
