@@ -37,7 +37,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
 ##### GET with URI parameters
 ```
 GET
-https://apir.venraas.tw/cupid/api/goods/rank?gid=3951090&uid=u00101&page_type=p&venguid=d0200dfe-3592-40fa-a25b-0c1804247fee.api-group-n9t320150813&device=pc&token=5guOvNnKn2
+https://apir.venraas.tw/cupid/api/goods/rank?page_type=p&venguid=d0200dfe-3592-40fa-a25b-0c1804247fee.api-group-n9t320150813&device=pc&token=5guOvNnKn2
 ```
 
 
