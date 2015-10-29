@@ -48,11 +48,11 @@ token | the company id| string | | v
 page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | string | | v
 venguid	| global unique id | string | |  v
 vensession | session id	| string | | 
-gid | goods id (goods code) | string | | 
 uid | customer id | string | |
-fea_id | feature id (overwrite page_type) | string | |
+gid | goods id (goods code) | string | | 
 categ_code | category code | string | |
 categ_le | category level | string | |
+fea_id | feature id (overwrite page_type) | string | |
 w_categ_codes | white category code, the recommendation items must belong to the $w_categ_code | string array | | the code should belongs with the direct ancestor of the $categ_code
 b_categ_codes | black category code, the recommendation items can't be derived from the $b_categ_code | string array | | 
 topk | number of response objects | number | 15 | 
