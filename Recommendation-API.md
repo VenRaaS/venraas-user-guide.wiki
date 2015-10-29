@@ -48,7 +48,6 @@ token | the company id| string | | v
 page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | string | | v
 venguid	| global unique id | string | |  v
 vensession | session id	| string | | 
-device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | string | | | v
 gid | goods id (goods code) | string | | 
 uid | customer id | string | |
 fea_id | feature id (overwrite page_type) | string | |
@@ -59,6 +58,7 @@ b_categ_codes | black category code, the recommendation items can't be derived f
 topk | number of response objects | number | 15 | 
 geo_lat | Latitude of the device | number | |
 geo_lon | Longitude of the device | number | |
+device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | string | | 
 chk_items | checkout item | string array | | 
 
 ### Response format
