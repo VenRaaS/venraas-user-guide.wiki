@@ -47,8 +47,8 @@ Name| Description | Json type | Default | Required
 --- | --- | --- | --- | ---
 token | the company id| string | | v
 page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | string | | v
-vensession | session id	| string | | v
 venguid	| global unique id | string | |  v
+vensession | session id	| string | | 
 device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | string | | | v
 gid | goods id (goods code) | string | | 
 uid | customer id | string | |
