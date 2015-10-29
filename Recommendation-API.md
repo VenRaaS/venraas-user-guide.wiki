@@ -19,7 +19,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
 {  
     "uid":"u007",
     "page_type":"p",
-    "venguid":"f9bc2f2f-be4c-47c8-82f9-75ee2f4053c0.api-group-n9t320150821",
+    "venguid":"d0200dfe-3592-40fa-a25b-0c1804247fee.api-group-n9t320150813",
     "device":"pc",
     "token":"5guOvNnKn2",
     "b_categ_codes":[  
@@ -38,7 +38,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
 ##### GET with URI parameters
 ```
 GET
-https://apir.venraas.tw/cupid/api/goods/rank?gid=3951090&uid=u00101&page_type=gop&categ_code=c225319&vensession=6c84fb90-12c4-11e1-840d-7b25c5ee775a&venguid=550e8400-e29b-41d4-a716-446655440000&device_id=1&token=GlaHquq0
+https://apir.venraas.tw/cupid/api/goods/rank?gid=3951090&uid=u00101&page_type=p&venguid=d0200dfe-3592-40fa-a25b-0c1804247fee.api-group-n9t320150813&device_id=1&token=5guOvNnKn2
 ```
 
 
