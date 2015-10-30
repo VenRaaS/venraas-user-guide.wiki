@@ -10,8 +10,11 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtNmY4eE1tckVYT0E)
 
 ### Request format
+We recommend apply Json with POST method for production recommendation requests and URI with GET method for testing. Not all recommendation options are available under URI request due to non-struct data presentation ability. 
+
 #### Examples
 ##### POST with Json form
+
 ```
 POST
 https://apir.venraas.tw/cupid/api/goods/rank
