@@ -101,7 +101,9 @@ recomd_list | |an array which contains recommendation items
  | id | item (goods) id
  | name | item (goods) name
  | score | item (goods) ranking score
- | categ_code| the category code which item belongs to
+ | categ_code | the category code which item belongs to
+ | g_url | the goods page url 
+ | img_url | goods image url
  | method | the methodology of the recommendation 
  | why | recommendation reason
  | group_id | recommendation group
