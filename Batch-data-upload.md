@@ -92,8 +92,7 @@ Column name | Description | Required
 CATEGORY_NAME | 分類名稱 | v
 CATEGORY_CODE | 分類代碼 | v
 P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係) | v
-LE | [正整數值] 1, 2, 3, 4.....CATEGORY_CODE分類代碼所屬階層，EX：1=大, 2=中, 3=小, …細分類 | v
-P_LE | [正整數值] 1, 2, 3, 4.....P_CATEGORY_CODE父類別代碼所屬階層，EX：1=大, 2=中, 3=小… | (v) 若分類代碼並非唯一值則為必要欄位
+LE | [正整數值] 1, 2, 3, 4.....CATEGORY_CODE分類代碼所屬階層，EX：1=大, 2=中, 3=小, …細分類 | 
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
 ##### GoodsCateCode.tsv
@@ -101,7 +100,7 @@ Column name | Description | Required
 --- | --- | ---
 GID | 商品代碼 | v
 CATEGORY_CODE | 分類代碼 | v
-LE | CATEGORY_CODE所屬階層 | v
+LE | CATEGORY_CODE所屬階層 | 
 SORT | 分類順序| v
 FUNC_TYPE | 自訂分類邏輯，例如：功能分類、品牌分類、行銷分類...etc |
 INSERT_DATE | 商品置入分類時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
