@@ -26,12 +26,10 @@ https://apir.venraas.tw/cupid/api/goods/rank
     "token":"5guOvNnKn2",
     "b_categ_codes":[  
         {  
-            "code":"314114",
-            "le":"4"
+            "code":"314114"
         },
         {  
-            "code":"312416",
-            "le":"4"
+            "code":"312416"
         }
     ]
 }
