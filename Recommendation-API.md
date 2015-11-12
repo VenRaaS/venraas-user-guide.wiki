@@ -24,7 +24,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
     "venguid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
     "device":"pc",
     "token":"5guOvNnKn2",
-    "b_categ_codes":[  
+    "b_categ_info":[  
         {  
             "code":"314114"
         },
@@ -53,8 +53,8 @@ uid | customer id | string | |
 gid | goods id (goods code) | string | | 
 categ_code | category code | string | | 
 fea_id | feature id (overwrite page_type) | string | |
-w_categ_codes | white category code, the recommendation items must belong to the $w_categ_code | string array | | the code should belongs with the direct ancestor of the $categ_code
-b_categ_codes | black category code, the recommendation items can't be derived from the $b_categ_code | string array | | 
+w_categ_info | white category code, the recommendation items must belong to the $w_categ_code | object array | | the code should belongs with the direct ancestor of the $categ_code
+b_categ_info | black category code, the recommendation items can't be derived from the $b_categ_code | object array | | 
 topk | number of response objects | number | 15 | 
 geo_lat | Latitude of the device | number | |
 geo_lon | Longitude of the device | number | |
