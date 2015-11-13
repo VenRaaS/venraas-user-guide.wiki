@@ -103,28 +103,3 @@ recomd_list | |an array which contains recommendation items
  | method | the methodology of the recommendation 
  | why | recommendation reason
  | group_id | recommendation group
-
-
-
-
-
-
-### Recommendation log
-#### Format
-* delimiters
-  * field - ';'
-  * line - '\n'
-
-* field names:
-recomd_id; uid; gid; categ_code; recomd_list; recomd_group_id; recomd_method; recomder_id; web; ven_session; ven_guid; log_datetime; device; coords_lat; coords_lon; order_no; row_id
-
-* recomd log example:
-[INFO ][2015-11-13 09:47:31] RecomdLogger -	LocalCupido_p_1447408051_1; uid; gid; categ_code; 4635593,4908221,4800264,4880216,4846079,4686982,4925754,4886227,4153690,4157384,3950885,3950874,4908160,4653232,4745262; recomd_group_id; TP_CS,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G,TP_G; LocalCupido_p; web; ven_session; c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822; 2015-11-13T09:47:31.292; device; coords_lat; coords_lon; order_no; row_id
-
-* recomd_id = ${ip}_${recomder_id}_${serialNum}
-  * ${ip}
-decimal number in terms of the last byte (IPv4)
-  * ${recomder_id}
-half MD5 of space string concatenation of traffic_t, page_t, url and grpKey
-  * ${serialNum}
-string concatenation of epochTime and an non-duplicate increment number
