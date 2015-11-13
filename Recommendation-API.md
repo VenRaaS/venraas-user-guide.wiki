@@ -116,9 +116,9 @@ recomd_list | |an array which contains recommendation items
   * line - '\n'
 
 * field names:
-recomdid; uid; gid; categ_code; recomd_list; group_rank; method; recomder_id; web; cc_session; cc_guid; log_datetime; device; coords_lat; coords_lon
+recomd_id; uid; gid; categ_code; recomd_list; recomd_group_id; recomd_method; recomder_id; web; ven_guid; log_datetime; device; coords_lat; coords_lon; order_no; row_id
 
-* recomdid = ${ip}_${recomder_id}_${serialNum}
+* recomd_id = ${ip}_${recomder_id}_${serialNum}
   * ${ip}
 decimal number in terms of the last byte (IPv4)
   * ${recomder_id}
