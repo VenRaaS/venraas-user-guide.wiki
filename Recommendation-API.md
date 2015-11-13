@@ -111,7 +111,6 @@ recomd_list | |an array which contains recommendation items
 
 ### Recommendation log
 #### Format
-```
 1. delimiters
 field - ';'
 line - '\n'
