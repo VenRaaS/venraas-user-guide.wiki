@@ -111,17 +111,17 @@ recomd_list | |an array which contains recommendation items
 
 ### Recommendation log
 #### Format
-1. delimiters
-field - ';'
-line - '\n'
+* delimiters
+  * field - ';'
+  * line - '\n'
 
-2. field names:
+* field names:
 recomdid; uid; gid; categ_code; recomd_list; group_rank; method; recomder_id; web; cc_session; cc_guid; log_datetime; device; coords_lat; coords_lon
 
-3. recomdid = ${ip}_${recomder_id}_${serialNum}
-3-1. ${ip}
+* recomdid = ${ip}_${recomder_id}_${serialNum}
+  * ${ip}
 decimal number in terms of the last byte (IPv4)
-3-2. ${recomder_id}
+  * ${recomder_id}
 half MD5 of space string concatenation of traffic_t, page_t, url and grpKey
-3-3. ${serialNum}
+  * ${serialNum}
 string concatenation of epochTime and an non-duplicate increment number
