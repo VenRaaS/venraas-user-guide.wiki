@@ -99,7 +99,7 @@ recomd_list | |an array which contains recommendation items
  | score | item (goods) ranking score
  | categ_code | the category code which item belongs to
  | goods_url | the goods page url 
- | img_url | goods image url
+ | img_url | the goods image url 
  | method | the methodology of the recommendation 
  | why | recommendation reason
  | group_id | recommendation group
