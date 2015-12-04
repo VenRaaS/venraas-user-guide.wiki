@@ -71,6 +71,7 @@ chk_items | checkout item | string array | |
             "id":3364738,
             "name":"【Apacer宇瞻】32GB AH223白色達人隨身碟-速達",
             "score":0.0,
+            "sale_price" : 299
             "categ_code":null,
             "method":null,
             "why":null,
@@ -80,6 +81,7 @@ chk_items | checkout item | string array | |
             "id":2427235,
             "name":"【wenstom】microUSB/USB雙頭 32G 手機隨身碟/雙頭碟",
             "score":0.0,
+            "sale_price" : 1580
             "categ_code":null,
             "method":null,
             "why":null,
