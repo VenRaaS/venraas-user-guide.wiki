@@ -97,6 +97,7 @@ recomd_list | |an array which contains recommendation items
  | id | item (goods) id
  | name | item (goods) name
  | score | item (goods) ranking score
+ | sale_price | item (goods) price
  | categ_code | the category code which item belongs to
  | goods_page_url| the goods **page** url 
  | goods_img_url | the goods **image** url 
