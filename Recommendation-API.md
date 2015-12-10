@@ -21,7 +21,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
 
 {
     "page_type":"p",
-    "venguid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
+    "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
     "device":"pc",
     "token":"${token_value}",
     "b_categ_info":[  
@@ -38,7 +38,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
 ##### GET with URI parameters
 ```
 GET
-https://apir.venraas.tw/cupid/api/goods/rank?page_type=p&venguid=c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822&device=pc&token=${token_value}&topk=15
+https://apir.venraas.tw/cupid/api/goods/rank?page_type=p&ven_guid=c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822&device=pc&token=${token_value}&topk=15
 ```
 
 
@@ -47,8 +47,8 @@ Name| Description | Json type | Default | Required
 --- | --- | --- | --- | ---
 token | the company id| string | | v
 page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | string | | v
-venguid	| global unique id | string | |  v
-vensession | session id	| string | | 
+ven_guid | global unique id | string | |  v
+ven_session | session id	| string | | 
 uid | customer id | string | |
 gid | goods id (goods code) | string | | 
 categ_code | category code | string | | 
