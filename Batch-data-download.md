@@ -41,3 +41,6 @@ You receive the following output and done:
 Boto config file "/home/test/.boto" created. If you need to use a
 proxy to access the Internet please see the instructions in that file.
 ```
+
+### Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
+
