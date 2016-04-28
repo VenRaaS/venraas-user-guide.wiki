@@ -43,7 +43,7 @@ proxy to access the Internet please see the instructions in that file.
 ```
 
 ### Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
-where $CODENAME is specified in file *codename.txt* of the given package.
+where **$CODENAME** is specified in file **codename.txt** of the given package.
 #### List all weblog
 `gsutil ls gs://ven-cust-$CODENAME/weblog/`
 
