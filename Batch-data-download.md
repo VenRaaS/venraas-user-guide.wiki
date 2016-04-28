@@ -43,4 +43,7 @@ proxy to access the Internet please see the instructions in that file.
 ```
 
 ### Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
+#### List all weblog
+`gsutil ls gs://ven-cust-$CODENAME/weblog/`
+
 
