@@ -1,7 +1,7 @@
 ### TOC
 * [Install gsutil](#install-gsutil)
 * [Setting Up Credentials](#setting-up-credentials)
-* [Download weblog with gsutil]()
+* [Download weblog with gsutil](#download-weblog-with-using-the-gsutil-tool)
 
 ### Install [gsutil](https://cloud.google.com/storage/docs/gsutil)
 Run `source install.sh` at the command prompt  
