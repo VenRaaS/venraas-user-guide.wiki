@@ -50,8 +50,8 @@ where **$CODENAME** is specified in file **codename.txt** of the given package.
 #### Download weblog to local current folder
 `gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_20160418.tsv.gz .`
 
-#### Download weblog to loacal with the duration from Apr,18 to Apr,21
+#### Download weblog to local with the duration from Apr,18 to Apr,21
 `gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
-#### Download weblog to loacal with the duration from Apr,18 to Apr,21
-`gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
+#### Download weblog to local in parallel model (perform a parallel copy)
+`gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
