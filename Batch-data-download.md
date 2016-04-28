@@ -1,11 +1,12 @@
 ### TOC
 * [Install gsutil](#install-gsutil)
+* [Setting Up Credentials](#setting-up-credentials-to-access)
 
 
 ### Install [gsutil](https://cloud.google.com/storage/docs/gsutil)
 Run `source install.sh` at the command prompt  
 
-### Setting Up Credentials to Access
+### Setting Up Credentials
 1. Run `gsutil config -e` at the command prompt  
 You receive the output as bellow:
 
