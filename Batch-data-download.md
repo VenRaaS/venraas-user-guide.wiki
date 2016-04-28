@@ -50,5 +50,5 @@ where **$CODENAME** is specified in file **codename.txt** of the given package.
 #### Download weblog to local current folder
 `gs://ven-cust-$CODENAME/weblog/weblog_20160418.tsv.gz .`
 
-
-
+#### Download a duration of the weblog to local
+`gs://ven-cust-$CODENAME/weblog/weblog_20160418.tsv.gz .`
