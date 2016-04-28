@@ -49,14 +49,14 @@ proxy to access the Internet please see the instructions in that file.
 
 ### Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
 where **$CODENAME** is specified in file **codename.txt** along with given package.
-#### List all weblog
+* List all weblog  
 `gsutil ls gs://ven-cust-$CODENAME/weblog/`
 
-#### Download weblog to local current folder
+* Download weblog to local current folder  
 `gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_20160418.tsv.gz .`
 
-#### Download weblog to local with the duration from Apr,18 to Apr,21
+* Download weblog to local with the duration from Apr,18 to Apr,21  
 `gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
-#### Download weblog to local in parallel model (perform a parallel copy)
+* Download weblog to local in parallel model (perform a parallel copy)  
 `gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
