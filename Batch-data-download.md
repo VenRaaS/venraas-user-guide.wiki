@@ -50,5 +50,8 @@ where **$CODENAME** is specified in file **codename.txt** of the given package.
 #### Download weblog to local current folder
 `gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_20160418.tsv.gz .`
 
-#### Download weblog ranges from Apr18 to Apr21 to local
+#### Download weblog to loacal with the duration from Apr,18 to Apr,21
+`gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
+
+#### Download weblog to loacal with the duration from Apr,18 to Apr,21
 `gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
