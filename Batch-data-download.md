@@ -4,6 +4,10 @@
 * [Download weblog with gsutil](#download-weblog-with-using-the-gsutil-tool)
 
 ### Install [gsutil](https://cloud.google.com/storage/docs/gsutil)
+#### Prerequisite
+* Python 2.6.x or 2.7
+
+#### Install
 Run `source install.sh` at the command prompt  
 
 ### Setting Up Credentials
