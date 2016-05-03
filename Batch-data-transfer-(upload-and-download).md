@@ -1,7 +1,3 @@
-## Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtUUR4aTh3alNUeFU)
-
-
 ### TOC
 * [Overview](#Overview)
 * [Prerequisite](#prerequisite)
@@ -20,7 +16,8 @@
     * [Customer.tsv](#customertsv-optional)
 
 ### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjJra3lZc2dyc1k)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtUUR4aTh3alNUeFU)
+
 
 ### Prerequisite
 * CentOS 6.6 or Ubuntu 14.04 with at least 3GB main memory
