@@ -4,6 +4,7 @@
 * [Installation](#installation)
   * [Unpack package](#unpack-package)
   * [Install gsuti](#install-gsutil)
+  * [Setting Up Credentials](#setting-up-credentials)
 * [Preparation of uploading data](#preparation-of-uploading-data)
   * [Files and format description](#files-and-format-description)
 * [Upload with single command](#upload-with-single-command)
