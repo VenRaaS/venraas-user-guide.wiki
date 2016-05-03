@@ -7,7 +7,7 @@
   * [Setting Up Credentials](#setting-up-credentials)
 * [Preparation of uploading data](#preparation-of-uploading-data)
   * [Files and format description](#files-and-format-description)
-* [Upload with single command](#upload-with-single-command)
+* [Upload GOCC with single command](#upload-gocc-with-single-command)
 * [Appendix](#appendix)
   * [Data column definition](#data-column-definition)
     * [Goods.tsv](#goodstsv)
@@ -95,7 +95,7 @@ All files should follows the format below:
 * file encoding: UTF-8
 * newline character: `LF` (0Ah - ASCII)
 
-### Upload with single command
+### Upload GOCC with single command
 `source upload.sh`
 
 the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
