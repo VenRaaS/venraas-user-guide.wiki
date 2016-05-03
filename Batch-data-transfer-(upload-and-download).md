@@ -29,7 +29,7 @@
 
 the package folder structure shows as below:
 
-<img src="https://drive.google.com/uc?id=0B78KhWqVkVmtR3RidGNfVFJLM00" width="400">
+<img src="https://drive.google.com/uc?id=0B78KhWqVkVmteGphU3M2aUtVQ2M" width="400">
 
 #### Install [gsutil](https://cloud.google.com/storage/docs/gsutil)
 Run `source install.sh` at the command prompt 
