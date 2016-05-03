@@ -18,14 +18,13 @@
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtUUR4aTh3alNUeFU)
 
-
 ### Prerequisite
 * CentOS 6.6 or Ubuntu 14.04
 * Python 2.6.x or 2.7
 
 ### Installation
 #### Unpack package
-`tar -xvf batch_data_up_down.tar`
+`tar -xvf batch_data_transfer.tar`
 
 the package folder structure shows as below:
 
