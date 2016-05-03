@@ -97,8 +97,21 @@ All files should follows the format below:
 
 ### Upload GOCC with single command
 `source upload.sh`
-
 the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
+
+### Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
+where **$CODENAME** is specified in file **codename.txt** along with the given package.
+* List all weblog  
+`gsutil ls gs://ven-cust-$CODENAME/weblog/`
+
+* Download weblog to local current folder  
+`gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_20160418.tsv.gz .`
+
+* Download weblog to local with the duration from Apr,18 to Apr,21  
+`gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
+
+* Download weblog to local in parallel model (perform a parallel copy)  
+`gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
 ---
 ### Appendix
