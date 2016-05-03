@@ -32,7 +32,7 @@ the package folder structure shows as below:
 <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtR3RidGNfVFJLM00" width="400">
 
 #### Install [gsutil](https://cloud.google.com/storage/docs/gsutil)
-the instruction should be executed under the the path of `$CompanyName/batch_data_transfer`
+Run `source install.sh` at the command prompt  
 
 ### Preparation of uploading data 
 #### Files and format description
