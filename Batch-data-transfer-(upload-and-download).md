@@ -19,7 +19,7 @@
     * [Customer.tsv](#customertsv-optional)
 
 ## Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtdWZiV3ExcC1WOVE)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtdHlJS1lKT0VnZkU)
 
 ## Prerequisite
 * CentOS 6.6 or Ubuntu 14.04
