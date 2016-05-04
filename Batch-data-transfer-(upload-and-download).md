@@ -9,6 +9,7 @@
   * [Preparation of uploading data](#preparation-of-uploading-data)
     * [Files and format description](#files-and-format-description)
   * [Upload command](#upload-command) 
+* [Download weblog](#download-weblog-with-using-the-gsutil-tool)
 * [Appendix](#appendix)
   * [Data column definition](#data-column-definition)
     * [Goods.tsv](#goodstsv)
