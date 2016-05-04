@@ -3,7 +3,7 @@
 * [Prerequisite](#prerequisite)
 * [Installation](#installation)
   * [Unpack package](#unpack-package)
-  * [Install gsuti](#install-gsutil)
+  * [Install gsutil](#install-gsutil)
   * [Setting Up Credentials](#setting-up-credentials)
 * [Upload GOCC](#upload-gocc)
   * [Preparation of uploading data](#preparation-of-uploading-data)
