@@ -6,9 +6,9 @@
   * [Install gsuti](#install-gsutil)
   * [Setting Up Credentials](#setting-up-credentials)
 * [Upload GOCC](#upload-gocc)
-* [Preparation of uploading data](#preparation-of-uploading-data)
-  * [Files and format description](#files-and-format-description)
-* [Upload GOCC with single command](#upload-gocc-with-single-command)
+  * [Preparation of uploading data](#preparation-of-uploading-data)
+    * [Files and format description](#files-and-format-description)
+  * [Upload command](#upload-command) 
 * [Appendix](#appendix)
   * [Data column definition](#data-column-definition)
     * [Goods.tsv](#goodstsv)
@@ -98,8 +98,7 @@ All files should follows the format below:
 * newline character: `LF` (0Ah - ASCII)
 
 ### Upload command
-`source upload.sh`
-the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
+`source upload.sh`  
 
 ## Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
 where **$CODENAME** is specified in file **codename.txt** along with the given package.
