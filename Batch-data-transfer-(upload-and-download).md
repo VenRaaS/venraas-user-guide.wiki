@@ -23,7 +23,7 @@
 
 VenRaaS leverages [GCP](https://cloud.google.com/) as service operation platform.  
 The Cloud Storage always encrypts your data by [AES-256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard) on the server side.  
-To protect your data as it travels over the Internet, all operations (read and write) using transport-layer encryption [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security), commonly known as HTTPS.
+To protect your data as it travels over the Internet, the client slide tool - [gsutil](https://cloud.google.com/storage/docs/gsutil) performs all operations (read and write) using transport-layer encryption [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security), commonly known as HTTPS.
 
 ## Prerequisite
 * CentOS 6.6 or Ubuntu 14.04
