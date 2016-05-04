@@ -21,7 +21,8 @@
 ## Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtdHlJS1lKT0VnZkU)
 
-VenRaaS
+VenRaaS leverages [GCP](https://cloud.google.com/) as service operation platform. 
+
 
 ## Prerequisite
 * CentOS 6.6 or Ubuntu 14.04
