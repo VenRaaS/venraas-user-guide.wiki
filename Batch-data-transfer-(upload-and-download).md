@@ -1,10 +1,11 @@
-### TOC
+## TOC
 * [Overview](#Overview)
 * [Prerequisite](#prerequisite)
 * [Installation](#installation)
   * [Unpack package](#unpack-package)
   * [Install gsuti](#install-gsutil)
   * [Setting Up Credentials](#setting-up-credentials)
+* [Upload GOCC](#upload-gocc)
 * [Preparation of uploading data](#preparation-of-uploading-data)
   * [Files and format description](#files-and-format-description)
 * [Upload GOCC with single command](#upload-gocc-with-single-command)
@@ -16,14 +17,14 @@
     * [Orderlist.tsv](#orderlisttsv)
     * [Customer.tsv](#customertsv-optional)
 
-### Overview
+## Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtUUR4aTh3alNUeFU)
 
-### Prerequisite
+## Prerequisite
 * CentOS 6.6 or Ubuntu 14.04
 * Python 2.6.x or 2.7
 
-### Installation
+## Installation
 #### Unpack package
 `tar -xvf batch_data_transfer.tar`
 
@@ -75,6 +76,7 @@ Boto config file "/home/test/.boto" created. If you need to use a
 proxy to access the Internet please see the instructions in that file.
 ```
 
+## Upload GOCC
 ### Preparation of uploading data 
 #### Files and format description
 There're 4 required and 1 optional table files to be prepared before you execute upload script.
@@ -95,11 +97,11 @@ All files should follows the format below:
 * file encoding: UTF-8
 * newline character: `LF` (0Ah - ASCII)
 
-### Upload GOCC with single command
+### Upload command
 `source upload.sh`
 the instruction should be executed under the the path of `$CompanyName/batch_data_upload`
 
-### Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
+## Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
 where **$CODENAME** is specified in file **codename.txt** along with the given package.
 * List all weblog  
 `gsutil ls gs://ven-cust-$CODENAME/weblog/`
