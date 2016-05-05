@@ -4,4 +4,4 @@
 
 * [Batch data transfer](Batch-data-transfer-(upload-and-download))
 * [User behavioral tracking (Page tagging)](wiki/User-behavioral-tracking-(Page-tagging))
-* [Recommendation API](wiki/recommendation-api)
+* [Recommendation Request (Rec API)](wiki/recommendation-api)
