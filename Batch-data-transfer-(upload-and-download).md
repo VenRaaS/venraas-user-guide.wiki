@@ -52,7 +52,7 @@ questions.
 What is the full path to your private key file?
 ```
 2. **Type the full path of the key file**,  
-e.g. `/home/test/batch_data_download/venraas-aabbcc.json` and press Enter  
+e.g. `/home/test/batch_data_transfer/venraas-aabbcc.json` and press Enter  
 You receive the following output:
   ```
 Your private key file is readable by people other than yourself.
