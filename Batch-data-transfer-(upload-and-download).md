@@ -105,7 +105,7 @@ All files should follows the format below:
 
 ### Upload command
 Run `./upload_gocc.sh` under unpacking directory.  
-The script also available with relative path execution, e.g. `~/batch_data_transfer/upload_gocc.sh`.
+The script is also available with relative path execution, e.g. `~/batch_data_transfer/upload_gocc.sh`.
 
 ## Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
 where **$CODENAME** is specified in file **codename.txt** along with the given package.
