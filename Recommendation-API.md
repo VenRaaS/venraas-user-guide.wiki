@@ -7,7 +7,7 @@
 * [Response format](#response-format)
 
 ### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtNmY4eE1tckVYT0E)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtOHc0STJjR3g1Zk0)
 
 ### Request format
 We recommend apply Json with POST method for production recommendation requests and URI with GET method for testing. Not all recommendation options are available under URI request due to non-struct data presentation ability. 
