@@ -104,7 +104,7 @@ All files should follows the format below:
 * newline character: `LF` (0Ah - ASCII)
 
 ### Upload command
-Run `./upload_gocc.sh` under unpacked directory.  
+Run `./upload_gocc.sh` under unpacking directory.  
 The script also available with relative path execution, e.g. `~/batch_data_transfer/upload_gocc.sh`.
 
 ## Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
