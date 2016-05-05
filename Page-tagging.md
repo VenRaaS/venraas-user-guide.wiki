@@ -27,7 +27,7 @@
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtajJBWXFRZk5Ld0E)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtVXlWT1JJamtteFE)
 
 ### Quickstart
 1. Library installation and initialization - [include venraaspt javascript](#include-venraaspt-javascript)
