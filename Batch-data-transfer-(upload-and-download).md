@@ -104,7 +104,7 @@ All files should follows the format below:
 * newline character: `LF` (0Ah - ASCII)
 
 ### Upload command
-`source upload.sh`  
+Run `./upload.sh` under unpacked directory.
 
 ## Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
 where **$CODENAME** is specified in file **codename.txt** along with the given package.
