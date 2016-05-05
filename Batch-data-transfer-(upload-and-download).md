@@ -21,7 +21,7 @@
 ## Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtdHlJS1lKT0VnZkU)
 
-All service components of VenRaaS host on [GCP - Google Cloud Platform](https://cloud.google.com/).  
+The data storage component of VenRaaS hosts on [GCP - Google Cloud Platform](https://cloud.google.com/).  
 On the server side, the cloud storage encrypts your data by [AES-256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard).  
 To protect your data as it travels over the Internet, the client slide tool - [gsutil](https://cloud.google.com/storage/docs/gsutil) performs all operations (read and write) using transport-layer encryption [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security), commonly known as HTTPS.  
 Please see [managing data encryption](https://cloud.google.com/storage/docs/encryption) for more detail.
