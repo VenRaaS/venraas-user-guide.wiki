@@ -35,10 +35,30 @@ https://apir.venraas.tw/cupid/api/goods/rank
 }
 ```
 
+```
+POST
+http://apir.venraas.tw/cupid/api/goods/rank
+
+{
+"page_type":"cap",
+"categ_code":"32902",
+"ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
+"device":"pc",
+"token":"5guOvNnKn2",
+"topk":10,
+"uid":null
+}
+```
+
 ##### GET with URI parameters
 ```
 GET
 https://apir.venraas.tw/cupid/api/goods/rank?page_type=p&ven_guid=c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822&device=pc&token=${token_value}&topk=15&uid=w%2BTHTJbJd1uDNYJttgytCw==
+```
+
+```
+GET
+http://apir.venraas.tw/cupid/api/goods/rank?page_type=cap&categ_code=32902&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=5guOvNnKn2&topk=10&uid=
 ```
 url encode: + => %2B
 
