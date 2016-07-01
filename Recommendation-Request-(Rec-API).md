@@ -1,7 +1,7 @@
 ### TOC
 * [Overview](#overview)
 * [Request format](#request-format)
-  * [POST with Json form](#post-with-json-form)
+  * [POST with Json form](#Examples - POST with Json form)
   * [GET with URI parameters](#get-with-uri-parameters)  
   * [Parameters definition](#parameters-definition)
 * [Response format](#response-format)
