@@ -47,7 +47,7 @@ http://apir.venraas.tw/cupid/api/goods/rank
 }
 ```
 
-##### GET with URI parameters
+#### Examples -  GET with URI parameters
 
 * page_type="p"
 ```
