@@ -15,7 +15,7 @@ We recommend apply Json with POST method for production recommendation requests 
 #### Examples
 ##### POST with Json form
 
-* page_type="p"
+###### * page_type="p"
 ```
 POST
 https://apir.venraas.tw/cupid/api/goods/rank
