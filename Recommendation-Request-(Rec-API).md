@@ -2,7 +2,7 @@
 * [Overview](#overview)
 * [Request format](#request-format)
   * [POST with Json form](#examples---post-with-json-form)
-  * [GET with URI parameters](#get-with-uri-parameters)  
+  * [GET with URI parameters](#examples----get-with-uri-parameters)  
   * [Parameters definition](#parameters-definition)
 * [Response format](#response-format)
 
