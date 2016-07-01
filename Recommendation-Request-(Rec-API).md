@@ -15,7 +15,7 @@ We recommend apply Json with POST method for production recommendation requests 
 #### Examples
 ##### POST with Json form
 
-page_type="p"
+* page_type="p"
 ```
 POST
 https://apir.venraas.tw/cupid/api/goods/rank
@@ -31,7 +31,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
 }
 ```
 
-page_type="cap"
+* page_type="cap"
 ```
 POST
 http://apir.venraas.tw/cupid/api/goods/rank
@@ -50,13 +50,13 @@ http://apir.venraas.tw/cupid/api/goods/rank
 
 ##### GET with URI parameters
 
-page_type="p"
+* page_type="p"
 ```
 GET
 https://apir.venraas.tw/cupid/api/goods/rank?page_type=p&ven_guid=c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822&device=pc&token=${token_value}&topk=10&uid=w%2BTHTJbJd1uDNYJttgytCw==
 ```
 
-page_type="cap"
+* page_type="cap"
 ```
 GET
 http://apir.venraas.tw/cupid/api/goods/rank?page_type=cap&categ_code=32902&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10&uid=
