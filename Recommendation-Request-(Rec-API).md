@@ -15,6 +15,7 @@ We recommend apply Json with POST method for production recommendation requests 
 #### Examples
 ##### POST with Json form
 
+page_type="p"
 ```
 POST
 https://apir.venraas.tw/cupid/api/goods/rank
@@ -24,17 +25,11 @@ https://apir.venraas.tw/cupid/api/goods/rank
     "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
     "device":"pc",
     "token":"${token_value}",
-    "b_categ_info":[  
-        {  
-            "code":"314114"
-        },
-        {  
-            "code":"312416"
-        }
-    ]
+    "b_categ_info":[ { "code":"314114" }, { "code":"312416" } ]
 }
 ```
 
+page_type="cap"
 ```
 POST
 http://apir.venraas.tw/cupid/api/goods/rank
@@ -46,7 +41,8 @@ http://apir.venraas.tw/cupid/api/goods/rank
 "device":"pc",
 "token":"${token_value}",
 "topk":10,
-"uid":null
+"uid":null,
+"w_categ_info":[ { "code":"32902" } ]
 }
 ```
 
