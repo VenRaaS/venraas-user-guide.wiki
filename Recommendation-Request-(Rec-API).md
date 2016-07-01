@@ -43,7 +43,7 @@ http://apir.venraas.tw/cupid/api/goods/rank
     "token":"${token_value}",
     "topk":10,
     "uid":"u01",
-    "w_categ_info":[ { "code":"32902" } ]
+    "w_categ_info":[ { "code":"158" } ]
 }
 ```
 
