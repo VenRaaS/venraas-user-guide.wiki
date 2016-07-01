@@ -12,10 +12,9 @@
 ### Request format
 We recommend apply Json with POST method for production recommendation requests and URI with GET method for testing. Not all recommendation options are available under URI request due to non-struct data presentation ability. 
 
-#### Examples
-##### POST with Json form
+#### Examples - POST with Json form
 
-###### * page_type="p"
+##### page_type="p"
 ```
 POST
 https://apir.venraas.tw/cupid/api/goods/rank
