@@ -27,7 +27,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
     "token":"${token_value}",
     "b_categ_info":[ { "code":"314114" }, { "code":"312416" } ],
     "topk":10,
-    "uid":null
+    "uid":"u01"
 }
 ```
 
@@ -43,7 +43,7 @@ http://apir.venraas.tw/cupid/api/goods/rank
     "device":"pc",
     "token":"${token_value}",
     "topk":10,
-    "uid":null,
+    "uid":"u01",
     "w_categ_info":[ { "code":"32902" } ]
 }
 ```
@@ -53,7 +53,7 @@ http://apir.venraas.tw/cupid/api/goods/rank
 page_type="p"
 ```
 GET
-https://apir.venraas.tw/cupid/api/goods/rank?page_type=p&ven_guid=c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822&device=pc&token=${token_value}&topk=15&uid=w%2BTHTJbJd1uDNYJttgytCw==
+https://apir.venraas.tw/cupid/api/goods/rank?page_type=p&ven_guid=c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822&device=pc&token=${token_value}&topk=10&uid=w%2BTHTJbJd1uDNYJttgytCw==
 ```
 
 page_type="cap"
