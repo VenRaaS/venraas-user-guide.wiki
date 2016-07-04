@@ -127,7 +127,7 @@ recomd_list | |an array which contains recommendation items
  | why | recommendation reason
  | group_id | recommendation group
 
-### rec_code
+### rec_code and rec_logic mapping
 
 rec_code: ClickStream
 ```
