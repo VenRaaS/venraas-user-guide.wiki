@@ -130,6 +130,7 @@ recomd_list | |an array which contains recommendation items
 ### rec_code
 
 rec_code: ClickStream
+```
 rec_logic:
 {
 "logic_list":[
@@ -184,8 +185,9 @@ rec_logic:
 ],
 "is_sort_by_socre":false
 }
-
+```
 rec_code: ClickStream_COOC_MULTI
+```
 rec_logic:
 {
 "logic_list":[
@@ -240,8 +242,9 @@ rec_logic:
 ],
 "is_sort_by_socre":false
 }
-
+```
 rec_code: ClickStreamInCategCode
+```
 rec_logic:
 {
 "logic_list":[
@@ -296,8 +299,9 @@ rec_logic:
 ],
 "is_sort_by_socre":false
 }
-
+```
 rec_code: FavorCateg
+```
 rec_logic:
 {
 "logic_list":[
@@ -317,8 +321,9 @@ rec_logic:
 ],
 "is_sort_by_socre":false
 }
-
+```
 rec_code: AlsoView
+```
 rec_logic:
 {
 "logic_list":[
@@ -373,3 +378,4 @@ rec_logic:
 ],
 "is_sort_by_socre":false
 }
+```
