@@ -67,12 +67,14 @@ Name| Description | Json type | Default | Required
 --- | --- | --- | --- | ---
 token | the company id| string | | v
 page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | string | | v
+rec_pos | recommendation position | string | |
 ven_guid | global unique id | string | |  v
 ven_session | session id	| string | | 
 uid | customer id | string | |
 gid | goods id (goods code) | string | | 
 categ_code | category code | string | | 
-fea_id | feature id (overwrite page_type) | string | |
+rec_type | recommendation type | string | |
+rec_code | recommendation code | string | |
 w_categ_info | white category code, the recommendation items must belong to the $w_categ_code | object array | | the code should belongs with the direct ancestor of the $categ_code
 b_categ_info | black category code, the recommendation items can't be derived from the $b_categ_code | object array | | 
 topk | number of response objects | number | 15 | 
