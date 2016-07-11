@@ -194,15 +194,12 @@ rec_logic:
 {
 "logic_list":[
 {
-"logic_name":"TAKE_N_FROM_CS",
+"logic_name":"USE_N_FROM_CS_ONCE",
 "logic_params":{
 "rec_algs":[
-"COOC_MULTI",
-"TP",
-"TP_PARENT"
+"COOC_MULTI"
 ],
 "num_of_ref_ops":5,
-"is_random_ops_order":true,
 "is_filter_out_last_7_day_bought_items":true,
 "is_cs_must_in_current_categ_code":false
 }
