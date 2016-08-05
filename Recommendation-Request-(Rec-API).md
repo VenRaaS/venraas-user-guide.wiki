@@ -140,5 +140,5 @@ It enable to evaluate *Online* recommendation methodologies *Simultaneously*.
 
 
 #### Usage
-All you need to do just replace URL prefix `https://apir.venraas.tw/cupid/api/goods/rank
-` with `https://apih.venraas.tw/hermes/api/goods/rank`
+All you need to do just replace URL prefix 'apir' and 'cupid' with 'apih' and 'hermes',  
+i.e. https://**apir**.venraas.tw/**cupid**/api/goods/rank` with `https://**apih**.venraas.tw/**hermes**/api/goods/rank`
