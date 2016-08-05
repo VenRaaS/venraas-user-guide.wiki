@@ -128,3 +128,7 @@ recomd_list | |an array which contains recommendation items
  | method | the methodology of the recommendation 
  | why | recommendation reason
  | group_id | recommendation group
+
+
+### DHermes
+#### 
