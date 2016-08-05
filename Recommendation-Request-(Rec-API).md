@@ -5,6 +5,7 @@
   * [GET with URI parameters](#examples----get-with-uri-parameters)  
   * [Parameters definition](#parameters-definition)
 * [Response format](#response-format)
+* [DHermes](#dhermes)
 
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtOHc0STJjR3g1Zk0)
@@ -131,4 +132,13 @@ recomd_list | |an array which contains recommendation items
 
 
 ### DHermes
-#### 
+#### Overview
+DHermes is a distributed A/B testing application.  
+It enable to evaluate *Online* recommendation methodologies *Simultaneously*.
+
+<img src= https://drive.google.com/uc?id=0B78KhWqVkVmtbDVkcFdlZGVwTE0 />
+
+
+#### Usage
+All you need to do just replace URL prefix `https://apir.venraas.tw/cupid/api/goods/rank
+` with `https://apih.venraas.tw/hermes/api/goods/rank`
