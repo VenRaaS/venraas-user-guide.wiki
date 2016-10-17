@@ -27,8 +27,8 @@ To protect your data as it travels over the Internet, the client slide tool - [g
 Please see [managing data encryption](https://cloud.google.com/storage/docs/encryption) for more detail.
 
 ## Prerequisite
-* CentOS 6.x/7.x or Ubuntu 14.04
-* Python 2.6.x or 2.7
+* CentOS 7.x or Ubuntu 14.04
+* Python 2.7
 
 ## Installation
 #### Unpack package
