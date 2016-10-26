@@ -14,6 +14,7 @@
 We recommend apply Json with POST method for production recommendation requests and URI with GET method for testing. Not all recommendation options are available under URI request due to non-struct data presentation ability. 
 
 #### Examples - POST with Json form
+* `Content-Type: application/json` should be described in http header.
 
 ##### page_type="p"
 ```
