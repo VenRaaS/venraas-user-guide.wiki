@@ -11,10 +11,10 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtOHc0STJjR3g1Zk0)
 
 ### Request format
-We recommend apply Json with POST method for production recommendation requests and URI with GET method for testing. Not all recommendation options are available under URI request due to non-struct data presentation ability. 
+We recommend POST with Json form (parameters) for production recommendation requests and URI with GET method for testing. Not all recommendation options are available under URI request due to non-struct data presentation ability. 
 
 #### Examples - POST with Json form
-* `Content-Type: application/json` should be described in http header.
+* `Content-Type: application/json` should be described in [http header](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields).
 
 ##### page_type="p"
 ```
