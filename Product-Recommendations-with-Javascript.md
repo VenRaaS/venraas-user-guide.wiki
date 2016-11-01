@@ -23,3 +23,4 @@ venraastool.recomd(recParam, cbf);
 ```
 
 ### Example
+* [demo page](http://venraas.github.io/venraaspt/rec.html)
