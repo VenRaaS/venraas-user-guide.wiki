@@ -16,7 +16,7 @@ Includes [venraaspt.js](https://libs.venraas.tw/js/v1.3/venraaspt.min.js) lib in
 ### Usage 
 There're 2 parameters with `recomd` function:  
 1. `paramJson` stands for [recommendation parameters](https://github.com/VenRaaS/venraas-user-guide/wiki/Recommendation-Request-(Rec-API)#parameters-definition) with JSON form.  
-2. `cbf` stands for the customer callback fucntion which usually gets result and renders to an UI component.
+2. `cbf` stands for a customer callback function in where we usually parse the result and render to an UI component.
 
 ```
 venraastool.recomd(recParam, cbf);
