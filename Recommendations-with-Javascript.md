@@ -25,9 +25,10 @@ There're 2 parameters with `recomd` function:
 venraastool.recomd(recParam, cbf);
 ```
 
-### Example - Invoke recommendation list and show in alert box 
+### Examples
 * [demo page](http://venraas.github.io/venraaspt/rec.html)
 
+#### Example - Invoke recommendation list and show in alert box 
 Please embed following script into a webpage and surround with `<script>...<script>` tags.
 ```
 var recParam = {};
