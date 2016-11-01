@@ -22,7 +22,7 @@ There're 2 parameters with `recomd` function:
 venraastool.recomd(recParam, cbf);
 ```
 
-### Example - Recommendation with portal page 
+### Example - Invoke recommendation list and show in alert box 
 * [demo page](http://venraas.github.io/venraaspt/rec.html)
 
 Please embed following script into a webpage and surround with `<script>...<script>` tags.
