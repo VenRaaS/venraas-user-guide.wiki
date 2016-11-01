@@ -22,18 +22,20 @@ There're 2 parameters with `recomd` function:
 venraastool.recomd(recParam, cbf);
 ```
 
-### Example
+### Example - Recommendation with portal page 
 * [demo page](http://venraas.github.io/venraaspt/rec.html)
 
-#### Recommendation with portal page 
+Please embed following script into a webpage and surround with `<script>...<script>` tags.
 ```
 var recParam = {};
 recParam.token = ${token};
 recParam.page_type = 'p';
 recParam.topk = 10;	
 
-var cbf = function(){
-
+var cbf = function() {
+	var pretty = JSON.stringify(JSON.parse(jsonStr), null, 2);
+	alert(pretty);
 }
 
+venraastool.recomd(recParam, cbf);
 ```
