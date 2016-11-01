@@ -1,5 +1,7 @@
 ### TOC
 * [Overview](#overview)
+* [Installation](#installation)
+* [Usage](#usage)
 
 ### Overview
 The recommendations are able to be invoked by the Javascript lib of [venraaspt.js](https://libs.venraas.tw/js/v1.3/venraaspt.min.js).  
