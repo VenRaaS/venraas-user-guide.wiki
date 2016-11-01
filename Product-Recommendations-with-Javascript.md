@@ -2,7 +2,7 @@
 * [Overview](#overview)
 
 ### Overview
-The recommendations is able to be invoked 
+The recommendations are able to be invoked by [venraaspt.js](https://libs.venraas.tw/js/v1.3/venraaspt.min.js)
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtOHc0STJjR3g1Zk0)
 
 ### Example
