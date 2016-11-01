@@ -24,3 +24,16 @@ venraastool.recomd(recParam, cbf);
 
 ### Example
 * [demo page](http://venraas.github.io/venraaspt/rec.html)
+
+#### Recommendation with portal page 
+```
+var recParam = {};
+recParam.token = ${token};
+recParam.page_type = 'p';
+recParam.topk = 10;	
+
+var cbf = function(){
+
+}
+
+```
