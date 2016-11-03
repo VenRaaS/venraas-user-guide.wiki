@@ -82,7 +82,7 @@ b_categ_info | black category code, the recommendation items can't be derived fr
 topk | number of response objects | number | 15 | 
 geo_lat | Latitude of the device | number | |
 geo_lon | Longitude of the device | number | |
-device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-device-type)  | string | | 
+device | [device type](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-device-type)  | string | | 
 chk_items | checkout item | string array | | 
 insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string array | | 
 
