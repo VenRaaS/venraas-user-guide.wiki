@@ -68,7 +68,7 @@ url encode: + => %2B
 Name| Description | Json type | Default | Required
 --- | --- | --- | --- | ---
 token | the company id| string | | v
-page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/Page-tagging#definition-of-page-type)  | string | | v
+page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-page-type)  | string | | v
 rec_pos | recommendation position | string | |
 ven_guid | global unique id | string | |  v
 ven_session | session id	| string | | 
