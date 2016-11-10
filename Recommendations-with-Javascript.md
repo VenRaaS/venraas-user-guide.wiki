@@ -31,6 +31,8 @@ venraastool.recomd(recParam, cbf);
 
 #### Example - Invoke recommendation list and show in alert box 
 Please embed following script into a webpage and surround with `<script>...<script>` tags.
+
+##### page_type="p"
 ```
 var recParam = {};
 recParam.token = ${token};
@@ -46,6 +48,7 @@ var cbf = function(jsonStr) {
 venraastool.recomd(recParam, cbf);
 ```
 
+##### page_type="gop"
 ```
 var recParam = {};
 recParam.token = ${token};
