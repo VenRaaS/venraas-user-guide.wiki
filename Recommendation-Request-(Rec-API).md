@@ -86,7 +86,7 @@ http://apir.venraas.tw/cupid/api/goods/rank?page_type=cap&categ_code=32902&ven_g
 ##### page_type="gop"
 ```
 GET
-http://apir.venraas.tw/cupid/api/goods/rank?page_type=gop&gid=5509243&categ_code=310416&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10&uid=
+http://apir.venraas.tw/cupid/api/goods/rank?page_type=gop&gid=5509243&categ_code=310416&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10
 ```
 url encode: + => %2B
 
