@@ -35,7 +35,25 @@ Please embed following script into a webpage and surround with `<script>...<scri
 var recParam = {};
 recParam.token = ${token};
 recParam.page_type = 'p';
-recParam.topk = 10;	
+recParam.topk = 10;
+recParam.device = 'pc';
+
+var cbf = function(jsonStr) {
+	var pretty = JSON.stringify(JSON.parse(jsonStr), null, 2);
+	alert(pretty);
+}
+
+venraastool.recomd(recParam, cbf);
+```
+
+```
+var recParam = {};
+recParam.token = ${token};
+recParam.page_type = 'gop';
+recParam.gid = '5509243';
+recParam.categ_code= '310416';
+recParam.topk = 10;
+recParam.device = 'pc';
 
 var cbf = function(jsonStr) {
 	var pretty = JSON.stringify(JSON.parse(jsonStr), null, 2);
