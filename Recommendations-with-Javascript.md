@@ -37,8 +37,8 @@ Please embed following script into a webpage and surround with `<script>...<scri
 var recParam = {};
 recParam.token = ${token};
 recParam.page_type = 'p';
-recParam.topk = 10;
 recParam.device = 'pc';
+recParam.topk = 10;
 
 var cbf = function(jsonStr) {
 	var pretty = JSON.stringify(JSON.parse(jsonStr), null, 2);
