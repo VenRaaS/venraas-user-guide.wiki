@@ -56,13 +56,13 @@ http://apir.venraas.tw/cupid/api/goods/rank
 
 {
     "page_type":"gop",
+    "gid":"5550232",
     "categ_code":"321157",
     "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
     "device":"pc",
     "token":"${token_value}",
     "topk":10,
-    "uid":"u01",
-    "w_categ_info":[ { "code":"158" } ]
+    "uid":"u01"
 }
 ```
 
