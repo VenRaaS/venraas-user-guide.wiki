@@ -53,7 +53,8 @@ venraastool.recomd(recParam, cbf);
 ```
 var recParam = {};
 recParam.token = ${token};
-recParam.page_type = 'gop';
+recParam.rec_type = 'AlsoView';
+recParam.rec_pos = 'gop';
 recParam.gid = '5509243';
 recParam.categ_code= '310416';
 recParam.w_categ_info = [ { 'code':'314114' }, { 'code':'312416' } ];
