@@ -32,7 +32,7 @@ venraastool.recomd(recParam, cbf);
 The following examples invoke recommendation and show the JSON result in alert box.  
 Please embed following script into a webpage and surround with `<script>...</script>` tags.
 
-#### page_type="p"
+#### Portal page - rec_type="ClickStream", rec_pos="p"
 ```
 var recParam = {};
 recParam.token = ${token};
@@ -49,7 +49,7 @@ var cbf = function(jsonStr) {
 venraastool.recomd(recParam, cbf);
 ```
 
-#### page_type="gop"
+#### Goods page - rec_type="AlsoView", rec_pos="gop"
 ```
 var recParam = {};
 recParam.token = ${token};
