@@ -37,6 +37,7 @@ Please embed following script into a webpage and surround with `<script>...</scr
 var recParam = {};
 recParam.token = ${token};
 recParam.page_type = 'p';
+recParam.w_categ_info = [ { 'code':'314114' }, { 'code':'312416' } ];
 recParam.topk = 10;
 recParam.device = 'pc';
 
@@ -55,6 +56,7 @@ recParam.token = ${token};
 recParam.page_type = 'gop';
 recParam.gid = '5509243';
 recParam.categ_code= '310416';
+recParam.w_categ_info = [ { 'code':'314114' }, { 'code':'312416' } ];
 recParam.topk = 10;
 recParam.device = 'pc';
 
