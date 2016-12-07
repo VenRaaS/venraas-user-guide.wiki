@@ -209,6 +209,7 @@ venraas.tracking('cartadd|create',{
   'gid':'${product/goods id}',        //Require 
   'sub_gid':'${goods id},${goods id},...',   //Optional
   'from_rec':'${this page is from referrer page’s recommendation id}'   //Require
+  'device':'${device type}',          //Require for device evaluation
 });
 ```
 
@@ -221,18 +222,20 @@ venraas.tracking('cartrm|create',{
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
   'from_rec':'${this page is from referrer page’s recommendation id}'
+  'device':'${device type}',          //Require for device evaluation
 });
 ```
 
 ######  add an item to favorites (訪客將商品加入最愛)
 ```
 venraas.tracking('favadd|create',{
-'uid':'${client id}',
-'cc_session':'${session}',
-'cc_guid':'${global unique id}',
-'categ_code':'${category id}',
-'gid':'${product/goods id}',
-'from_rec':'${this page is from referrer page’s recommendation id}'
+  'uid':'${client id}',
+  'cc_session':'${session}',
+  'cc_guid':'${global unique id}',
+  'categ_code':'${category id}',
+  'gid':'${product/goods id}',
+  'from_rec':'${this page is from referrer page’s recommendation id}'
+  'device':'${device type}',          //Require for device evaluation
 });
 ```
 
@@ -245,6 +248,7 @@ venraas.tracking('favrm|create',{
   'categ_code':'${category id}',
   'gid':'${product/goods id}',
   'from_rec':'${this page is from referrer page’s recommendation id}'
+  'device':'${device type}',          //Require for device evaluation
 });
 ```
 
