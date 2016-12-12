@@ -98,7 +98,7 @@ page_type | [page type](https://github.com/VenRaaS/venraas-user-guide/wiki/User-
 rec_pos | recommendation position | string | |
 ven_guid | global unique id | string | |  v
 ven_session | session id	| string | | 
-uid | customer id | string | |
+uid | customer id | string | | Require if user login
 gid | goods id (goods code) | string | | 
 categ_code | category code | string | | 
 rec_type | recommendation type | string | |
