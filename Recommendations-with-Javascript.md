@@ -40,6 +40,7 @@ recParam.rec_type = 'ClickStream';
 recParam.rec_pos = 'p';
 recParam.topk = 10;
 recParam.device = 'pc';
+recParam.uid = ${client id};
 
 var cbf = function(jsonStr) {
 	var pretty = JSON.stringify(JSON.parse(jsonStr), null, 2);
@@ -60,6 +61,7 @@ recParam.categ_code= '310416';
 recParam.w_categ_info = [ { 'code':'314114' }, { 'code':'312416' } ];
 recParam.topk = 10;
 recParam.device = 'pc';
+recParam.uid = ${client id};
 
 var cbf = function(jsonStr) {
 	var pretty = JSON.stringify(JSON.parse(jsonStr), null, 2);
