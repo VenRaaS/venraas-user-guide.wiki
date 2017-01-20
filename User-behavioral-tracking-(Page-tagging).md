@@ -354,8 +354,10 @@ gop | good page | 單一商品頁面
 scp | shopping cart page | 購物車頁面
 orp | order/checkout page | 訂單結帳完成頁
 edm | edm page | edm 頁面
+sep | search page | 搜尋頁面
 login | login page | 帳號登入頁面
 logout | logout page | 帳號登出頁面
+
 
 ##### definition of device type
 
