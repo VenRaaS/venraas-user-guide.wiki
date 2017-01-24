@@ -27,7 +27,7 @@ venraastool.recomd(recParam, cbf);
 ```
 
 ### Examples
-* [demo page](http://venraas.github.io/venraaspt/rec.html)
+* [demo page](http://venraas.github.io/venraaspt/recomd.html)
 
 The following examples invoke recommendation and show the JSON result in alert box.  
 Please embed following script into a webpage and surround with `<script>...</script>` tags.
