@@ -79,7 +79,7 @@ What is your project-id?
 You receive the following output and done:  
   ```
 Boto config file "/home/test/.boto" created. If you need to use a
-proxy to access the Internet please see the instructions in that file.
+proxy to access the Internet, please see the instructions in that file.
 ```
 
 ## Upload GOCC
@@ -118,7 +118,7 @@ where **$CODENAME** is specified in file **codename.txt** along with the given p
 * Download weblog to local with the duration from Apr,18 to Apr,21  
 `gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
-* Download weblog to local in parallel model (perform a parallel copy)  
+* Download weblog to local in parallel (perform a parallel copy with multi-threaded/multi-processing)  
 `gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
 ---
