@@ -162,7 +162,7 @@ recomd_list | |an array which contains recommendation items
 ### DHermes
 #### Overview
 DHermes is a distributed A/B testing application.  
-It enables to evaluate *Online* recommendation methodologies *simultaneously*.
+It enables to evaluate **Online** recommendation methodologies **simultaneously**.
 
 <img src= https://drive.google.com/uc?id=0B78KhWqVkVmtbDVkcFdlZGVwTE0 />
 
