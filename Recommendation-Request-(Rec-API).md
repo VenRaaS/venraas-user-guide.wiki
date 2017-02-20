@@ -14,7 +14,7 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtOHc0STJjR3g1Zk0)
 
 ### Request format
-We recommend POST with Json form (parameters) for production recommendation requests and URI with GET method for testing. Not all recommendation options are available under URI request due to non-struct data presentation ability. 
+We recommend POST with Json form (parameters) for production recommendation requests and URI with GET method for testing. Not all recommendation options are available under URI request due to unstructured data presentation ability. 
 
 #### Examples - POST with Json form
 * `Content-Type: application/json` should be described in [http header](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields).
@@ -162,13 +162,13 @@ recomd_list | |an array which contains recommendation items
 ### DHermes
 #### Overview
 DHermes is a distributed A/B testing application.  
-It enable to evaluate *Online* recommendation methodologies *Simultaneously*.
+It enables to evaluate *Online* recommendation methodologies *simultaneously*.
 
 <img src= https://drive.google.com/uc?id=0B78KhWqVkVmtbDVkcFdlZGVwTE0 />
 
 
 #### Usage
-All you need to do just replace URL prefix 'apir' and 'cupid' with 'apih' and 'hermes', separately,  
+All you need to do just replace URL prefix 'apir' and 'cupid' with 'apih' and 'hermes', respectively,  
 i.e.  
 https://**apir**.venraas.tw/**cupid**/api/goods/rank =>  
 https://**apih**.venraas.tw/**hermes**/api/goods/rank
