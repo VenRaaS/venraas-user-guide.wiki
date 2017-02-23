@@ -19,13 +19,14 @@ We recommend POST with Json form (parameters) for production recommendation requ
 #### Examples - POST with Json form
 * `Content-Type: application/json` should be described in [http header](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields).
 
-##### page_type="p"
+##### Portal page - rec_type="ClickStream", rec_pos="p"
 ```
 POST
 https://apir.venraas.tw/cupid/api/goods/rank
 
 {
-    "page_type":"p",
+    "rec_pos":"p",
+    "rec_type": "ClistStream",
     "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
     "device":"pc",
     "token":"${token_value}",
