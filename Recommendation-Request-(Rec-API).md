@@ -36,7 +36,7 @@ https://apir.venraas.tw/cupid/api/goods/rank
 }
 ```
 
-##### page_type="cap"
+##### Category page - rec_type="ClickStream", rec_pos="cap"
 ```
 POST
 http://apir.venraas.tw/cupid/api/goods/rank
@@ -53,13 +53,14 @@ http://apir.venraas.tw/cupid/api/goods/rank
 }
 ```
 
-##### page_type="gop"
+##### Goods page - rec_type="AlsoView", rec_pos="gop"
 ```
 POST
 http://apir.venraas.tw/cupid/api/goods/rank
 
 {
-    "page_type":"gop",
+    "rec_pos":"gop",
+    "rec_type":"AlsoView",
     "gid":"5509243",
     "categ_code":"310416",
     "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
