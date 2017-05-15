@@ -339,6 +339,7 @@ rep | replying | 回應內容
 favadd | add item into favorite | 將商品加入最愛
 favrm | remove item from favorite | 將商品從最愛移除
 unfavadd | mark an item as a dislike | 將商品標記為不喜愛
+follow | follow the item | 追蹤商品
 cartadd | add item into shopping cart | 將商品加入購物車
 cartrm | remove item from shopping cart | 將商品從購物車移除
 checkout | checkout order | 結帳行為
