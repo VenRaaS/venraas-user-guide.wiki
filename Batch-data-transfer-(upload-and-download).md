@@ -40,13 +40,13 @@ the package folder structure shows as below:
 
 #### Install [gsutil](https://cloud.google.com/storage/docs/gsutil)
 Run `source install_gsutil.sh` at the command prompt.
-The package folder (gsutil) is placed under current user's $HOME directory.
+The package folder (gsutil) is placed under current user's home directory.
 
 #### Setting Up Credentials
 1. Run `gsutil config -e` at the command prompt  
  You receive the output as bellow:
 ```
-This command will create a boto config file at /home/test/.boto
+This command will create a boto config file at /home/$username/.boto
 containing your credentials, based on your responses to the following questions.
 What is the full path to your private key file?
 ```
