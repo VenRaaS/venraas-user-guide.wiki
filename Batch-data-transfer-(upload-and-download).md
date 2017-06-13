@@ -52,7 +52,7 @@ containing your credentials, based on your responses to the following questions.
 What is the full path to your private key file?
 ```
 2. **Type the full path of the key file**,  
- e.g. `/home/test/batch_data_transfer/venraas-aabbcc.json` and press Enter  
+ e.g. `/home/$username/batch_data_transfer/venraas-aabbcc.json` and press Enter  
  You receive the following output:
 
 ```
