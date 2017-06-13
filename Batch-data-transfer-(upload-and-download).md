@@ -103,6 +103,13 @@ All files should follows the format below:
 Run `./upload_gocc.sh` under unpacking directory.  
 The script is also available with relative path execution, e.g. `~/batch_data_transfer/upload_gocc.sh`.
 
+## Upload PV 
+* upload data for performance evaluation console
+* Upload data to cloud  
+`gsutil cp $PV_FILENAME gs://ven-cust-$CODENAME/pv`
+* List all weblog  
+`gsutil ls gs://ven-cust-$CODENAME/pv`
+
 ## Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
 where **$CODENAME** is specified in file **codename.txt** along with the given package.
 * List all weblog  
