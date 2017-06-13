@@ -44,18 +44,18 @@ The package folder (gsutil) is placed under current user's $HOME directory.
 
 #### Setting Up Credentials
 1. Run `gsutil config -e` at the command prompt  
-You receive the output as bellow:
-
-  ```
+ You receive the output as bellow:
+ ```
 This command will create a boto config file at /home/test/.boto
 containing your credentials, based on your responses to the following
 questions.
 What is the full path to your private key file?
 ```
+
 2. **Type the full path of the key file**,  
-e.g. `/home/test/batch_data_transfer/venraas-aabbcc.json` and press Enter  
-You receive the following output:
-  ```
+ e.g. `/home/test/batch_data_transfer/venraas-aabbcc.json` and press Enter  
+ You receive the following output:
+ ```
 Your private key file is readable by people other than yourself.
 This is a security risk, since anyone with this information can use your service account.
 
@@ -63,8 +63,8 @@ Would you like gsutil to change the file permissions for you? (y/N)
 ```
 
 3. Type "**Y**" and press Enter  
-You receive the following output:  
-  ```
+ You receive the following output:
+ ```
 The permissions on your file have been successfully modified.
 The only access allowed is readability by the user (permissions 0400 in chmod).
 
