@@ -63,7 +63,7 @@ second column. Older projects do not have Project ID strings. For such projects,
 
 What is your project-id?
 ```
-4. Type "**venraas**" and press Enter  
+4. Type "**venraas**" and press Enter.  
  You receive the following output:  
 
 ```
@@ -71,7 +71,7 @@ gsutil developers rely on user feedback to make improvements to the
 tool. Would you like to send anonymous usage statistics to help
 improve gsutil? [y/N
 ```
-5. Type "**n**" and press Enter
+5. Type "**n**" and press Enter.  
  You receive the following output and done:
 ```
 Boto config file "/home/momo/.boto" created. If you need to use a
