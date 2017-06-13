@@ -55,18 +55,6 @@ What is the full path to your private key file?
  e.g. `/home/test/batch_data_transfer/venraas-aabbcc.json` and press Enter  
  You receive the following output:
 ```
-Your private key file is readable by people other than yourself.
-This is a security risk, since anyone with this information can use your service account.
-
-Would you like gsutil to change the file permissions for you? (y/N)
-```
-
-3. Type "**Y**" and press Enter  
- You receive the following output:
-```
-The permissions on your file have been successfully modified.
-The only access allowed is readability by the user (permissions 0400 in chmod).
-
 Please navigate your browser to https://cloud.google.com/console#/project,
 then find the project you will use, and copy the Project ID string from the
 second column. Older projects do not have Project ID strings. For such projects,
@@ -76,10 +64,18 @@ What is your project-id?
 ```
 
 4. Type "**venraas**" and press Enter  
- You receive the following output and done:  
+ You receive the following output:  
+
 ```
-Boto config file "/home/test/.boto" created. If you need to use a
-proxy to access the Internet, please see the instructions in that file.
+gsutil developers rely on user feedback to make improvements to the
+tool. Would you like to send anonymous usage statistics to help
+improve gsutil? [y/N
+```
+5. Type "**n**" and press Enter
+ You receive the following output and done:
+```
+Boto config file "/home/momo/.boto" created. If you need to use a
+proxy to access the Internet please see the instructions in that file.
 ```
 
 ## Upload GOCC
