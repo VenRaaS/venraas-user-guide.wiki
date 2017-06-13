@@ -105,7 +105,7 @@ Run `./upload_gocc.sh` under unpacking directory.
 The script is also available with relative path execution, e.g. `~/batch_data_transfer/upload_gocc.sh`.
 
 ## Upload PV 
-Upload data for performance evaluation console.  
+Upload data for performance visualization console.  
 * Upload data to cloud  
 `gsutil cp $PV_FILENAME gs://ven-cust-$CODENAME/pv`
      
