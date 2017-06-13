@@ -112,7 +112,7 @@ Upload data for performance visualization console.
 * List all weblog  
 `gsutil ls gs://ven-cust-$CODENAME/pv`
 
-## Download weblog with [using the gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
+## Download weblog with [gsutil Tool](https://cloud.google.com/storage/docs/quickstart-gsutil) 
 where **$CODENAME** is specified in file **codename.txt** along with the given package.
 * List all weblog  
 `gsutil ls gs://ven-cust-$CODENAME/weblog/`
