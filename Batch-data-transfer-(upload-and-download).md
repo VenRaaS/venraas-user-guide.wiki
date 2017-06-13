@@ -69,7 +69,7 @@ What is your project-id?
 ```
 gsutil developers rely on user feedback to make improvements to the
 tool. Would you like to send anonymous usage statistics to help
-improve gsutil? [y/N
+improve gsutil? [y/N]
 ```
 5. Type "**n**" and press Enter.  
  You receive the following output and done:
