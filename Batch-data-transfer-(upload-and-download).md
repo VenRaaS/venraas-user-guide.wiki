@@ -45,15 +45,16 @@ The package folder (gsutil) is placed under current user's home directory.
 #### Setting Up Credentials
 1. Run `gsutil config -e` at the command prompt  
  You receive the output as bellow:
+
 ```
 This command will create a boto config file at /home/$username/.boto
 containing your credentials, based on your responses to the following questions.
 What is the full path to your private key file?
 ```
-
 2. **Type the full path of the key file**,  
  e.g. `/home/test/batch_data_transfer/venraas-aabbcc.json` and press Enter  
  You receive the following output:
+
 ```
 Please navigate your browser to https://cloud.google.com/console#/project,
 then find the project you will use, and copy the Project ID string from the
@@ -62,7 +63,6 @@ second column. Older projects do not have Project ID strings. For such projects,
 
 What is your project-id?
 ```
-
 4. Type "**venraas**" and press Enter  
  You receive the following output:  
 
