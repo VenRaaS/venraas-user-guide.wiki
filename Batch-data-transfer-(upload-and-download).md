@@ -5,6 +5,7 @@
   * [Unpack package](#unpack-package)
   * [Install gsutil](#install-gsutil)
   * [Setting Up Credentials](#setting-up-credentials)
+  * [Set access domains](#set-access-domains)
 * [Upload GOCC](#upload-gocc)
   * [Preparation of uploading data](#preparation-of-uploading-data)
     * [Files and format description](#files-and-format-description)
@@ -78,6 +79,9 @@ improve gsutil? [y/N]
 Boto config file "/home/momo/.boto" created. If you need to use a
 proxy to access the Internet please see the instructions in that file.
 ```
+
+#### [Set access domains](https://cloud.google.com/storage/docs/faq#proxy-server)
+If you are accessing Cloud Storage through a proxy server or a white list firewall, you must allow access to all domains that mentioned in above link.
 
 ## Upload GOCC
 ### Preparation of uploading data 
