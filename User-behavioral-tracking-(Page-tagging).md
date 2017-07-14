@@ -336,10 +336,12 @@ cartload | browsing shopping cart page | 瀏覽購物車網頁
 orderload | browsing order/checkout page | 瀏覽結帳網頁
 po | posting | 撰寫/發表內容
 rep | replying | 回應內容
-favadd | add item into favorite | 將商品加入最愛
-favrm | remove item from favorite | 將商品從最愛移除
-unfavadd | mark an item as a dislike | 將商品標記為不喜愛
-follow | follow the item | 追蹤商品
+favadd | mark an item as favorite | 將商品標記為喜愛
+favrm | remove item from favorite set | 將商品移從喜愛標記
+unfavadd | mark an item as unfavorite | 將商品標記為不喜愛
+unfavrm | remove item from unfavorite set | 將商品移除不喜愛標記
+follow | follow an item | 將商品加入追蹤清單
+followrm | remove an item from following list | 將商品從追蹤清單移除
 cartadd | add item into shopping cart | 將商品加入購物車
 cartrm | remove item from shopping cart | 將商品從購物車移除
 checkout | checkout order | 結帳行為
