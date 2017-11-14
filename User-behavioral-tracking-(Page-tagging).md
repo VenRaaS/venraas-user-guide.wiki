@@ -35,7 +35,7 @@
 
 #### Include [venraaspt](#venraaspt) javascript
 此處提供一個基本的方式自動判斷http or https 連線引入連結. 非同步載入完成後執行 function 'myVenraasLogs' 進行log資料的設定與傳送, 建議可將段程式碼嵌入在網站的 `<body>` 尾端. (又或者可依照您自行習慣的方式引入 venraaspt 的 javascript)
-`````
+```
 <script> 
 (function() {
   var myVenraasLogs = function() {
@@ -76,7 +76,7 @@
   
 })();
 </script>
-`````
+```
 
 All methods invocation should be placed into callback function block, see as below.
 ```
