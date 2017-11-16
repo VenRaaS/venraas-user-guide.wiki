@@ -132,7 +132,7 @@ where **$CODENAME** is specified in file **codename.txt** along with the given p
 
 ---
 ### Appendix
-#### Uses `empty string ('')` for `null` value.
+#### `'' (empty string)` stands for `null` value, please do not use string "null" for null cell.
 #### All upload table are `without title headline`.
 #### Data column definition - [Google Docs](https://docs.google.com/spreadsheets/d/1JEa6AI8R8Ulvh9d9KEYN-gk8AlQZLoa4lqYJTCpqN44/edit?usp=sharing)
 ##### Goods.tsv
