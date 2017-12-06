@@ -145,7 +145,8 @@ GOODS_KEYWORD | 商品關鍵字串(關鍵字間用逗號,分隔) |
 GOODS_BRAND | 商品品牌 | 
 GOODS_DESCRIBE | 商品描述 | v
 GOODS_SPEC | 商品規格 (Format : Json Object ,ex: {key1:val1, "尺寸":"M", "成分":"100%羊毛" ....}) | 
-GOODS_IMG_URL | 商品圖片連結 |
+GOODS_IMG_URL | 商品圖片連結 | v
+GOODS_PAGE_URL | 商品頁連結 | v
 AVAILABILITY | [正整數值] 0, 1 or 2. (Explain: 0='out of stock';1='in stock';2='preorder') | v
 CURRENCY | ISO 4217貨幣代碼, EX: TWD | v 
 SALE_PRICE | [數值] 價格 | v
