@@ -5,6 +5,7 @@ VenRaaS analyzed customer's behavior of a certain EC Site and group them into se
 * Input Task name
 * Input eDM Title
 * Upload eDM HTML
+
 ![](https://drive.google.com/uc?id=1vhIOGheBasL-xfqWwUNy5uP8eLDLVEr8)
 
 * 
