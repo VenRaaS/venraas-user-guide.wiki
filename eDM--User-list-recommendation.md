@@ -22,3 +22,13 @@ VenRaaS analyzed customer's behavior of a certain EC Site and group them into se
 * Press "確認試寄"
 
 Check one mail box of the receivers you just sent.
+
+* (Optional) Manage receiver email account of testing eDM
+If you do not find the email account you want to choose to send the testing eDM, you may use "測試名單管理" to add one.
+
+### Sending eDM formally 
+* Input Task name
+* Input eDM Title
+* Upload eDM HTML
+
+(TBD)
