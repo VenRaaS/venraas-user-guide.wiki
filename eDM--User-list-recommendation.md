@@ -15,3 +15,6 @@ VenRaaS analyzed customer's behavior of a certain EC Site and group them into se
 ![](https://drive.google.com/uc?id=1PFHhCIodtPKStqhRkYhf8RHi0WcT6iq0)
 
 * Press "測試發送"
+* Choose some email accounts to receive the testing eDM
+
+![](https://drive.google.com/uc?id=1wJ9AehpXCdxHnZNx5frIZrHhFvn3GTgC)
