@@ -1,7 +1,7 @@
-# Sending eDM
+## Sending eDM
 VenRaaS analyzed customer's behavior of a certain EC Site and group them into several clustering with preferring Goods and preferring Categories. When sending an eDM, EC can upload an eDM HTML file, and then VenRaaS will parse the Goods features and Category features out of eDM. And then VenRaaS will generate a user list with users who are predicted to open this eDM.
 
-## Sending test eDM
+### Sending test eDM
 * Input Task name
 * Input eDM Title
 * Upload eDM HTML
