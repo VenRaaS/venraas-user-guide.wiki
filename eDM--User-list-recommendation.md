@@ -18,3 +18,7 @@ VenRaaS analyzed customer's behavior of a certain EC Site and group them into se
 * Choose some email accounts to receive the testing eDM
 
 ![](https://drive.google.com/uc?id=1wJ9AehpXCdxHnZNx5frIZrHhFvn3GTgC)
+
+* Press "確認試寄"
+
+Check one mail box of the receivers you just sent.
