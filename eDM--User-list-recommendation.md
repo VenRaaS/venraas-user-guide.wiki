@@ -13,3 +13,5 @@ VenRaaS analyzed customer's behavior of a certain EC Site and group them into se
   If you don't get any Category codes or Goods codes, please check **eDM url format** or **url parsing rule settings**.
 
 ![](https://drive.google.com/uc?id=1PFHhCIodtPKStqhRkYhf8RHi0WcT6iq0)
+
+* Press "測試發送"
