@@ -9,9 +9,7 @@ VenRaaS analyzed customer's behavior of a certain EC Site and group them into se
 
 ![](https://drive.google.com/uc?id=1vhIOGheBasL-xfqWwUNy5uP8eLDLVEr8)
 
-* Goods features and Category features will be parsed out
-
-  If you don't get any Category codes or Goods codes, please check **eDM url format** or **url parsing rule settings**.
+* Currently Goods features and Category features won't be parsed out. This feature is coming soon.
 
 ![](https://drive.google.com/uc?id=1PFHhCIodtPKStqhRkYhf8RHi0WcT6iq0)
 
