@@ -161,7 +161,7 @@ Column name | Description | Required
 --- | --- | ---
 CATEGORY_NAME | 分類名稱 | v
 CATEGORY_CODE | 分類代碼 | v
-P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係) | v
+P_CATEGORY_CODE | 父類別代碼 (用以描述類別的父子關係)，當最上層的類別時，請填入空字串 | v
 LE | [正整數值] 1, 2, 3, 4.....CATEGORY_CODE分類代碼所屬階層，EX：1=大, 2=中, 3=小, …細分類 | 
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
