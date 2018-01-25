@@ -14,7 +14,7 @@ Front-end script is able to get recommendation result easily through `venraastoo
 ### Installation
 Includes [venraaspt.js](https://libs.venraas.tw/js/current/venraaspt.min.js) lib in the page.
 ```
-<script src="https://libs.venraas.tw/js/current/venraaspt.min.js"></script>
+<script src="https://${DOMAIN_NAME}/js/current/venraaspt.min.js"></script>
 ```
 
 ### Usage 
@@ -27,7 +27,7 @@ venraastool.recomd(recParam, cbf);
 ```
 
 ### Examples
-* [demo page](http://venraas.github.io/venraaspt/recomd.html)
+* [demo page](http://venraas.github.io/demo/recomd.html)
 
 The following examples invoke recommendation and show the JSON result in alert box.  
 Please embed following script into a webpage and surround with `<script>...</script>` tags.
