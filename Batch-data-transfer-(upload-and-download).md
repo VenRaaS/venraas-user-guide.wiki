@@ -10,6 +10,7 @@
   * [Preparation of uploading data](#preparation-of-uploading-data)
     * [Files and format description](#files-and-format-description)
   * [Upload command](#upload-command) 
+  * [Update command](#update-command) 
 * [Upload PV](#upload-pv)
 * [Download weblog](#download-weblog-with-gsutil-tool)
 * [Appendix](#appendix)
