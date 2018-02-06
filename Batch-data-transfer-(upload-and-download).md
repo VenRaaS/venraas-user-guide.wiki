@@ -132,8 +132,8 @@ where **$CODENAME** is specified in file **codename.txt** along with the given p
 `gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
 ### Update command
-Run `./update.sh` under unpacking directory.
-The script packs update_data/ and upload to `gs://ven-cust-titantech/gocc/update/`.
+Run `./update.sh` under unpacking directory.  
+The script packs update_data/ and upload to `gs://ven-cust-titantech/gocc/update/`.  
 System will update the ES cluster less-than 20 mins (2~3 mins if small data).
 
 ---
