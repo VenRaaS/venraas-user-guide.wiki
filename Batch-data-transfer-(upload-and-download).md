@@ -130,6 +130,11 @@ where **$CODENAME** is specified in file **codename.txt** along with the given p
 * Download weblog to local in parallel (perform a parallel copy with multi-threaded/multi-processing)  
 `gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
+### Update command
+Run `./update.sh` under unpacking directory.
+The script packs update_data/ and upload to `gs://ven-cust-titantech/gocc/update/`.
+System will update the ES cluster less-than 20 mins (2~3 mins if small data).
+
 ---
 ### Appendix
 #### `'' (empty string)` stands for `null` value, please do not use string "null" for null cell.
