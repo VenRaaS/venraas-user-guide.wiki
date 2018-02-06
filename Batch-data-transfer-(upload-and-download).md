@@ -134,7 +134,7 @@ where **$CODENAME** is specified in file **codename.txt** along with the given p
 ### Update command
 Run `./update.sh` under unpacking directory.  
 The script packs update_data/ and upload to `gs://ven-cust-titantech/gocc/update/`.  
-System will update the ES cluster less-than 20 mins (2~3 mins if small data).
+System will update the ES cluster within 20 mins (usually < 2~3 mins if small data, 20~30 records).
 
 ---
 ### Appendix
