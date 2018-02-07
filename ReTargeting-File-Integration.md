@@ -6,9 +6,10 @@
 
 # Input File Spec
 ## **user_prefer_goods**
-- File Name: **user_prefer_goods****.tsv**
-- All upload table are ****`**with title headline**`
+- File Name: **user_prefer_goods.tsv**
+- All upload table are `**with title headline**`
 - Data column definition:
+
 | **Column**  | **Description**                           | **Required** | **Sample**                       |
 | ----------- | ----------------------------------------- | ------------ | -------------------------------- |
 | add_date    | 使用者**加入清單**的日期／時間                         | V            | 2018-01-04 11:09:19              |
@@ -22,9 +23,10 @@
 
 ## **goods_promo**
 - 記錄目前正在促銷的清單，推薦清單將會參考促銷商品優先排序
-- File Name: **goods****_promo.tsv**
-  - All upload table are ****`**with title headline**`
+- File Name: **goods_promo.tsv**
+  - All upload table are `**with title headline**`
   - Data column definition:
+
 | **Column**  | **Description**               | **Required** | **Sample**              |
 | ----------- | ----------------------------- | ------------ | ----------------------- |
 | promo_id    | promotion 編號                  |              | 20180207                |
@@ -40,9 +42,10 @@
 # Output File Spec
 - 系統收到 Input File 後隔天產生 Output File
 ## **upg_i2recomdlist**
-- File Name: **upg_i2recomdlist****.tsv**
-- All upload table are ****`**with title headline**`
+- File Name: **upg_i2recomdlist.tsv**
+- All upload table are `**with title headline**`
 - Data column definition:
+
 | **Column**  | **Description**                                                                    | **Required** | **Sample**              |
 | ----------- | ---------------------------------------------------------------------------------- | ------------ | ----------------------- |
 | rec_date    | 推薦計算日期                                                                             | V            | 2017-04-11              |
