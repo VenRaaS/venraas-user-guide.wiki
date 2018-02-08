@@ -109,6 +109,13 @@ All files should follows the format below:
 Run `./upload_gocc.sh` under unpacking directory.  
 The script is also available with relative path execution, e.g. `~/batch_data_transfer/upload_gocc.sh`.
 
+### Update command
+Run `./update.sh` under the unpacking directory.  
+`batch update_data has uploaded completely` if successfully uploaded.  
+The script packs `update_data/` and uploads to `gs://ven-cust-titantech/gocc/update/`.  
+System will update the ES cluster within 20 ~ 30 mins (usually, 2 ~ 3 mins if small data, 20 ~ 30 records).  
+Kindly note that system accepts *update request* once per 5 minutes, the extra requests will be discarded.
+
 ## Upload PV 
 Upload data for performance visualization console.  
 * Upload data to cloud  
@@ -131,17 +138,11 @@ where **$CODENAME** is specified in file **codename.txt** along with the given p
 * Download weblog to local in parallel (perform a parallel copy with multi-threaded/multi-processing)  
 `gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
-### Update command
-Run `./update.sh` under the unpacking directory.  
-`batch update_data has uploaded completely` if successfully uploaded.  
-The script packs `update_data/` and uploads to `gs://ven-cust-titantech/gocc/update/`.  
-System will update the ES cluster within 20 ~ 30 mins (usually, 2 ~ 3 mins if small data, 20 ~ 30 records).  
-Kindly note that system accepts *update request* once per 5 minutes, the extra requests will be discarded.
 
 ---
 ### Appendix
 #### `'' (empty string)` stands for `null` value, please do not use string "null" for null cell.
-#### All upload table are `without title headline`.
+#### All upload table should contain one Header Line at the first row of the file.
 #### Data column definition - [Google Docs](https://docs.google.com/spreadsheets/d/1JEa6AI8R8Ulvh9d9KEYN-gk8AlQZLoa4lqYJTCpqN44/edit?usp=sharing)
 ##### Goods.tsv
 Column name | Description | Required
