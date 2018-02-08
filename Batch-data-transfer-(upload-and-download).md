@@ -132,8 +132,9 @@ where **$CODENAME** is specified in file **codename.txt** along with the given p
 `gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
 
 ### Update command
-Run `./update.sh` under the unpacking directory. 
-The script packs `update_data/` and upload to `gs://ven-cust-titantech/gocc/update/`.  
+Run `./update.sh` under the unpacking directory.  
+`batch update_data has uploaded completely` if successfully uploaded.  
+The script packs `update_data/` and uploads to `gs://ven-cust-titantech/gocc/update/`.  
 System will update the ES cluster within 20 ~ 30 mins (usually, 2 ~ 3 mins if small data, 20 ~ 30 records).  
 Kindly note that system accepts *update request* once per 5 minutes, the extra requests will be discarded.
 
