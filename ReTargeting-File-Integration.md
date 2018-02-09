@@ -16,10 +16,8 @@
 | w_list_type | List 類型，例如未結帳購物車(**cart**)、追蹤清單(**wish**) | V            | cart、wish 或是特定清單代碼               |
 | uid         | User Id（客戶代號）                             | V            | 20080207011                      |
 | categ_code  | Category Code of gid, 產品的類別代號             |              | (Option) 如果沒有Insert Empty String |
-| gid         | Items/Goods ID, 
-
-- 對於購物車，資料gid 可能會有多筆    | V            | 123456                           |
-| update_time | Row data updated time                     | V            | 2018-02-07 00:59:46.000          |
+| gid         | Items/Goods ID, - 對於購物車，資料gid 可能會有多筆    | V            | 123456                           |
+| update_time | data updated time                     | V            | 2018-02-07 00:59:46.000          |
 
 ## **goods_promo**
 - 記錄目前正在促銷的清單，推薦清單將會參考促銷商品優先排序
@@ -34,7 +32,7 @@
 | gid         | Item/Goods ID (商品編號)          | V            | 123456                  |
 | start_date  | promotion 開始日期                |              | 2017-01-01              |
 | end_date    | promotion 結束日期                |              | 2017-01-05              |
-| update_time | Row data updated time         | V            | 2018-02-07 00:59:46.000 |
+| update_time | data updated time         | V            | 2018-02-07 00:59:46.000 |
 
 
 
@@ -56,9 +54,8 @@
 | alg_code    | 方法組合的邏輯，                                                                           | 1_AR_order_promote      |
 | upg_id      | 此檔推薦的唯一編號 unique id                                                                |                         |
 | group_key   | A/B Testing 使用的控制組觀察組識別頻道                                                          | ALL                     |
-| url_para    | - Base64 Encode (upg_ID,uid,tick,group_key)，
-- 埋碼，eDM 產品 link url 的最後加上&eDMSource= |                         |
-| update_time |                                                                                    | 2018-02-07 00:59:46.000 |
+| url_para    | - Base64 Encode (upg_ID,uid,tick,group_key)，- 埋碼，eDM 產品 link url 的最後加上&eDMSource= |                         |
+| update_time | data updated time                                                                                   | 2018-02-07 00:59:46.000 |
 
 
 
