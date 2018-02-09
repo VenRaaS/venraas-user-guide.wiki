@@ -54,9 +54,9 @@
 | gid         | Item/Goods ID                                                                      | V            | 123456                  |
 | score       | 預測分數（0～1 值，越大越好）                                                                   | V            | 0.98                    |
 | alg_code    | 方法組合的邏輯，                                                                           |              | 1_AR_order_promote      |
-| upg_ID      | 此檔推薦的唯一編號 unique id                                                                | V            |                         |
-| group_key   | A/B Testing 使用的控制組觀察組識別頻道                                                          |              | normal                  |
-| hash_value  | - Base64 Encode (upg_ID,uid,tick,group_key)，
+| upg_id      | 此檔推薦的唯一編號 unique id                                                                | V            |                         |
+| group_key   | A/B Testing 使用的控制組觀察組識別頻道                                                          |              | ALL                  |
+| url_para  | - Base64 Encode (upg_ID,uid,tick,group_key)，
 - 埋碼，eDM 產品 link url 的最後加上&eDMSource= | V            |                         |
 | update_time |                                                                                    | V            | 2018-02-07 00:59:46.000 |
 
