@@ -46,19 +46,20 @@
 - All upload table are `**with title headline**`
 - Data column definition:
 
-| **Column**  | **Description**                                                                    | **Required** | **Sample**              |
-| ----------- | ---------------------------------------------------------------------------------- | ------------ | ----------------------- |
-| rec_date    | 推薦計算日期                                                                             | V            | 2017-04-11              |
-| w_list_type | List 類型，例如未結帳購物車、追蹤清單                                                              | V            | cart、wish 或是特定清單代碼      |
-| uid         | User Id（客戶代號）                                                                      | V            | 20080207011             |
-| gid         | Item/Goods ID                                                                      | V            | 123456                  |
-| score       | 預測分數（0～1 值，越大越好）                                                                   | V            | 0.98                    |
-| alg_code    | 方法組合的邏輯，                                                                           |              | 1_AR_order_promote      |
-| upg_id      | 此檔推薦的唯一編號 unique id                                                                | V            |                         |
-| group_key   | A/B Testing 使用的控制組觀察組識別頻道                                                          |              | ALL                  |
-| url_para  | - Base64 Encode (upg_ID,uid,tick,group_key)，
-- 埋碼，eDM 產品 link url 的最後加上&eDMSource= | V            |                         |
-| update_time |                                                                                    | V            | 2018-02-07 00:59:46.000 |
+| **Column**  | **Description**                                                                    | **Sample**              |
+| ----------- | ---------------------------------------------------------------------------------- | ----------------------- |
+| rec_date    | 推薦計算日期                                                                             | 2017-04-11              |
+| w_list_type | List 類型，例如未結帳購物車、追蹤清單                                                              | cart、wish 或是特定清單代碼      |
+| uid         | User Id（客戶代號）                                                                      | 20080207011             |
+| gid         | Item/Goods ID                                                                      | 123456                  |
+| score       | 預測分數（0～1 值，越大越好）                                                                   | 0.98                    |
+| alg_code    | 方法組合的邏輯，                                                                           | 1_AR_order_promote      |
+| upg_id      | 此檔推薦的唯一編號 unique id                                                                |                         |
+| group_key   | A/B Testing 使用的控制組觀察組識別頻道                                                          | ALL                     |
+| url_para    | - Base64 Encode (upg_ID,uid,tick,group_key)，
+- 埋碼，eDM 產品 link url 的最後加上&eDMSource= |                         |
+| update_time |                                                                                    | 2018-02-07 00:59:46.000 |
+
 
 
 
