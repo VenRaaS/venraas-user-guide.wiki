@@ -332,6 +332,7 @@ the action won't be sent to server immediately until `venraas.tracking('send');`
 Code | Name | Description
 --- | --- | --- 
 pageload | browsing general page | 瀏覽一般網頁
+reccall | log recomd_id into the field of \"now_rec\" | 紀錄本次推薦ID
 cartload | browsing shopping cart page | 瀏覽購物車網頁
 orderload | browsing order/checkout page | 瀏覽結帳網頁
 po | posting | 撰寫/發表內容
