@@ -332,9 +332,9 @@ the action won't be sent to server immediately until `venraas.tracking('send');`
 Code | Name | Description
 --- | --- | --- 
 pageload | browsing general page | 瀏覽一般網頁
-[reccall](https://trello.com/c/njVgGHD1) | log recomd_id into the field of \"now_rec\" | 紀錄本次推薦ID
 cartload | browsing shopping cart page | 瀏覽購物車網頁
 orderload | browsing order/checkout page | 瀏覽結帳網頁
+[reccall](https://trello.com/c/njVgGHD1) | log recomd_id into the field of \"now_rec\" | 紀錄本次推薦ID
 po | posting | 撰寫/發表內容
 rep | replying | 回應內容
 favadd | mark an item as favorite | 將商品標記為喜愛
