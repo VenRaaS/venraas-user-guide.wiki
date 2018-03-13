@@ -2,8 +2,10 @@
 * [Input File Spec](#input-file-spec)
   * [user_prefer_goods](#user_prefer_goods)
   * [goods_promo](#goods_promo)
-* [Output File Spec]
+* [Output File Spec](#output-file-spec)
+  * [upg_i2recomdlist](#upg_i2recomdlist)
 
+## Overview
 - 目的：說明 ReTargeting 推薦的整合介面，
   - EC 可以透過 File 的方式上傳顧客的『願望清單』或是『未結帳購物車』，系統會依據客戶喜好分析產生『推薦的產品』清單，讓 EC 下載使用
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_F35033C4C8919E5A99E30D9084AB04D75E3BEF7560CD24F551679AC74504A4C6_1517974199213_image.png)
