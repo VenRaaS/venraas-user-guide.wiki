@@ -1,5 +1,5 @@
 ## TOC
-* [Overview](#overview)
+* [Input File Spec](#input-file-spec)
 * [Prerequisite](#prerequisite)
 * [Installation](#installation)
   * [Unpack package](#unpack-package)
