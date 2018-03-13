@@ -1,6 +1,7 @@
 ## TOC
 * [Input File Spec](#input-file-spec)
-  * [#user_prefer_goods]
+  * [user_prefer_goods](#user_prefer_goods)
+  * [goods_promo](#goods_promo)
 * [Prerequisite](#prerequisite)
 * [Installation](#installation)
   * [Unpack package](#unpack-package)
