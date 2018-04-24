@@ -140,7 +140,7 @@ for (var recomd_field in recomd_fields) {
 //最後記得送出log.
 venraas.tracking('pageload|send');
 ```
-###### Send recomd_fields separately from pageload (獨立送出推薦呼叫之記錄)
+###### send recomd_fields separately from pageload (獨立送出推薦呼叫之記錄)
 ```
 venraas.tracking('reccall|create',{
   'autosend':false,
