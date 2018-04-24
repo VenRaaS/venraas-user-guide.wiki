@@ -6,7 +6,7 @@
     * [Basic](#basic)
       * [general page visited with auto send](#general-page-with-auto-send-自動送出訪客瀏覽一般頁面)
       * [general page visited with manual send](#general-page-with-manual-send-手動送出訪客瀏覽一般頁面)
-      * [Send recomd_fields separately from pageload](#send-recomd_fields-separately-from-pageload-獨立送出推薦呼叫之記錄)
+      * [send recomd_fields separately from pageload](#send-recomd_fields-separately-from-pageload-獨立送出推薦呼叫之記錄)
       * [shopping cart page visited](#shopping-cart-page-visited-訪客瀏覽購物車頁面)
       * [checkout completely](#checkout-completely-訪客結帳完成)
     * [Advanced](#advanced)
