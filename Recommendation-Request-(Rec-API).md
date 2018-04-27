@@ -113,7 +113,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 }
 ```
 
-##### Search page - rec_type="ClickStream", rec_pos="sep"
+##### Search page [advance] - rec_type="ClickStream", rec_pos="sep"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
