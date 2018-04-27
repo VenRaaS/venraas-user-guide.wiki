@@ -31,7 +31,6 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
     "device":"pc",
     "token":"${token_value}",
-    "b_categ_info":[ { "code":"314114" }, { "code":"312416" } ],
     "topk":10,
     "uid":"u01"
 }
