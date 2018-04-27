@@ -35,7 +35,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "rec_type": "ClickStream",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
-    "device":"[${device type}](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-device-type)",
+    "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
     "uid":"u01"
