@@ -25,7 +25,7 @@ We recommend POST with Json form (parameters) for production recommendation requ
 
 ##### Basic
 
-##### Portal page - rec_type="ClickStream", rec_pos="p"
+###### Portal page - rec_type="ClickStream", rec_pos="p"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -42,7 +42,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 }
 ```
 
-##### Category page - rec_type="ClickStream", rec_pos="cap"
+###### Category page - rec_type="ClickStream", rec_pos="cap"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -57,12 +57,12 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "token":"${token_value}",
     "topk":10,
     "uid":"u01",
-    "w_categ_info":[ { "code":"158" } ]
+    "w_categ_info":[ { "code":"32902" } ]
 }
 ```
 
 
-##### Goods page - rec_type="AlsoView", rec_pos="gop"
+###### Goods page - rec_type="AlsoView", rec_pos="gop"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -83,7 +83,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 
 ##### Advanced
 
-##### Category page (Leaf) - rec_type="ClickStream", rec_pos="cap_leaf"
+###### Category page (Leaf) - rec_type="ClickStream", rec_pos="cap_leaf"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -98,11 +98,11 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "token":"${token_value}",
     "topk":10,
     "uid":"u01",
-    "w_categ_info":[ { "code":"158" } ]
+    "w_categ_info":[ { "code":"310416" } ]
 }
 ```
 
-##### Goods page (Click Stream) - rec_type="ClickStream", rec_pos="gop_cs"
+###### Goods page (Click Stream) - rec_type="ClickStream", rec_pos="gop_cs"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -118,11 +118,11 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "token":"${token_value}",
     "topk":10,
     "uid":"u01",
-    "b_categ_info":[ { "code":"158" } ]
+    "b_categ_info":[ { "code":"310416" } ]
 }
 ```
 
-##### Search page - rec_type="ClickStream", rec_pos="sep"
+###### Search page - rec_type="ClickStream", rec_pos="sep"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -139,7 +139,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 }
 ```
 
-#####  Order page - rec_type="ClickStream", rec_pos="orp"
+######  Order page - rec_type="ClickStream", rec_pos="orp"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -158,13 +158,13 @@ https://apih.venraas.tw/hermes/api/goods/rank
 
 #### Examples -  GET with URI parameters
 
-##### Portal page - rec_type="ClickStream", rec_pos="p"
+###### Portal page - rec_type="ClickStream", rec_pos="p"
 ```
 GET
 https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=p&rec_type=ClickStream&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822&device=pc&token=${token_value}&topk=10&uid=w%2BTHTJbJd1uDNYJttgytCw==
 ```
 
-url encode: + => %2B
+url should be encoded, ie. '+' => '%2B'
 
 #### Parameters definition
 Name| Description | Json type | Default | Required
