@@ -19,6 +19,8 @@ We recommend POST with Json form (parameters) for production recommendation requ
 #### Examples - POST with Json form
 * `Content-Type: application/json` should be described in [http header](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields).
 
+basic
+
 ##### Portal page - rec_type="ClickStream", rec_pos="p"
 ```
 POST
@@ -55,24 +57,6 @@ https://apih.venraas.tw/hermes/api/goods/rank
 }
 ```
 
-##### Category page (Leaf) - rec_type="ClickStream", rec_pos="cap_leaf"
-```
-POST
-https://apih.venraas.tw/hermes/api/goods/rank
-
-{
-    "rec_pos":"cap_leaf",
-    "rec_type": "ClickStream",
-    "categ_code":"32902",
-    "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
-    "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
-    "device":"pc",
-    "token":"${token_value}",
-    "topk":10,
-    "uid":"u01",
-    "w_categ_info":[ { "code":"158" } ]
-}
-```
 
 ##### Goods page - rec_type="AlsoView", rec_pos="gop"
 ```
@@ -90,6 +74,27 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "token":"${token_value}",
     "topk":10,
     "uid":"u01"
+}
+```
+
+advance
+
+##### Category page (Leaf) - rec_type="ClickStream", rec_pos="cap_leaf"
+```
+POST
+https://apih.venraas.tw/hermes/api/goods/rank
+
+{
+    "rec_pos":"cap_leaf",
+    "rec_type": "ClickStream",
+    "categ_code":"32902",
+    "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
+    "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
+    "device":"pc",
+    "token":"${token_value}",
+    "topk":10,
+    "uid":"u01",
+    "w_categ_info":[ { "code":"158" } ]
 }
 ```
 
