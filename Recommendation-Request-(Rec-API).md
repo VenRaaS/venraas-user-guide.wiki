@@ -55,7 +55,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 }
 ```
 
-##### Leaf Category page - rec_type="ClickStream", rec_pos="cap_leaf"
+##### Category page (Leaf) - rec_type="ClickStream", rec_pos="cap_leaf"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -130,7 +130,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 }
 ```
 
-##### Order page - rec_type="ClickStream", rec_pos="orp"
+#####  Order page - rec_type="ClickStream", rec_pos="orp"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
@@ -161,11 +161,26 @@ GET
 https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=cap&rec_type=ClickStream&categ_code=32902&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10&uid=
 ```
 
+##### Category page (Leaf) - rec_type="ClickStream", rec_pos="cap_leaf"
+```
+GET
+https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=cap_leaf&rec_type=ClickStream&categ_code=32902&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10&uid=
+```
+
 ##### Goods page - rec_type="AlsoView", rec_pos="gop"
 ```
 GET
 https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=gop&rec_type=AlsoView&gid=5509243&categ_code=310416&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10
 ```
+
+##### Goods page (Click Stream) - rec_type="ClickStream", rec_pos="gop_cs"
+```
+GET
+https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=gop_cs&rec_type=ClickStream&gid=5509243&categ_code=310416&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10
+```
+
+
+
 url encode: + => %2B
 
 #### Parameters definition
