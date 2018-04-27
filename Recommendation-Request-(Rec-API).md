@@ -19,7 +19,7 @@ We recommend POST with Json form (parameters) for production recommendation requ
 #### Examples - POST with Json form
 * `Content-Type: application/json` should be described in [http header](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields).
 
-basic
+##### Basic
 
 ##### Portal page - rec_type="ClickStream", rec_pos="p"
 ```
@@ -77,7 +77,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 }
 ```
 
-advance
+##### Advanced
 
 ##### Category page (Leaf) - rec_type="ClickStream", rec_pos="cap_leaf"
 ```
