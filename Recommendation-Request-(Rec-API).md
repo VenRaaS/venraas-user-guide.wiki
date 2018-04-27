@@ -26,7 +26,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 
 {
     "rec_pos":"p",
-    "rec_type": "ClistStream",
+    "rec_type": "ClickStream",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
     "device":"pc",
@@ -43,7 +43,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 
 {
     "rec_pos":"cap",
-    "rec_type": "ClistStream",
+    "rec_type": "ClickStream",
     "categ_code":"32902",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
@@ -62,7 +62,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 
 {
     "rec_pos":"cap_leaf",
-    "rec_type": "ClistStream",
+    "rec_type": "ClickStream",
     "categ_code":"32902",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
@@ -120,7 +120,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 
 {
     "rec_pos":"sep",
-    "rec_type": "ClistStream",
+    "rec_type": "ClickStream",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
     "device":"pc",
@@ -137,7 +137,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 
 {
     "rec_pos":"orp",
-    "rec_type": "ClistStream",
+    "rec_type": "ClickStream",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
     "device":"pc",
