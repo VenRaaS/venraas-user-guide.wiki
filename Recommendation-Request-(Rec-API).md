@@ -179,6 +179,18 @@ GET
 https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=gop_cs&rec_type=ClickStream&gid=5509243&categ_code=310416&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10
 ```
 
+##### Search page - rec_type="ClickStream", rec_pos="sep"
+```
+GET
+https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=sep&rec_type=ClickStream&gid=5509243&categ_code=310416&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10
+```
+
+##### Order page - rec_type="ClickStream", rec_pos="orp"
+```
+GET
+https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=orp&rec_type=ClickStream&gid=5509243&categ_code=310416&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022&device=pc&token=${token_value}&topk=10
+```
+
 
 
 url encode: + => %2B
