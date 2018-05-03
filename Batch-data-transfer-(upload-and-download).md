@@ -14,7 +14,7 @@
 * [Upload PV](#upload-pv)
 * [Download weblog](#download-weblog-with-gsutil-tool)
 * [Appendix](#appendix)
-  * [Data column definition](#data-column-definition)
+  * [Data column definition](#data-column-definition---google-docs)
     * [Goods.tsv](#goodstsv)
     * [Category.tsv](#categorytsv)
     * [GoodsCateCode.tsv](#goodscatecodetsv)
