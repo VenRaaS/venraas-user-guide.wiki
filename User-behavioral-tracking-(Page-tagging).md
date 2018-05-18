@@ -108,7 +108,7 @@ venraas.tracking('pageload|create',{
 ```
 
 ###### general page with manual send (手動送出訪客瀏覽一般頁面)
-如果額外加入推薦欄位的資訊, 請建立log時先將['autosend':false](#autosend)豎立起來, 
+如果*額外加入推薦欄位的資訊*, 請建立log時先將['autosend':false](#autosend)豎立起來, 
 後續接著可如下示意的for迴圈中加入所有推薦欄位的資訊.
 ``` 
 //If the page has recom'd fields,  and you want to log what recom'd info was provided,
