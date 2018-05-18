@@ -130,7 +130,7 @@ venraas.tracking('pageload|create',{
 
 for (var recomd_field in recomd_fields) {
   venraas.tracking('pageload|add_rec',{
-    'rec':'${recomd id}',                  //Require
+    'rec':'${recomd id}',                  //Require if you don't send 'reccall' log
     'rec_name':'${recomd_field name}',     //Optional
     'list':'${goods id},${goods id},...'   //Optional
   });
