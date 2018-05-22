@@ -90,13 +90,13 @@ var myVenraasLogs = function() {
 #### Set up behavioral tracking (guide examples)
 ##### Basic
 ###### general page with auto send (自動送出訪客瀏覽一般頁面)
-可選項(Optional)的參數定義參照[${category level}](#definition-of-category-level) ,[${page type}](#definition-of-page-type) , [${device type}](#definition-of-device-type)
+`categ_le` 參數定義參照[${category level}](#definition-of-category-level) ,[${page type}](#definition-of-page-type) , [${device type}](#definition-of-device-type)
 ``` 
 venraas.tracking('pageload|create',{
   'uid':'${client id}',               //Require if user login
   'cc_session':'${ session}',         //Optional
   'cc_guid':'${global unique id}',    //Optional
-  'categ_le':'[${category level}](#definition-of-category-level)',     //Optional
+  'categ_le':'${category level}',     //Optional
   'categ_code':'${category id}',      //Require in goods page and category page
   'gid':'${product/goods id}',        //Require in goods page
   'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
