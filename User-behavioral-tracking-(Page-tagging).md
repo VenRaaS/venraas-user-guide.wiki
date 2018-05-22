@@ -96,7 +96,7 @@ venraas.tracking('pageload|create',{
   'uid':'${client id}',               //Require if user login
   'cc_session':'${ session}',         //Optional
   'cc_guid':'${global unique id}',    //Optional
-  'categ_le':'${category level}',     //Optional
+  'categ_le':'${[${category level}](#definition-of-category-level)}',     //Optional
   'categ_code':'${category id}',      //Require in goods page and category page
   'gid':'${product/goods id}',        //Require in goods page
   'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
