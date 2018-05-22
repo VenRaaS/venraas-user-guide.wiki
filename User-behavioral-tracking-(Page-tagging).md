@@ -90,7 +90,7 @@ var myVenraasLogs = function() {
 #### Set up behavioral tracking (guide examples)
 ##### Basic
 ###### general page with auto send (自動送出訪客瀏覽一般頁面)
-`categ_le` 參數定義參照[${category level}](#definition-of-category-level) ,[${page type}](#definition-of-page-type) , [${device type}](#definition-of-device-type)
+`categ_le`, `page type`, device type 參數定義參照 [${category level}](#definition-of-category-level) ,[${page type}](#definition-of-page-type) , [${device type}](#definition-of-device-type)
 ``` 
 venraas.tracking('pageload|create',{
   'uid':'${client id}',               //Require if user login
