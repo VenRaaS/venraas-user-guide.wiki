@@ -52,14 +52,14 @@ https://apih.venraas.tw/hermes/api/goods/rank
 {
     "rec_pos":"cap",
     "rec_type": "ClickStream",
-    "categ_code":"32902",
+    "categ_code":"321232",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
     "uid":"u01",
-    "w_categ_info":[ { "code":"32902" } ]
+    "w_categ_info":[ { "code":"321232" } ]
 }
 ```
 
@@ -72,8 +72,8 @@ https://apih.venraas.tw/hermes/api/goods/rank
 {
     "rec_pos":"gop",
     "rec_type":"AlsoView",
-    "gid":"5509243",
-    "categ_code":"310416",
+    "gid":"6188724",
+    "categ_code":"368156",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
     "device":"${device type}",
@@ -93,14 +93,14 @@ https://apih.venraas.tw/hermes/api/goods/rank
 {
     "rec_pos":"cap_leaf",
     "rec_type": "ClickStream",
-    "categ_code":"32902",
+    "categ_code":"368156",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
     "uid":"u01",
-    "w_categ_info":[ { "code":"310416" } ]
+    "w_categ_info":[ { "code":"368156" } ]
 }
 ```
 
@@ -112,15 +112,15 @@ https://apih.venraas.tw/hermes/api/goods/rank
 {
     "rec_pos":"gop_cs",
     "rec_type":"ClickStream",
-    "gid":"5509243",
-    "categ_code":"310416",
+    "gid":"6188724",
+    "categ_code":"368156",
     "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
     "ven_guid":"65dfae81-8161-45e4-8f0b-1a028d5d0b58.api-group-jnzg20151022",
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
     "uid":"u01",
-    "b_categ_info":[ { "code":"310416" } ]
+    "b_categ_info":[ { "code":"368156" } ]
 }
 ```
 
