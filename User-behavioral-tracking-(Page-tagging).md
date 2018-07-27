@@ -144,6 +144,15 @@ venraas.tracking('pageload|send');
 ```
 venraas.tracking('reccall|create',{
   'autosend':false,
+  'uid':'${client id}',               //Require if user login
+  'cc_session':'${ session}',         //Optional
+  'cc_guid':'${global unique id}',    //Optional
+  'categ_le':'${category level}',     //Optional
+  'categ_code':'${category id}',      //Require in goods page and category page
+  'gid':'${product/goods id}',        //Require in goods page
+  'page_type':'${page type}',         //Require for evaluation
+  'device':'${device type}',          //Require for device evaluation
+  'web':'${web service id}'           //Optional
 });
 
 for (var recomd_field in recomd_fields) {
