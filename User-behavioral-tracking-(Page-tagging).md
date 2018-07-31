@@ -102,7 +102,8 @@ venraas.tracking('pageload|create',{
   'from_rec':'${this page is from referrer page’s recommendation id}', //Require for evaluation
   'page_type':'${page type}',         //Require for evaluation
   'device':'${device type}',          //Require for device evaluation
-  'web':'${web service id}'           //Optional
+  'web':'${web service id}',           //Optional
+  "keyword":'${keyword string}'     //Require in search page and goods page
 });
 
 ```
@@ -126,6 +127,7 @@ venraas.tracking('pageload|create',{
   'page_type':'${page type}',         //Require for evaluation
   'device':'${device type}',          //Require for device evaluation
   'web':'${web service id}'           //Optional
+  "keyword":'${keyword string}'     //Require in search page and goods page
 });
 
 for (var recomd_field in recomd_fields) {
