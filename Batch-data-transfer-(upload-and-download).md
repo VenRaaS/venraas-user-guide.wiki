@@ -81,7 +81,7 @@ Boto config file "/home/momo/.boto" created. If you need to use a
 proxy to access the Internet please see the instructions in that file.
 ```
 
-#### [Set access domains](https://cloud.google.com/storage/docs/faq#proxy-server)
+#### [Set access domains](https://cloud.google.com/storage/docs/troubleshooting#proxy-server)
 If you are accessing Cloud Storage through a proxy server or a white list firewall, you must allow access to all domains that mentioned in above link.
 
 ## Upload GOCC
