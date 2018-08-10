@@ -258,7 +258,7 @@ recomd_list | |an array which contains recommendation items
  | goods_img_url | the goods **image** url 
  | msg_type | the methodology of the recommendation 
  | msg | the methodology of the recommendation 
- | msg_score | the methodology of the recommendation 
+ | msg_score | the score of methodology 
  | why | recommendation reason 
  | ref_item_list | ref_item list
  | group_id | recommendation group
