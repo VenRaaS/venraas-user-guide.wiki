@@ -193,30 +193,54 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
 ### Response format
 #### Example
 ```
-{  
-    "recomd_id":"181_A78965894C6C7759_144009004237941845",
-    "recomd_list":[  
-        {  
-            "id":3364738,
-            "name":"【Apacer宇瞻】32GB AH223白色達人隨身碟-速達",
-            "score":0.0,
-            "sale_price" : 299
-            "categ_code":null,
-            "method":null,
-            "why":null,
-            "group_id":null
-        },
-        {  
-            "id":2427235,
-            "name":"【wenstom】microUSB/USB雙頭 32G 手機隨身碟/雙頭碟",
-            "score":0.0,
-            "sale_price" : 1580
-            "categ_code":null,
-            "method":null,
-            "why":null,
-            "group_id":null
-        }
-    ]
+{
+   "recomd_id":"rec-api-_normal_119822_2511",
+   "recomd_list":[
+      {
+         "id":"6325845",
+         "name":"【宜蘭諾貝爾】人氣奶凍卷",
+         "score":0.939657,
+         "sale_price":500.0,
+         "category_code":"656325",
+         "goods_page_url":"",
+         "goods_img_url":"",
+         "ref_item_list":[
+            {
+               "item_name":"5524152",
+               "model_type":"I2I_Model",
+               "model_alg":"cooc_pn",
+               "score":0.939657
+            }
+         ],
+         "why":"",
+         "sales":null,
+         "msg_type":"bsim",
+         "msg":"看此商品也看",
+         "msg_score":0.939657
+      },
+      {
+         "id":"9653256",
+         "name":"【台灣茶奶茶4℃蛋糕專賣】芋頭蛋糕捲",
+         "score":0.928023,
+         "sale_price":200.0,
+         "category_code":"126526",
+         "goods_page_url":"",
+         "goods_img_url":"",
+         "ref_item_list":[
+            {
+               "item_name":"5524152",
+               "model_type":"I2I_Model",
+               "model_alg":"cooc_pn",
+               "score":0.928023
+            }
+         ],
+         "why":"",
+         "sales":null,
+         "msg_type":"bsim",
+         "msg":"看此商品也看",
+         "msg_score":0.928023
+      }
+   ]
 }
 ```
 
