@@ -194,7 +194,7 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
 #### Example
 ```
 {
-   "recomd_id":"rec-api-_normal_119822_2511",
+   "recomd_id":"rec-api-df_normal_119822_2511",
    "recomd_list":[
       {
          "id":"6325845",
