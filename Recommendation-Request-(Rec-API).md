@@ -220,9 +220,9 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
       },
       {
          "id":"9653256",
-         "name":"【台灣茶奶茶4℃蛋糕專賣】芋頭蛋糕捲",
+         "name":"【蛋糕專賣】芋頭蛋糕捲",
          "score":0.928023,
-         "sale_price":200.0,
+         "sale_price":360.0,
          "category_code":"126526",
          "goods_page_url":"",
          "goods_img_url":"",
