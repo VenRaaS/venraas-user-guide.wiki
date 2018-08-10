@@ -253,11 +253,14 @@ recomd_list | |an array which contains recommendation items
  | name | item (goods) name
  | score | item (goods) ranking score
  | sale_price | item (goods) price
- | categ_code | the category code which item belongs to
- | goods_page_url| the goods **page** url 
+ | category_code | the category code which item belongs to
+ | goods_page_url | the goods **page** url 
  | goods_img_url | the goods **image** url 
- | method | the methodology of the recommendation 
- | why | recommendation reason
+ | msg_type | the methodology of the recommendation 
+ | msg | the methodology of the recommendation 
+ | msg_score | item (goods) ranking score for display 
+ | why | recommendation reason 
+ | ref_item_list | ref_item list
  | group_id | recommendation group
 
 
