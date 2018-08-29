@@ -58,7 +58,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
-    "uid":"u01",
+    "uid":"${user_id}",
     "w_categ_info":[ { "code":"321232" } ]
 }
 ```
