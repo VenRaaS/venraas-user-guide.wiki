@@ -40,7 +40,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
-    "uid":"u01"
+    "uid":"${user_id}"
 }
 ```
 
@@ -79,7 +79,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
-    "uid":"u01"
+    "uid":"${user_id}"
 }
 ```
 
@@ -99,7 +99,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
-    "uid":"u01",
+    "uid":"${user_id}",
     "w_categ_info":[ { "code":"368156" } ]
 }
 ```
@@ -119,7 +119,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
-    "uid":"u01",
+    "uid":"${user_id}",
     "b_categ_info":[ { "code":"368156" } ]
 }
 ```
@@ -137,7 +137,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
-    "uid":"u01"
+    "uid":"${user_id}"
 }
 ```
 
@@ -154,7 +154,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
     "device":"${device type}",
     "token":"${token_value}",
     "topk":10,
-    "uid":"u01"
+    "uid":"${user_id}"
 }
 ```
 
