@@ -85,6 +85,23 @@ https://apih.venraas.tw/hermes/api/goods/rank
 
 ##### Advanced
 
+###### Portal page - rec_type="ClickStream", rec_pos="p_more"
+```
+POST
+https://apih.venraas.tw/hermes/api/goods/rank
+
+{
+    "rec_pos":"p_more",
+    "rec_type": "ClickStream",
+    "ven_session":"00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se",
+    "ven_guid":"c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822",
+    "device":"${device type}",
+    "token":"${token_value}",
+    "topk":60,
+    "uid":"${user_id}"
+}
+```
+
 ###### Category page (Leaf) - rec_type="ClickStream", rec_pos="cap_leaf"
 ```
 POST
