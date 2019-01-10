@@ -117,7 +117,7 @@ The script is also available with relative path execution, e.g. `~/batch_data_tr
 Run `./update.sh` under the unpacking directory.  
 You will see `batch update_data has uploaded completely` if data upload successfully.
 
-The script packs `update_data/` and uploads to `gs://ven-cust-titantech/gocc/update/`.  
+The script packs `update_data/` and uploads to `gs://ven-cust-$CODENAME/gocc/update/`.  
 System will update the ES cluster within 20 ~ 30 mins (usually, 2 ~ 3 mins if small data, 20 ~ 30 records).  
 Kindly note that system accepts **update request once per 10 minutes**, the excessive requests will be discarded.
 
