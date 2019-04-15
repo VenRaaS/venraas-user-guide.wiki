@@ -3,6 +3,7 @@
 * [Input File Spec](#input-file-spec)
   * [user_prefer_goods](#user_prefer_goods)
   * [goods_promo](#goods_promo)
+  * [recomduse_history](#recomduse_history)
 * [Output File Spec](#output-file-spec)
   * [upg_i2recomdlist](#upg_i2recomdlist)
 
@@ -41,6 +42,20 @@
 | end_date    | promotion 結束日期                |              | 2017-01-05              |
 | update_time | data updated time         | V            | 2018-02-07 00:59:46.000 |
 
+## **recomduse_history**
+- 記錄實際發送清單
+- File Name: **recomduse_history.tsv**
+  - All upload table are `**with title headline**`
+  - Data column definition:
+
+| **Column**  | **Description**               | **Required** | **Sample**              |
+| ----------- | ----------------------------- | ------------ | ----------------------- |
+| mail_date    | 發送日期                 |     V         | 20180207                |
+| uid  | 發送uid |              | 1014001       V         |
+| upg_id         | 此檔推薦的唯一編號 unique id            | V            | upg_123456                  |
+| type  | List 類型，例如未結帳購物車(**cart**)、追蹤清單(**wish**)                |    V          | wish              |
+| gid_list    | 推薦gid用,分隔                |              | 123456,112234,514222              |
+| update_time | data updated time         | V            | 2018-02-07 00:59:46.000 |
 
 
 
