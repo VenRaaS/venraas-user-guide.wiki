@@ -221,5 +221,6 @@ COUNTRY | ISO 3166-1 標準國家代碼, EX: TW
 AREA_1 | 居住地縣市區域1, ex. 新竹縣
 AREA_2 | 居住地縣市區域2, ex. 竹東鎮
 EDM_YN | Y, N 是否接收eDM (ex: Y=yes, N=no) [for eDM]
+RETA_YN | Y,N 是否接收Retargeting (ex: Y=yes, N=no) [for Retargeting]
 EMAIL | 電子郵件地址 [for eDM]
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
