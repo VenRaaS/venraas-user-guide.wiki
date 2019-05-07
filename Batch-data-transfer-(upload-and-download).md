@@ -11,6 +11,7 @@
     * [Files and format description](#files-and-format-description)
   * [Upload command](#upload-command) 
   * [Update command](#update-command) 
+  * [ReTargeting command](#retargeting-command) 
 * [Upload PV](#upload-pv)
 * [Download weblog](#download-weblog-with-gsutil-tool)
 * [Appendix](#appendix)
