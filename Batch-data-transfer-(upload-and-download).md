@@ -123,10 +123,13 @@ System will update the ES cluster within 20 ~ 30 mins (usually, 2 ~ 3 mins if sm
 Kindly note that system accepts **update request once per 10 minutes**, the excessive requests will be discarded.
 
 ### ReTargeting command
-Run `./retargeting.sh` under the unpacking directory.  
+Run `./retargeting.sh upload` under the unpacking directory to upload files.
 You will see `batch retargeting has uploaded completely` if data upload successfully.
-
 The script packs `update_data/` and uploads to `gs://ven-cust-$CODENAME/retargeting/input/`.  
+
+Run `./retargeting.sh download` under the unpacking directory to download files.  
+The script download from `gs://ven-cust-$CODENAME/retargeting` and extract to local folder retargeting/output/.  
+
 Kindly note that system accepts **retargeting request once per 10 minutes**, the excessive requests will be discarded.
 
 ## Upload PV 
