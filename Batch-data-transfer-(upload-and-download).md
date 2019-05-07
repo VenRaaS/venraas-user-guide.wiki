@@ -121,6 +121,13 @@ The script packs `update_data/` and uploads to `gs://ven-cust-$CODENAME/gocc/upd
 System will update the ES cluster within 20 ~ 30 mins (usually, 2 ~ 3 mins if small data, 20 ~ 30 records).  
 Kindly note that system accepts **update request once per 10 minutes**, the excessive requests will be discarded.
 
+### retargeting command
+Run `./retargeting.sh` under the unpacking directory.  
+You will see `batch retargeting has uploaded completely` if data upload successfully.
+
+The script packs `update_data/` and uploads to `gs://ven-cust-$CODENAME/retargeting/input/`.  
+Kindly note that system accepts **retargeting request once per 10 minutes**, the excessive requests will be discarded.
+
 ## Upload PV 
 Upload data for performance visualization console.  
 * Upload data to cloud  
