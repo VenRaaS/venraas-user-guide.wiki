@@ -128,7 +128,7 @@ You will see `batch retargeting has uploaded completely` if data upload successf
 The script packs `update_data/` and uploads to `gs://ven-cust-$CODENAME/retargeting/input/`.  
 
 Run `./retargeting.sh download` under the unpacking directory to download files.  
-The script download from `gs://ven-cust-$CODENAME/retargeting` and extract to local folder retargeting/output/.  
+The script download from `gs://ven-cust-$CODENAME/retargeting/output` and extract to local folder retargeting/output/.  
 
 Kindly note that system accepts **retargeting request once per 10 minutes**, the excessive requests will be discarded.
 
