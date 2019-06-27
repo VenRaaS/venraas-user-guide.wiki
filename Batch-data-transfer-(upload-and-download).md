@@ -105,7 +105,7 @@ Filename | Description | Required
 * column definition: check [data column definition](#data-column-definition) under Appendix session below
 
 All files should follows the format below:
-* Include header in the first line
+* Include **header** in the first line
 * column delimiter: `TAB`
 * file extension: .tsv
 * file encoding: UTF-8
