@@ -226,13 +226,13 @@ UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09
 ##### Customer.tsv (optional)
 Column name | Description
 --- | ---
-UID | 客編
-GENDER | M, F 性別 (Explain: M=男 ;F=女)
-B_DATE | 出生年-月-日(時間格式yyyy-MM-dd)
-COUNTRY | ISO 3166-1 標準國家代碼, EX: TW
-AREA_1 | 居住地縣市區域1, ex. 新竹縣
-AREA_2 | 居住地縣市區域2, ex. 竹東鎮
-EDM_YN | Y, N 是否接收eDM (ex: Y=yes, N=no) [for eDM]
-RETA_YN | Y,N 是否接收Retargeting (ex: Y=yes, N=no) [for Retargeting]
-EMAIL | 電子郵件地址 [for eDM,Retargeting]
-UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)
+UID | 客編 | Required | v
+GENDER | M, F 性別 (Explain: M=男 ;F=女) |
+B_DATE | 出生年-月-日(時間格式yyyy-MM-dd) |
+COUNTRY | ISO 3166-1 標準國家代碼, EX: TW |
+AREA_1 | 居住地縣市區域1, ex. 新竹縣 |
+AREA_2 | 居住地縣市區域2, ex. 竹東鎮 |
+EDM_YN | Y, N 是否接收eDM (ex: Y=yes, N=no) | v [for eDM]
+RETA_YN | Y,N 是否接收Retargeting (ex: Y=yes, N=no) | v [for Retargeting]
+EMAIL | 電子郵件地址 | v [for eDM,Retargeting]
+UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
