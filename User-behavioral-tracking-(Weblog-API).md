@@ -55,6 +55,30 @@ pageload={
     ]
 }
 ```
+
+###### Reccall log (Send after Recommendation Call)
+```
+POST
+https://apid.venraas.tw/venapis/log
+
+reccall={
+    "action":"reccall",
+    "token":"xVtZLw5p4n",
+    "page_type":"gop",
+    "gid":"3711649",
+    "device":"pc",
+    "ven_guid":"90a2cf0c-d3d7-4347-8de6-ba92ff346110.instance-group-venapi-hknr20180108",
+    "ven_session":"69120688-ea5c-470b-a2bd-48f767667a90.instance-group-venapi-09mb20180312.se",
+    "client_utc":1502877164433,
+    "now_rec":[
+        {
+            "rec":"recomd-api-76bq_normal_1520877021_0001",
+            "rec":"recomd-api-76bq_normal_1520877021_0002"
+        }
+    ]
+}
+```
+
 ###### Cartadd log
 ```
 POST
@@ -82,5 +106,43 @@ cartadd={
     "cc_guid":"201704242347055333a8c010adf1bb",
     "cc_session":"201708161300423033a8c00c99e2c9",
     "app_version":"1.2"
+}
+```
+
+###### Cartload log
+```
+POST
+https://apid.venraas.tw/venapis/log
+
+cartload={
+    "action":"cartload",
+    "uid":"123",
+    "cc_session":"",
+    "cc_guid":"",
+    "categ_le":null,
+    "categ_code":null,
+    "page_type":"scp",
+    "device":"pc",
+    "web":null,
+    "para":"?cart_name=ec10&cid=memb&oid=cart",
+    "uri":"/servlet/NewCampaignServlet",
+    "client_host":".sampleec.com.tw",
+    "token":"xVtZLw5p4n",
+    "tophost":"www.sampleec.com.tw",
+    "referrer":"https://www.sampleec.com.tw/goods/GoodsDetail.jsp?i_code=5095502",
+    "client_tzo":-480,
+    "client_utc":1507807279326,
+    "ven_guid":"db0e0f1f-8d42-459c-ab80-0933a069710d.api-group-vhzt20170425",
+    "ven_session":"d26d3597-143d-4325-a83b-e61b078acde3.api-group-vhzt20170816.se",
+    "cc_guid":"201704242347055333a8c010adf1bb",
+    "cc_session":"201708161300423033a8c00c99e2c9",
+    "app_version":"1.2",
+    "trans_i":{
+        "id":"","ilist":[
+            {
+                "id":"5648340"
+            }
+        ]
+    }
 }
 ```
