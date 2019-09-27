@@ -8,7 +8,7 @@
     * [Cartload](#cartload-log)
     * [Checkout](#checkout-log)
   * [GET with URI parameters](#examples----get-with-uri-parameters)  
-  * [Parameters definition](#parameters-definition)
+  * [Fields definition](#fields-definition)
 
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVXlWT1JJamtteFE)
@@ -184,3 +184,6 @@ checkout={
     }
 }
 ```
+
+### Fields Definition
+Details please refer [VenRaaS Weblog Schema](https://docs.google.com/spreadsheets/d/1is3MKJqwfiAenJNy767pPARWthATkGU1M-i7qttyHdE/edit?usp=sharing)
