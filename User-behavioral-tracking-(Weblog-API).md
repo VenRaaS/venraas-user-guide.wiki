@@ -146,3 +146,41 @@ cartload={
     }
 }
 ```
+
+###### Checkout log
+```
+POST
+https://apid.venraas.tw/venapis/log
+
+checkout={
+    "action":"checkout",
+    "uid":"123",
+    "cc_session":"",
+    "cc_guid":"",
+    "categ_le":null,
+    "categ_code":null,
+    "page_type":"orp",
+    "device":"pc",
+    "web":null,
+    "para":"",
+    "uri":"/checkout/Result",
+    "client_host":".sampleec.com.tw",
+    "token":"xVtZLw5p4n",
+    "tophost":"www.sampleec.com.tw",
+    "referrer":"https://www.sampleec.com.tw/checkout/processCheckOutInfo",
+    "client_tzo":-480,
+    "client_utc":1507807279326,
+    "ven_guid":"db0e0f1f-8d42-459c-ab80-0933a069710d.api-group-vhzt20170425",
+    "ven_session":"d26d3597-143d-4325-a83b-e61b078acde3.api-group-vhzt20170816.se",
+    "cc_guid":"201704242347055333a8c010adf1bb",
+    "cc_session":"201708161300423033a8c00c99e2c9",
+    "app_version":"1.2",
+    "trans_i":{
+        "id":"20180903000001","ilist":[
+            {
+                "id":"5648340"
+            }
+        ]
+    }
+}
+```
