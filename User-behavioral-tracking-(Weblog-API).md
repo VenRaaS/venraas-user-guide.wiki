@@ -3,10 +3,10 @@
 * [Request format](#request-format)
   * [POST with Json like form](#examples---post-with-json-like-form)
     * [Pageload](#pageload-log-take-gop-page-as-example)
-    * [Reccall](#Reccall-log)
+    * [Reccall](#reccall-log-send-after-recommendation-call)
     * [Cartadd](#cartadd-log)
-    * [Cartload](#Cartadd-log)
-    * [Checkout](#Cartadd-log)
+    * [Cartload](#cartload-log)
+    * [Checkout](#checkout-log)
   * [GET with URI parameters](#examples----get-with-uri-parameters)  
   * [Parameters definition](#parameters-definition)
 
