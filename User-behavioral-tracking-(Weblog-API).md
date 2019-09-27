@@ -2,15 +2,11 @@
 * [Overview](#overview)
 * [Request format](#request-format)
   * [POST with Json form](#examples---post-with-json-form)
-    * [Basic](#basic)
-      * [Portal page](#portal-page---rec_typeclickstream-rec_posp)
-      * [Category page](#category-page---rec_typeclickstream-rec_poscap)
-      * [Goods page](#goods-page---rec_typealsoview-rec_posgop)
-    * [Advance](#advanced)
-      * [Category page (Leaf)](#category-page-leaf---rec_typeclickstream-rec_poscap_leaf)
-      * [Goods page (Click Stream)](#goods-page-click-stream---rec_typeclickstream-rec_posgop_cs)
-      * [Search page](#search-page---rec_typeclickstream-rec_possep)
-      * [Order page](#order-page---rec_typeclickstream-rec_posorp)
+    * [Pageload](#Pageload log)
+    * [Reccall](#Reccall log)
+    * [Cartadd](#Cartadd log)
+    * [Cartload](#Cartadd log)
+    * [Checkout](#Cartadd log)
   * [GET with URI parameters](#examples----get-with-uri-parameters)  
   * [Parameters definition](#parameters-definition)
 
@@ -22,3 +18,40 @@ We recommend POST with Json form (parameters) for production recommendation requ
 
 #### Examples - POST with Json form
 * `content-type:application/x-www-form-urlencoded` should be described in [http header](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields).
+
+###### Pageload log (Take gop page as example)
+```
+POST
+https://apid.venraas.tw/venapis/log
+
+pageload={
+    "action":"pageload",
+    "uid":null,
+    "ven_session":"d26d3597-143d-4325-a83b-e61b078acde3.api-group-vhzt20170816.se",
+    "ven_guid":"db0e0f1f-8d42-459c-ab80-0933a069710d.api-group-vhzt20170425",
+    "categ_le":null,
+    "categ_code":"1901800242",
+    "gid":"3711649",
+    "from_rec":"promote03_normal_1502905333_4340477",
+    "page_type":"gop",
+    "device":"pc",
+    "web":null,
+    "para":"?i_code=4474525&cid=recitri&oid=BfM&recomd_id=promote03_normal_1502905333_4340477",
+    "uri":"/goods/GoodsDetail.jsp",
+    "client_host":".sampleec.com.tw",
+    "token":"xVtZLw5p4n",
+    "tophost":"www.sampleec.com.tw",
+    "referrer":"",
+    "keyword":"保溫杯",
+    "client_tzo":-480,
+    "client_utc":1502853234140,
+    "cc_guid":"201704242347055333a8c010adf1bb",
+    "cc_session":"201708161300423033a8c00c99e2c9",
+    "app_version":"1.2",
+    "now_rec":[
+        {
+            "rec":"promote02_normal_1502905339_4146139"
+        }
+    ]
+}
+```
