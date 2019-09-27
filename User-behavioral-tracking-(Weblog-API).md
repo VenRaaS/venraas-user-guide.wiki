@@ -8,6 +8,7 @@
     * [Cartload](#cartload-log)
     * [Checkout](#checkout-log)
   * [Fields definition](#fields-definition)
+* [Response](#response)
 
 ### Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVXlWT1JJamtteFE)
@@ -186,3 +187,6 @@ checkout={
 
 ### Fields Definition
 Details please refer [VenRaaS Weblog Schema](https://docs.google.com/spreadsheets/d/1is3MKJqwfiAenJNy767pPARWthATkGU1M-i7qttyHdE/edit?usp=sharing)
+
+### Response
+`Http Response Body Message: "(空值回傳)"`
