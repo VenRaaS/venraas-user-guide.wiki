@@ -123,13 +123,17 @@ The script packs `update_data/` and uploads to `gs://ven-cust-$CODENAME/gocc/upd
 System will update the ES cluster within 20 ~ 30 mins (usually, 2 ~ 3 mins if small data, 20 ~ 30 records).  
 Kindly note that system accepts **update request once per 10 minutes**, the excessive requests will be discarded.
 
-### ReTargeting command
-Run `./retargeting.sh upload` under the unpacking directory to upload files.
-You will see `batch retargeting has uploaded completely` if data upload successfully.
-The script packs `update_data/` and uploads to `gs://ven-cust-$CODENAME/retargeting/input/`.  
-
-Run `./retargeting.sh download` under the unpacking directory to download files.  
-The script download from `gs://ven-cust-$CODENAME/retargeting/output` and extract to local folder retargeting/output/.  
+## ReTargeting Command
+- Objective: interchange intermediate files with VenRaaS system via Google Storage 
+- How To: Run the Shell command as below mapping table, the scripts will packs specific folder and uploads to gs dedicated Buckets.
+|                 | Shell command                   | packs local directory                | Google Storage Path                                           |
+| --------------- | ------------------------------- | ------------------------------------ | ------------------------------------------------------------- |
+| upg             | `./retargeting_upg.sh upload`   | `retargeting/upg/input`              | `gs://ven-cust-$CODENAME/retargeting/upg/input/`              |
+|                 | `./retargeting_upg.sh download` | `retargeting/upg/output`             | `gs://ven-cust-$CODENAME/retargeting/upg/output/`             |
+| edm             | `./retargeting_edm.sh upload`   | `retargeting/edm/input`              | `gs://ven-cust-$CODENAME/retargeting/edm/input/`              |
+|                 | `./retargeting_edm.sh download` | `retargeting/edm/output`             | `gs://ven-cust-$CODENAME/retargeting/edm/output/`             |
+| user_clustering | `./retargeting_uc.sh upload`    | `retargeting/user_clustering/input`  | `gs://ven-cust-$CODENAME/retargeting/user_clustering/input/`  |
+|                 | `./retargeting_uc.sh download`  | `retargeting/user_clustering/output` | `gs://ven-cust-$CODENAME/retargeting/user_clustering/output/` |
 
 Kindly note that system accepts **retargeting request once per 10 minutes**, the excessive requests will be discarded.
 
