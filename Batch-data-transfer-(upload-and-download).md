@@ -124,8 +124,9 @@ System will update the ES cluster within 20 ~ 30 mins (usually, 2 ~ 3 mins if sm
 Kindly note that system accepts **update request once per 10 minutes**, the excessive requests will be discarded.
 
 ## ReTargeting Command
-- Objective: interchange intermediate files with VenRaaS system via Google Storage 
+- Objective: interchange intermediate files to VenRaaS system via Google Storage 
 - How To: Run the Shell command as below mapping table, the scripts will packs specific folder and uploads to gs dedicated Buckets.
+
 |                 | Shell command                   | packs local directory                | Google Storage Path                                           |
 | --------------- | ------------------------------- | ------------------------------------ | ------------------------------------------------------------- |
 | upg             | `./retargeting_upg.sh upload`   | `retargeting/upg/input`              | `gs://ven-cust-$CODENAME/retargeting/upg/input/`              |
