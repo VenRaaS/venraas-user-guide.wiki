@@ -78,7 +78,7 @@ improve gsutil? [y/N]
 4. Type "**n**" and press Enter.  
  You receive the following output and done:
 ```
-Boto config file "/home/momo/.boto" created. If you need to use a
+Boto config file "/home/$username/.boto" created. If you need to use a
 proxy to access the Internet please see the instructions in that file.
 ```
 
