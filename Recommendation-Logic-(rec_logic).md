@@ -29,7 +29,7 @@ Rec_logic 是一個採用 JSON 格式的語法，用來與 Rec API 溝通，可�
 ### Rec_logic 的成員 - Logic 及 Alg
 Rec_logic 內可使用多個 Logic，透過參數 'logic_list' 設定；每個 Logic 內可使用多個 Alg，透過參數 'alg_list' 設定。
 Logic 是推薦邏輯，提供相關參數可做設定，Alg 是推薦演算法，提供相關參數可做設定
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/rec_logic_architecture.JPG)
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)
 
 
 ### 一個 Rec_logic 範例
