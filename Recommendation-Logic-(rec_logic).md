@@ -1,6 +1,7 @@
 ## TOC
 * [Overview](#overview)
-* [Example of rec_logic](#example-of-rec_logic)
+  * [Rec_logic, Logic and Alg](#example-of-rec_logic)
+  * [Example of rec_logic](#example-of-rec_logic)
 * [Logic](#logic)
   * [ClickStream](#logic-clickstream)
   * [CurrentItem](#overview)
@@ -23,7 +24,7 @@
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_F35033C4C8919E5A99E30D9084AB04D75E3BEF7560CD24F551679AC74504A4C6_1517974199213_image.png)
 
 
-## Example of rec_logic
+### Example of rec_logic
 
 ```
 {
