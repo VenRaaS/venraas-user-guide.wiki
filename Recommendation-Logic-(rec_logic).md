@@ -188,8 +188,7 @@ weight_of_alg_rec_gids_size | double | 1
 ### Alg 'I2I_Model'
 
 #### 演算法說明
-參考 key 為 gid 且 value 為 gid list 的 model 產生推薦項目，<br/>
-model 資料範例如下：<br/>
+參考 key 為 gid 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
 gid1 -> gid2, gid3, gid4<br/>
 gid5 -> gid6, gid7, gid8<br/>
 ...
@@ -206,8 +205,7 @@ is_random_by_vig | boolean | true | | 是否採用VIG隨機換位機制
 ### Alg 'C2I_Model'
 
 #### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，<br/>
-model 資料範例如下：<br/>
+參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
 categ_code1 -> gid2, gid3, gid4<br/>
 categ_code5 -> gid6, gid7, gid8<br/>
 ...
