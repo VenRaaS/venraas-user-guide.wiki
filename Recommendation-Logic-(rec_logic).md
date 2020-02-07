@@ -5,7 +5,9 @@
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
   * [進階用法](#進階用法)
-    * ensemble
+    * [Ensemble](#ensemble)
+    * [Tag Re-Order](#tag-re-order)
+   
 
 * [Logic](#logic)
   * [ClickStream](#logic-clickstream)
