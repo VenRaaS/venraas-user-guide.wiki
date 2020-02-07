@@ -1,8 +1,8 @@
 ## TOC
 * [Overview](#overview)
-  * [使用 Rec_logic 與 Rec API 溝通，設計推薦清單](#overview)
-  * [Rec_logic 的成員 - Logic 及 Alg](#overview)
-  * [一個 Rec_logic 範例](#overview)
+  * [使用 Rec_logic 與 Rec API 溝通，設計推薦清單](#使用-rec_logic-與-rec-api-溝通設計推薦清單)
+  * [Rec_logic 的成員 - Alg 及 Logic](#rec_logic-的成員---alg-及-logic)
+  * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-%E5%8F%83%E8%80%83-rec_logic-%E7%94%A2%E7%94%9F%E6%8E%A8%E8%96%A6%E9%A0%85%E7%9B%AE%E7%9A%84%E9%81%8B%E4%BD%9C%E6%96%B9%E5%BC%8F)
 
 * [Logic](#logic)
