@@ -4,7 +4,7 @@
   * [Rec_logic 的成員 - Alg 及 Logic](#rec_logic-的成員---alg-及-logic)
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-%E5%8F%83%E8%80%83-rec_logic-%E7%94%A2%E7%94%9F%E6%8E%A8%E8%96%A6%E9%A0%85%E7%9B%AE%E7%9A%84%E9%81%8B%E4%BD%9C%E6%96%B9%E5%BC%8F)
-  * [進階用法](#rec-api-)
+  * [進階用法](#進階用法)
 
 * [Logic](#logic)
   * [ClickStream](#logic-clickstream)
