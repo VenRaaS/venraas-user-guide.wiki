@@ -1,7 +1,10 @@
 ## TOC
 * [Overview](#overview)
-  * [Rec_logic, Logic and Alg](#example-of-rec_logic)
-  * [Example of rec_logic](#example-of-rec_logic)
+  * [使用 Rec_logic 與 Rec API 溝通，設計推薦清單](#overview)
+  * [Rec_logic 的成員 - Logic 及 Alg](#overview)
+  * [一個 Rec_logic 範例](#overview)
+  * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#overview)
+
 * [Logic](#logic)
   * [ClickStream](#logic-clickstream)
   * [CurrentItem](#overview)
@@ -19,12 +22,12 @@
   * [U2I_Model](#overview)
 
 ## Overview
-- 目的：說明 ReTargeting 推薦的整合介面，
-  - EC 可以透過 File 的方式上傳顧客的『願望清單』或是『未結帳購物車』，系統會依據客戶喜好分析產生『推薦的產品』清單，讓 EC 下載使用
-![](https://d2mxuefqeaa7sj.cloudfront.net/s_F35033C4C8919E5A99E30D9084AB04D75E3BEF7560CD24F551679AC74504A4C6_1517974199213_image.png)
 
+### 使用 Rec_logic 與 Rec API 溝通，設計推薦清單
 
-### Example of rec_logic
+### Rec_logic 的成員 - Logic 及 Alg
+
+### 一個 Rec_logic 範例
 
 ```
 {
@@ -92,6 +95,8 @@
    }
 }
 ```
+
+### Rec API 參考 Rec_logic 產生推薦項目的運作方式
 
 
 ## Logic
