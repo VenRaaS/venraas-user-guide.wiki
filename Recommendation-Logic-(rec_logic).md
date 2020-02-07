@@ -24,8 +24,11 @@
 ## Overview
 
 ### 使用 Rec_logic 與 Rec API 溝通，設計推薦清單
+Rec_logic 是一個採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 Rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - Logic 及 Alg
+
+
 
 ### 一個 Rec_logic 範例
 
