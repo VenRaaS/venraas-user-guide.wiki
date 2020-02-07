@@ -117,18 +117,24 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 --- | --- | --- | --- | --- 
 logic_name | String | 'ClickStream' | V | 
 alg_list | List<Object> | | V | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array
-num_of_ref_cs | int | 5 | | 參考歷程數
-append_user_prefer_goods_to_cs | boolean | false | 
-num_of_ref_user_prefer_goods | int | 5
-random_cs_order | boolean | true
-cs_must_in_current_categ_code | boolean | false
-insert_cs_item_to_rec_items_first | boolean | true
-use_all_alg_rec_gids | boolean | false
-weight_of_alg_rec_gids_size | double | 1
-max_size_of_rec_item_per_op | int | Integer.MAX_VALUE
-add_key_tag_list_score | boolean | false
-key_tag_list_score_weight | double | 100
-sort_by_socre | boolean | false
+num_of_ref_cs | int | 5 |  | 參考歷程數
+random_cs_pool_order | boolean | false |  | 
+random_ref_cs_order | boolean | true |  | 
+append_user_prefer_goods_to_ref_cs | boolean | false |  | 
+num_of_ref_user_prefer_goods | int | 5 |  | 
+append_cartadd_goods_to_ref_cs | boolean | false |  | 
+num_of_ref_cartadd_goods | int | 5 |  | 
+cs_must_in_current_categ_code | boolean  | false |  | 
+insert_cs_item_to_rec_items_first | boolean  | true |  | 
+max_size_of_rec_item_per_op | int | Integer.MAX_VALUE |  | 
+use_all_alg_rec_gids | boolean | false |  | 
+weight_of_alg_rec_gids_size | double | 1 |  | 
+group_category_code_le | String | "" |  | 
+max_size_of_rec_item_per_group | int | Integer.MAX_VALUE |  | 
+add_key_tag_list_score | boolean | false |  | 
+key_tag_list_score_weight | double | 100 |  | 
+sort_by_score | boolean | false |  | 
+
 
 ### Properties of Logic 'CurrentItem'
 Field | Type | Description / Default Value
