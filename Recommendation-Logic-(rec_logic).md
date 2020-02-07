@@ -112,8 +112,7 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 ### 進階用法
 
 #### Ensemble
-結合多個 model 的分數，將分數較高的推薦項目往前排<br/>
-示範的 rec_logic 如下：
+結合多個 model 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
 ```
 {
    "rec_logic":{
@@ -164,8 +163,7 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 ```
 
 #### Tag Re-Order
-參考 Tag 的分數，將分數較高的推薦項目往前排<br/>
-示範的 rec_logic 如下：
+參考 Tag 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
 ```
 {
    "rec_logic":{
