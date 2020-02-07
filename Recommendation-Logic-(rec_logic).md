@@ -105,6 +105,17 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Logic。<br/>
 ...
 
+
+### 進階用法
+
+#### Ensemble
+...
+
+#### Tag Re-Order
+...
+
+
+
 ## Logic
 
 ### Logic 'ClickStream'
