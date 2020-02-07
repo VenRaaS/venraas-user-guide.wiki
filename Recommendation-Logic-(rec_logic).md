@@ -37,7 +37,6 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 
 
 ### 一個 Rec_logic 範例
-
 ```
 {
    "rec_logic":{
@@ -114,13 +113,143 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 
 #### Ensemble
 結合多個 model 的分數，將分數較高的推薦項目往前排<br/>
-示範的 rec_logic 如下：<br/>
-...
+示範的 rec_logic 如下：
+```
+{
+   "rec_logic":{
+      "logic_list":[
+         {
+            "logic_name":"CurrentItem",
+            "alg_list":[
+               {
+                  "ref_model":"cooc_pn",
+                  "weight":1,
+                  "alg_name":"I2I_Model",
+                  "is_random_by_vig":false
+               },
+               {
+                  "ref_model":"content_i2i",
+                  "weight":1,
+                  "alg_name":"I2I_Model",
+                  "is_random_by_vig":false
+               },
+               {
+                  "ref_model":"tp",
+                  "weight":1,
+                  "alg_name":"C2I_Model",
+                  "is_random_by_vig":false
+               },
+               {
+                  "ref_model":"tp",
+                  "weight":1,
+                  "alg_name":"CP2I_Model",
+                  "is_random_by_vig":false
+               }
+            ],
+            "weight_of_alg_rec_gids_size":1.5,
+            "sort_by_socre":false
+         },
+         {
+            "logic_name":"ClickStream",
+            "num_of_ref_cs":5,
+            "alg_list":[
+               {
+                  "ref_model":"cooc_i2i",
+                  "weight":1,
+                  "alg_name":"I2I_Model",
+                  "is_random_by_vig":false
+               }
+            ],
+            "weight_of_alg_rec_gids_size":1.5,
+            "sort_by_socre":false,
+            "insert_cs_item_to_rec_items_first":true,
+            "cs_must_in_current_categ_code":false,
+            "use_all_alg_rec_gids":false,
+            "random_cs_order":true
+         },
+         {
+            "logic_name":"WhiteCategory",
+            "weight_of_alg_rec_gids_size":1.5
+         },
+         {
+            "logic_name":"GlobalTP"
+         }
+      ],
+      "filter_out_last_7_day_bought_items":true,
+      "filter_out_last_60_unfav_items":true
+   }
+}
+```
 
 #### Tag Re-Order
 參考 Tag 的分數，將分數較高的推薦項目往前排<br/>
-示範的 rec_logic 如下：<br/>
-...
+示範的 rec_logic 如下：
+```
+{
+   "rec_logic":{
+      "logic_list":[
+         {
+            "logic_name":"CurrentItem",
+            "alg_list":[
+               {
+                  "ref_model":"cooc_pn",
+                  "weight":1,
+                  "alg_name":"I2I_Model",
+                  "is_random_by_vig":false
+               },
+               {
+                  "ref_model":"content_i2i",
+                  "weight":1,
+                  "alg_name":"I2I_Model",
+                  "is_random_by_vig":false
+               },
+               {
+                  "ref_model":"tp",
+                  "weight":1,
+                  "alg_name":"C2I_Model",
+                  "is_random_by_vig":false
+               },
+               {
+                  "ref_model":"tp",
+                  "weight":1,
+                  "alg_name":"CP2I_Model",
+                  "is_random_by_vig":false
+               }
+            ],
+            "weight_of_alg_rec_gids_size":1.5,
+            "sort_by_socre":false
+         },
+         {
+            "logic_name":"ClickStream",
+            "num_of_ref_cs":5,
+            "alg_list":[
+               {
+                  "ref_model":"cooc_i2i",
+                  "weight":1,
+                  "alg_name":"I2I_Model",
+                  "is_random_by_vig":false
+               }
+            ],
+            "weight_of_alg_rec_gids_size":1.5,
+            "sort_by_socre":false,
+            "insert_cs_item_to_rec_items_first":true,
+            "cs_must_in_current_categ_code":false,
+            "use_all_alg_rec_gids":false,
+            "random_cs_order":true
+         },
+         {
+            "logic_name":"WhiteCategory",
+            "weight_of_alg_rec_gids_size":1.5
+         },
+         {
+            "logic_name":"GlobalTP"
+         }
+      ],
+      "filter_out_last_7_day_bought_items":true,
+      "filter_out_last_60_unfav_items":true
+   }
+}
+```
 
 
 
