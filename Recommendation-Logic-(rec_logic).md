@@ -117,55 +117,38 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 ```
 {
    "rec_logic":{
+      "filter_out_last_7_day_bought_items":false,
+      "filter_out_last_60_unfav_items":false,
       "logic_list":[
          {
-            "logic_name":"CurrentItem",
-            "alg_list":[
-               {
-                  "ref_model":"cooc_pn",
-                  "weight":1,
-                  "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
-               },
-               {
-                  "ref_model":"content_i2i",
-                  "weight":1,
-                  "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
-               },
-               {
-                  "ref_model":"tp",
-                  "weight":1,
-                  "alg_name":"C2I_Model",
-                  "is_random_by_vig":false
-               },
-               {
-                  "ref_model":"tp",
-                  "weight":1,
-                  "alg_name":"CP2I_Model",
-                  "is_random_by_vig":false
-               }
-            ],
-            "weight_of_alg_rec_gids_size":1.5,
-            "sort_by_socre":false
-         },
-         {
+            "sort_by_score":true,
             "logic_name":"ClickStream",
-            "num_of_ref_cs":5,
+            "num_of_ref_cs":8,
             "alg_list":[
                {
-                  "ref_model":"cooc_i2i",
+                  "model_type":"cooc_pn",
                   "weight":1,
-                  "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
+                  "alg_name":"I2I_Model"
+               },
+               {
+                  "model_type":"tp",
+                  "weight":1,
+                  "alg_name":"C2I_Model"
+               },
+               {
+                  "model_type":"tp",
+                  "weight":1,
+                  "alg_name":"CP2I_Model"
                }
             ],
-            "weight_of_alg_rec_gids_size":1.5,
-            "sort_by_socre":false,
+            "weight_of_alg_rec_gids_size":15,
             "insert_cs_item_to_rec_items_first":true,
             "cs_must_in_current_categ_code":false,
-            "use_all_alg_rec_gids":false,
-            "random_cs_order":true
+            "random_cs_pool_order":true,
+            "use_all_alg_rec_gids":true,
+            "group_category_code_le":"3",
+            "max_size_of_rec_item_per_group":5,
+            "random_ref_cs_order":false
          },
          {
             "logic_name":"WhiteCategory",
@@ -175,8 +158,7 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_last_7_day_bought_items":true,
-      "filter_out_last_60_unfav_items":true
+      "filter_out_non_repurchase_items":true
    }
 }
 ```
@@ -187,55 +169,38 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 ```
 {
    "rec_logic":{
+      "filter_out_last_7_day_bought_items":false,
+      "filter_out_last_60_unfav_items":false,
       "logic_list":[
          {
-            "logic_name":"CurrentItem",
-            "alg_list":[
-               {
-                  "ref_model":"cooc_pn",
-                  "weight":1,
-                  "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
-               },
-               {
-                  "ref_model":"content_i2i",
-                  "weight":1,
-                  "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
-               },
-               {
-                  "ref_model":"tp",
-                  "weight":1,
-                  "alg_name":"C2I_Model",
-                  "is_random_by_vig":false
-               },
-               {
-                  "ref_model":"tp",
-                  "weight":1,
-                  "alg_name":"CP2I_Model",
-                  "is_random_by_vig":false
-               }
-            ],
-            "weight_of_alg_rec_gids_size":1.5,
-            "sort_by_socre":false
-         },
-         {
+            "sort_by_score":true,
             "logic_name":"ClickStream",
-            "num_of_ref_cs":5,
+            "num_of_ref_cs":8,
             "alg_list":[
                {
-                  "ref_model":"cooc_i2i",
+                  "model_type":"cooc_pn",
                   "weight":1,
-                  "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
+                  "alg_name":"I2I_Model"
+               },
+               {
+                  "model_type":"tp",
+                  "weight":1,
+                  "alg_name":"C2I_Model"
+               },
+               {
+                  "model_type":"tp",
+                  "weight":1,
+                  "alg_name":"CP2I_Model"
                }
             ],
-            "weight_of_alg_rec_gids_size":1.5,
-            "sort_by_socre":false,
+            "weight_of_alg_rec_gids_size":15,
             "insert_cs_item_to_rec_items_first":true,
             "cs_must_in_current_categ_code":false,
-            "use_all_alg_rec_gids":false,
-            "random_cs_order":true
+            "random_cs_pool_order":true,
+            "use_all_alg_rec_gids":true,
+            "group_category_code_le":"3",
+            "max_size_of_rec_item_per_group":5,
+            "random_ref_cs_order":false
          },
          {
             "logic_name":"WhiteCategory",
@@ -245,8 +210,7 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_last_7_day_bought_items":true,
-      "filter_out_last_60_unfav_items":true
+      "filter_out_non_repurchase_items":true
    }
 }
 ```
