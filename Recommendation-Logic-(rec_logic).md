@@ -223,55 +223,27 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
 
 #### 參數
-參數名稱 | 說明 | 型態 | 是否必填 
+參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'ClickStream' | String | V
 alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
 num_of_ref_cs | 參考歷程數<br/>預設值為 5 | int |
-random_cs_pool_order | boolean | false |  | 是否啟用歷程池機制，歷程池目前預設為近60步歷程
-random_ref_cs_order | boolean | true |  | 隨機或依時間近遠選取歷程，true為隨機
-append_user_prefer_goods_to_ref_cs | boolean | false |  | 
-num_of_ref_user_prefer_goods | int | 5 |  | 
-append_cartadd_goods_to_ref_cs | boolean | false |  | 
-num_of_ref_cartadd_goods | int | 5 |  | 
-cs_must_in_current_categ_code | boolean  | false |  | 參考的歷程是否必須隸屬於傳入之 category_code 下 (通常用於分類頁推薦)
-insert_cs_item_to_rec_items_first | boolean  | true |  | 推薦清單中是否包含歷程本身
-max_size_of_rec_item_per_op | int | Integer.MAX_VALUE |  | 限制每個歷程參考每個model可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。 (目前沒有設)
-use_all_alg_rec_gids | boolean | false |  | 是否參考 model 的所有推薦項目 (false為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)
-weight_of_alg_rec_gids_size | double | 1 |  | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數
-group_category_code_le | String | "" |  | 參考第3層的category_code進行grouping
-max_size_of_rec_item_per_group | int | Integer.MAX_VALUE |  | 限制每個group的商品數
-add_key_tag_list_score | boolean | false |  | 
-key_tag_list_score_weight | double | 100 |  | 
-sort_by_score | boolean | false |  | 根據 score 對推薦清單進行排序
-
-
-
-#### 參數
-參數名稱 | 型態 | 預設值 | 是否必填 | 說明
---- | --- | --- | --- | --- 
-logic_name | String | 'ClickStream' | V | 
-alg_list | List<Object> | | V | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array
-num_of_ref_cs | int | 5 |  | 參考歷程數
-random_cs_pool_order | boolean | false |  | 是否啟用歷程池機制，歷程池目前預設為近60步歷程
-random_ref_cs_order | boolean | true |  | 隨機或依時間近遠選取歷程，true為隨機
-append_user_prefer_goods_to_ref_cs | boolean | false |  | 
-num_of_ref_user_prefer_goods | int | 5 |  | 
-append_cartadd_goods_to_ref_cs | boolean | false |  | 
-num_of_ref_cartadd_goods | int | 5 |  | 
-cs_must_in_current_categ_code | boolean  | false |  | 參考的歷程是否必須隸屬於傳入之 category_code 下 (通常用於分類頁推薦)
-insert_cs_item_to_rec_items_first | boolean  | true |  | 推薦清單中是否包含歷程本身
-max_size_of_rec_item_per_op | int | Integer.MAX_VALUE |  | 限制每個歷程參考每個model可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。 (目前沒有設)
-use_all_alg_rec_gids | boolean | false |  | 是否參考 model 的所有推薦項目 (false為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)
-weight_of_alg_rec_gids_size | double | 1 |  | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數
-group_category_code_le | String | "" |  | 參考第3層的category_code進行grouping
-max_size_of_rec_item_per_group | int | Integer.MAX_VALUE |  | 限制每個group的商品數
-add_key_tag_list_score | boolean | false |  | 
-key_tag_list_score_weight | double | 100 |  | 
-sort_by_score | boolean | false |  | 根據 score 對推薦清單進行排序
-
-
-
+random_cs_pool_order | 是否啟用歷程池機制，歷程池目前預設為近60步歷程<br/>預設值為 false | boolean | 
+random_ref_cs_order | 隨機或依時間近遠選取歷程，true為隨機<br/>預設值為 true | boolean | 
+append_user_prefer_goods_to_ref_cs | <br/>預設值為 false | boolean | 
+num_of_ref_user_prefer_goods | <br/>預設值為 5 | int | 
+append_cartadd_goods_to_ref_cs | <br/>預設值為 false | boolean | 
+num_of_ref_cartadd_goods | <br/>預設值為 5 | int | 
+cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於傳入之 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
+insert_cs_item_to_rec_items_first | 推薦清單中是否包含歷程本身<br/>預設值為 true | boolean | 
+max_size_of_rec_item_per_op | 限制每個歷程參考每個model可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
+use_all_alg_rec_gids | 是否參考 model 的所有推薦項目 (false為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)<br/>預設值為 false | boolean | 
+weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
+group_category_code_le | 參考第3層的category_code進行grouping<br/>預設值為 "" | String | 
+max_size_of_rec_item_per_group | 限制每個group的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
+add_key_tag_list_score | <br/>預設值為 false | boolean | 
+key_tag_list_score_weight | <br/>預設值為 100  | double |  
+sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
 ### Properties of Logic 'CurrentItem'
