@@ -40,7 +40,7 @@ Please see [managing data encryption](https://cloud.google.com/storage/docs/encr
 
 the package folder structure shows as below:
 
-<img src="https://drive.google.com/uc?id=1vfUfxiHBAl7uxQOjYt02ZjjMviaS33RV" width="200">
+![](https://drive.google.com/uc?id=1vfUfxiHBAl7uxQOjYt02ZjjMviaS33RV)
 
 #### Install [gsutil](https://cloud.google.com/storage/docs/gsutil)
 Run `source install_gsutil.sh` at the command prompt.  
