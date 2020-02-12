@@ -345,10 +345,6 @@ weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此�
 
 
 
-
-
-
-
 ## Alg
 
 ### Alg 'I2I_Model'
@@ -360,12 +356,12 @@ gid5 -> gid6, gid7, gid8<br/>
 ...
 
 #### 參數
-參數名稱 | 型態 | 預設值 | 是否必填 | 說明
---- | --- | --- | --- | --- 
-alg_name | String | 'I2I_Model' | V | 選用 alg 類型
-ref_model | String | | V | 選用 model (MS model name) e.g. 'cooc_i2i' / 'content_i2i' / etc.
-weight | double | 1 | | 設定 model 推薦項目 score 的權重 (用於emsemble調整)
-is_random_by_vig | boolean | true | | 是否採用VIG隨機換位機制
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+alg_name | 選用 alg 類型 'I2I_Model' | String | V
+ref_model | 選用 model (MS model name) e.g. 'cooc_i2i' / 'content_i2i' / etc. | String | V
+weight | 設定 model 推薦項目 score 的權重 (用於emsemble調整)<br/>預設值為 1 | double |
+random_by_vig | 是否採用VIG隨機換位機制<br/>預設值為 true | boolean | 
 
 
 ### Alg 'C2I_Model'
