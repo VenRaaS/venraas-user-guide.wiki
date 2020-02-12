@@ -23,7 +23,7 @@
     * [Customer.tsv](#customertsv-optional)
 
 ## Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtdHlJS1lKT0VnZkU)
+![](https://storage.googleapis.com/venraas-github/img/raas_bdt.PNG)
 
 The data storage component of VenRaaS hosts on [GCP - Google Cloud Platform](https://cloud.google.com/).  
 On the server side, the cloud storage encrypts your data by [AES-256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard) ([Google-Managed Encryption Keys](https://cloud.google.com/storage/docs/encryption/default-keys)).  
