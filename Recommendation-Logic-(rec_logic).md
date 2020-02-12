@@ -414,20 +414,3 @@ ref_model | 參考的 model (MS model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | 
 weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
 random_by_vig | 是否採用 VIG 隨機換位機制<br/>預設值為 true | boolean | 
 
-
-
-### Properties of Model 'I2T_Model'
-Field | Type | Description / Default Value
---- | --- | --- 
-alg_name | String | 'I2T_Model'
-ref_model | String | model ES type name ( 'i2t_cooc' etc. )
-weight | double | 1
-is_random_by_vig | boolean | true
-
-### Properties of Model 'U2T_Model'
-Field | Type | Description / Default Value
---- | --- | --- 
-alg_name | String | 'U2T_Model'
-ref_model | String | model ES type name ( 'u2t_ag' etc. )
-weight | double | 1
-is_random_by_vig | boolean | true
