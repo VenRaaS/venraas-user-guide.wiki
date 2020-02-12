@@ -358,8 +358,8 @@ gid5 -> gid6, gid7, gid8<br/>
 #### 參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
-alg_name | 選用 alg 類型 'I2I_Model' | String | V
-ref_model | 選用 model (MS model name) e.g. 'cooc_i2i' / 'content_i2i' / etc. | String | V
+alg_name | 選用 alg 類型 'I2I_Model'<br/>必須設定為 'I2I_Model' | String | V
+ref_model | 參考的 model (MS model name) e.g. 'cooc_i2i' / 'content_i2i' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重 (用於emsemble調整)<br/>預設值為 1 | double |
 random_by_vig | 是否採用VIG隨機換位機制<br/>預設值為 true | boolean | 
 
