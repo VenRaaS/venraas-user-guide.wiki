@@ -28,7 +28,7 @@
 * [Glossary of terms](#glossary-of-terms)
 
 ### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtVXlWT1JJamtteFE)
+![](https://storage.googleapis.com/venraas-github/img/raas_ubt.PNG)
 
 ### Quickstart
 1. Library installation and initialization - [include venraaspt javascript](#include-venraaspt-javascript)
