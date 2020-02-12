@@ -246,16 +246,49 @@ key_tag_list_score_weight | <br/>預設值為 100  | double |
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
-### Properties of Logic 'CurrentItem'
-Field | Type | Description / Default Value
---- | --- | --- 
-logic_name | String | 'CurrentItem'
-alg_list | List<Object> | [Model](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#model) array
-use_all_alg_rec_gids | boolean | false
-weight_of_alg_rec_gids_size | double | 1
-add_key_tag_list_score | boolean | false
-key_tag_list_score_weight | double | 100
-sort_by_socre | boolean | false
+
+
+### Logic 'CurrentItem'
+
+#### 邏輯說明
+參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。...........................<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'CurrentItem' | String | V
+alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
+add_key_tag_list_score | <br/>預設值為 false | boolean | 
+key_tag_list_score_weight | <br/>預設值為 100  | double |  
+sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
+
+
+
+
+
+### Logic 'CurrentPosition'
+
+#### 邏輯說明
+參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。...........................<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'CurrentPosition' | String | V
+alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+
+ref_from | 參考來源<br/>預設值為 "ref_info" | String | 
+num_of_ref_info_item | 參考 ref_info item 數量<br/>預設值為 Integer.MAX_VALUE | int | 
+random_ref_info_item_order | 隨機或依次序取 ref_info item，true 為隨機<br/>預設值為 true | boolean | 
+max_size_of_rec_item_per_alg | 限制每個歷程參考每個 model 可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
+weight_of_topk | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
+
+
+
+c5c5c5c5c5c5c55c5c5c5c5c5c5c
+
+
 
 ### Properties of Logic 'FavorCateg'
 Field | Type | Description / Default Value
