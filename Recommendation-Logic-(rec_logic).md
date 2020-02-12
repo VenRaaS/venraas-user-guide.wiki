@@ -329,7 +329,7 @@ logic_name | 必須設定為 'GlobalTP' | String | V
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'Group_FavorCateg' | String | V
-group_category_le | 統計樓層偏好類別的 le<br/>預設值為 "4" | String |
+group_category_le | 統計樓層偏好類別的 le<br/>預設值為 "3" | String |
 
 
 ### Logic 'WhiteCategory'
