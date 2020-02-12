@@ -1,6 +1,6 @@
 ## Overview
 
-![](https://storage.cloud.google.com/venraas-github/img/raas_user_guid_overview.PNG)
+![](https://storage.googleapis.com/venraas-github/img/raas_user_guid_overview.PNG)
 
 * [Batch data transfer](Batch-data-transfer-(upload-and-download))
 * [User behavioral tracking (Page tagging)](wiki/User-behavioral-tracking-(Page-tagging))
