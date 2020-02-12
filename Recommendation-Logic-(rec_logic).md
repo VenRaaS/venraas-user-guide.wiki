@@ -341,7 +341,6 @@ group_category_le | 統計樓層偏好類別的 le<br/>預設值為 "4" | String
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'WhiteCategory' | String | V
-alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
 weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
 
 
