@@ -11,13 +11,16 @@
 
 * [Logic](#logic)
   * [ClickStream](#logic-clickstream)
-  * [CurrentItem](#overview)
-  * [CurrentPosition](#overview)
-  * [FavoriteCategory](#overview)
-  * [GlobalTP](#overview)
-  * [Group_FavorCateg](#overview)
-  * [WhiteCategory](#overview)  => replace by CurrentPosition
-  * [FavorCategory](#overview)  => replace by CurrentPosition
+  * [CurrentItem](#logic-currentitem)
+  * [CurrentPosition](#logic-currentposition)
+  * [FavoriteCategory](#logic-favoritecategory)
+  * [GlobalTP](#logic-globaltp)
+  * [Group_FavorCateg](#logic-group-favorcateg)
+  * [WhiteCategory](#logic-whitecategory)  => replace by CurrentPosition
+  * [FavorCategory](#logic-favorcategory)  => replace by CurrentPosition
+
+https://github.com/VenRaaS/venraas-user-guide/wiki/Recommendation-Logic-(rec_logic)
+
 
 * [Alg](#alg)
   * [I2I_Model](#alg-i2i_model)
