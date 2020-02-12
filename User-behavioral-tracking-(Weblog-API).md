@@ -11,7 +11,7 @@
 * [Response](#response)
 
 ### Overview
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtVXlWT1JJamtteFE)
+![](https://storage.googleapis.com/venraas-github/img/raas_ubt.PNG)
 
 ### Request format
 We recommend POST with Json form (parameters) for production recommendation requests and URI with GET method for testing. 
