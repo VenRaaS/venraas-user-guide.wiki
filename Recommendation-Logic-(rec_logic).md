@@ -21,9 +21,10 @@
 
 * [Alg](#alg)
   * [I2I_Model](#alg-i2i_model)
-  * [C2I_Model](#overview)
-  * [CP2I_Model](#overview)
-  * [U2I_Model](#overview)
+  * [C2I_Model](#alg-c2i_model)
+  * [CP2I_Model](#alg-cp2i_model)
+  * [U2I_Model](#alg-u2i_model)
+
 
 ## Overview
 
