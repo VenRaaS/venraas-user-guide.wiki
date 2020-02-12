@@ -15,7 +15,7 @@
   * [CurrentPosition](#logic-currentposition)
   * [FavoriteCategory](#logic-favoritecategory)
   * [GlobalTP](#logic-globaltp)
-  * [Group_FavorCateg](#logic-group-favorcateg)
+  * [Group_FavorCateg](#logic-group_favorcateg)
   * [WhiteCategory](#logic-whitecategory)  => replace by CurrentPosition
   * [FavorCategory](#logic-favorcategory)  => replace by CurrentPosition
 
