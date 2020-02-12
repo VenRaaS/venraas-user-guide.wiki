@@ -258,6 +258,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentItem' | String | V
 alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+use_all_alg_rec_gids | 是否參考 model 的所有推薦項目 (false為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)<br/>預設值為 false | boolean | 
 weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
 add_key_tag_list_score | <br/>預設值為 false | boolean | 
 key_tag_list_score_weight | <br/>預設值為 100  | double |  
