@@ -7,16 +7,16 @@ VenRaaS analyzed customer's behavior of a certain EC Site and group them into se
 * Input eDM Title
 * Upload eDM HTML
 
-![](https://drive.google.com/uc?id=1vhIOGheBasL-xfqWwUNy5uP8eLDLVEr8)
+![](https://storage.googleapis.com/venraas-github/img/Sending%20test%20eDM.PNG)
 
 * Currently Goods features and Category features won't be parsed out. (Coming soon..)
 
-![](https://drive.google.com/uc?id=1PFHhCIodtPKStqhRkYhf8RHi0WcT6iq0)
+![](https://storage.googleapis.com/venraas-github/img/Sending%20test%20eDM-2.PNG)
 
 * Press "測試發送"
 * Choose some email accounts to receive the testing eDM
 
-![](https://drive.google.com/uc?id=1wJ9AehpXCdxHnZNx5frIZrHhFvn3GTgC)
+![](https://storage.googleapis.com/venraas-github/img/Sendint%20test%20eDM-3.PNG)
 
 * Press "確認試寄"
 
