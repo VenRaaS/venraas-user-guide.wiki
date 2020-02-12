@@ -246,8 +246,6 @@ key_tag_list_score_weight | <br/>預設值為 100  | double |
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
-
-
 ### Logic 'CurrentItem'
 
 #### 邏輯說明
@@ -263,9 +261,6 @@ weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此�
 add_key_tag_list_score | <br/>預設值為 false | boolean | 
 key_tag_list_score_weight | <br/>預設值為 100  | double |  
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
-
-
-
 
 
 ### Logic 'CurrentPosition'
@@ -285,7 +280,6 @@ max_size_of_rec_item_per_alg | 限制每個歷程參考每個 alg 可推薦出�
 weight_of_topk | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數...............<br/>預設值為 1 | double | 
 
 
-
 ### Logic 'FavorCategory'
 
 #### 邏輯說明
@@ -302,63 +296,58 @@ weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此�
 max_size_of_rec_item_per_fc | 限制每個fc???參考每個model可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
 
 
+### Logic 'FavoriteCategory'
+
+#### 邏輯說明
+參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。..........................................<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'FavoriteCategory' | String | V
+alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
+
+
+### Logic 'GlobalTP'
+
+#### 邏輯說明
+參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。..........................................<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'GlobalTP' | String | V
+
+
+### Logic 'Group_FavorCateg'
+
+#### 邏輯說明
+參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。..........................................<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'Group_FavorCateg' | String | V
+group_category_le | 統計樓層偏好類別的 le<br/>預設值為 "4" | String |
+
+
+### Logic 'WhiteCategory'
+
+#### 邏輯說明
+參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。..........................................<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'WhiteCategory' | String | V
+alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Properties of Logic 'FavorCateg'
-Field | Type | Description / Default Value
---- | --- | --- 
-logic_name | String | 'FavorCateg'
-alg_list | List<Object> | [Model](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#model) array
-
-### Properties of Logic 'FavorCategory'
-Field | Type | Description / Default Value
---- | --- | --- 
-logic_name | String | 'FavorCategory'
-alg_list | List<Object> | [Model](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#model) array
-num_of_ref_fc | int | Integer.MAX_VALUE
-random_fc_order | boolean | true
-weight_of_alg_rec_gids_size | double | 1
-max_size_of_rec_item_per_fc | int | Integer.MAX_VALUE
-
-### Properties of Logic 'GlobalTP'
-Field | Type | Description / Default Value
---- | --- | --- 
-logic_name | String | 'GlobalTP'
-alg_list | List<Object> | [Model](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#model) array
-
-### Properties of Logic 'Group_FavorCateg'
-Field | Type | Description / Default Value
---- | --- | --- 
-logic_name | String | 'Group_FavorCateg'
-alg_list | List<Object> | [Model](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#model) array
-
-### Properties of Logic 'WhiteCategory'
-Field | Type | Description / Default Value
---- | --- | --- 
-logic_name | String | 'WhiteCategory'
-alg_list | List<Object> | [Model](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#model) array
-weight_of_alg_rec_gids_size | double | 1
 
 
 ## Alg
