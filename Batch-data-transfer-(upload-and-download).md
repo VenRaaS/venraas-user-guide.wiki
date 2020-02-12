@@ -40,7 +40,7 @@ Please see [managing data encryption](https://cloud.google.com/storage/docs/encr
 
 the package folder structure shows as below:
 
-![](https://drive.google.com/uc?id=1vfUfxiHBAl7uxQOjYt02ZjjMviaS33RV)
+<img href="https://storage.googleapis.com/venraas-github/img/batch_data_transfer_package.PNG" width="200"/>
 
 #### Install [gsutil](https://cloud.google.com/storage/docs/gsutil)
 Run `source install_gsutil.sh` at the command prompt.  
