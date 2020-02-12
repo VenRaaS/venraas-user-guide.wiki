@@ -5,7 +5,7 @@
 - Precondition 
   - the following files was designed own by customer and under specific privated folder
     - gs://venraas-cust-*{code_name}*/
-![Batch Data Transfer](https://camo.githubusercontent.com/0fbd61aa9993dfb0a89351240930beca536caa91/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f69643d304237384b685771566b566d7464486c4a53316c4b5430566e5a6b55)
+![Batch Data Transfer](https://storage.googleapis.com/venraas-github/img/raas_bdt.PNG)
 
 # Files TOC
 | Path                 | Archived File                                        | I/O    | Extracted Files                                                                                                                        | Description                  |
