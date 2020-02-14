@@ -253,7 +253,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 ### Logic 'CurrentItem'
 
 #### 邏輯說明
-參考目前頁面的資訊產生推薦項目，透過參數 gid、category_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+參考目前頁面的資訊產生推薦項目，可透過參數 gid、category_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
 
 
 #### 參數
@@ -271,7 +271,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 ### Logic 'CurrentPosition'
 
 #### 邏輯說明
-參考目前頁面的更多資訊產生推薦項目，透過參數 f_categ_info、w_categ_info 或 ref_info 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+參考目前頁面的資訊產生推薦項目，可透過參數 f_categ_info、w_categ_info 或 ref_info 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
 
 #### 參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -283,6 +283,41 @@ num_of_ref_info_item | 參考 ref_info 項目的數量<br/>預設值為 Integer.
 random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目，true 為隨機<br/>預設值為 true | boolean | 
 max_size_of_rec_item_per_alg | 限制每個演算法可推薦出的商品個數 (Y2)，因此每個演算法推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
 weight_of_topk | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數...............<br/>預設值為 1 | double | 
+
+
+### Logic 'GlobalTP'
+
+#### 邏輯說明
+參考全站熱門商品產生推薦項目。<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'GlobalTP' | String | V
+
+
+### Logic 'Group_FavorCateg'
+
+#### 邏輯說明
+參考使用者的線上歷程，產生首頁樓層推薦。依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg......................。<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'Group_FavorCateg' | String | V
+group_category_le | 統計樓層偏好類別的 le<br/>預設值為 "3" | String |
+
+
+### Logic 'WhiteCategory'
+
+#### 邏輯說明
+參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'WhiteCategory' | String | V
+weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
 
 
 ### Logic 'FavorCategory'
@@ -301,10 +336,11 @@ weight_of_alg_rec_gids_size | 每個演算法推薦出的商品個數 (Y1) = (�
 max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
 
 
+
 ### Logic 'FavoriteCategory'
 
 #### 邏輯說明
-參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。..........................................<br/>
+參考使用者的線上歷程產生推薦項目，推薦偏好類別。..........................................<br/>
 
 #### 參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -312,42 +348,6 @@ max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (
 logic_name | 必須設定為 'FavoriteCategory' | String | V
 alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
 category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
-
-
-### Logic 'GlobalTP'
-
-#### 邏輯說明
-參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。..........................................<br/>
-
-#### 參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-logic_name | 必須設定為 'GlobalTP' | String | V
-
-
-### Logic 'Group_FavorCateg'
-
-#### 邏輯說明
-參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。..........................................<br/>
-
-#### 參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-logic_name | 必須設定為 'Group_FavorCateg' | String | V
-group_category_le | 統計樓層偏好類別的 le<br/>預設值為 "3" | String |
-
-
-### Logic 'WhiteCategory'
-
-#### 邏輯說明
-參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。..........................................<br/>
-
-#### 參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-logic_name | 必須設定為 'WhiteCategory' | String | V
-weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
-
 
 
 ## Alg
