@@ -245,8 +245,8 @@ use_all_alg_rec_gids | 是否參考 model 的所有推薦項目 (false為當「�
 weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
 group_category_code_le | 參考第3層的category_code進行grouping<br/>預設值為 "" | String | 
 max_size_of_rec_item_per_group | 限制每個group的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
-add_key_tag_list_score | <br/>預設值為 false | boolean | 
-key_tag_list_score_weight | <br/>預設值為 100  | double |  
+add_key_tag_list_score | 是否要將 key tag score 加到原有 score<br/>預設值為 false | boolean | 
+key_tag_list_score_weight | key tag score 權重<br/>預設值為 100  | double |  
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
