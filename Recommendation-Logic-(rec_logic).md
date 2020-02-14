@@ -278,7 +278,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentPosition' | String | V
 alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
-ref_from | 參考來源<br/>預設值為 "ref_info" | String | 
+ref_from | 參考來源，可設定為 f_categ_info、w_categ_info 或 ref_info<br/>預設值為 "ref_info" | String | 
 num_of_ref_info_item | 參考 ref_info 項目的數量<br/>預設值為 Integer.MAX_VALUE | int | 
 random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目，true 為隨機<br/>預設值為 true | boolean | 
 max_size_of_rec_item_per_alg | 限制每個演算法可推薦出的商品個數 (Y2)，因此每個演算法推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
