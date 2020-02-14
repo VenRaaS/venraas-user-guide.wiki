@@ -46,24 +46,24 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
    "rec_logic":{
       "logic_list":[
          {
-            "logic_name":"CurrentItem",
-            "alg_list":[
+            "logic_name":"CurrentItem",           -------- (1)
+            "alg_list":[                          -------- (2)
                {
-                  "ref_model":"cooc_pn",
+                  "alg_name":"I2I_Model",         -------- (3)
+                  "ref_model":"cooc_pn",          -------- (4)
                   "weight":1,
-                  "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
+                  "random_by_vig":false
                },
                {
+                  "alg_name":"I2I_Model",
                   "ref_model":"content_i2i",
                   "weight":1,
-                  "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
+                  "random_by_vig":false
                },
                {
+                  "alg_name":"C2I_Model",
                   "ref_model":"tp",
                   "weight":1,
-                  "alg_name":"C2I_Model",
                   "is_random_by_vig":false
                },
                {
@@ -73,7 +73,7 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
                   "is_random_by_vig":false
                }
             ],
-            "weight_of_alg_rec_gids_size":1.5,
+            "weight_of_alg_rec_gids_size":1.5,    -------- (5)
             "sort_by_socre":false
          },
          {
@@ -107,6 +107,13 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
    }
 }
 ```
+(1) 使用 CurrentItem 這個 logic
+(2) 參考的 alg_list 
+(3)
+(4)
+(5)
+
+
 
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
 依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Logic。<br/>
