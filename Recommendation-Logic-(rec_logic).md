@@ -46,11 +46,11 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
    "rec_logic":{
       "logic_list":[
          {
-            "logic_name":"CurrentItem",           -------- (1)
-            "alg_list":[                          -------- (2)
+            "logic_name":"CurrentItem", --------------- (1)
+            "alg_list":[ ------------------------------ (2)
                {
-                  "alg_name":"I2I_Model",         -------- (3)
-                  "ref_model":"cooc_pn",          -------- (4)
+                  "alg_name":"I2I_Model", ------------- (3)
+                  "ref_model":"cooc_pn", -------------- (4)
                   "weight":1,
                   "random_by_vig":false
                },
@@ -73,7 +73,7 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
                   "is_random_by_vig":false
                }
             ],
-            "weight_of_alg_rec_gids_size":1.5,    -------- (5)
+            "weight_of_alg_rec_gids_size":1.5, -------- (5)
             "sort_by_socre":false
          },
          {
@@ -107,11 +107,11 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
    }
 }
 ```
-(1) 使用 CurrentItem 這個 logic
-(2) 參考的 alg_list 
-(3)
-(4)
-(5)
+(1) 使用 CurrentItem 這個 logic<br/>
+(2) 參考的 alg_list <br/>
+(3) <br/>
+(4) <br/>
+(5) <br/>
 
 
 
