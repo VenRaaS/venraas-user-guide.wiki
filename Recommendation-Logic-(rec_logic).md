@@ -8,7 +8,12 @@
   * [進階用法](#進階用法)
     * [Ensemble](#ensemble)
     * [Tag Re-Order](#tag-re-order)
-   
+
+* [Alg](#alg)
+  * [I2I_Model](#alg-i2i_model)
+  * [C2I_Model](#alg-c2i_model)
+  * [CP2I_Model](#alg-cp2i_model)
+  * [U2I_Model](#alg-u2i_model)   
 
 * [Logic](#logic)
   * [ClickStream](#logic-clickstream)
@@ -19,15 +24,6 @@
   * [Group_FavorCateg](#logic-group_favorcateg)
   * [WhiteCategory](#logic-whitecategory)  => replace by CurrentPosition
   * [FavorCategory](#logic-favorcategory)  => replace by CurrentPosition
-
-https://github.com/VenRaaS/venraas-user-guide/wiki/Recommendation-Logic-(rec_logic)
-
-
-* [Alg](#alg)
-  * [I2I_Model](#alg-i2i_model)
-  * [C2I_Model](#alg-c2i_model)
-  * [CP2I_Model](#alg-cp2i_model)
-  * [U2I_Model](#alg-u2i_model)
 
 
 ## Overview
@@ -226,7 +222,7 @@ gid5 -> gid6, gid7, gid8<br/>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'I2I_Model' | String | V
-ref_model | 參考的 model (MS model name) e.g. 'cooc_i2i' / 'content_i2i' / etc. | String | V
+ref_model | 參考的 model (Redis model name) e.g. 'cooc_i2i' / 'content_i2i' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -243,7 +239,7 @@ categ_code5 -> gid6, gid7, gid8<br/>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model (MS model name) e.g. 'tp' / 'tpm' / etc. | String | V
+ref_model | 參考的 model (Redis model name) e.g. 'tp' / 'tpm' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -260,7 +256,7 @@ categ_code5 -> gid6, gid7, gid8<br/>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model (MS model name) e.g. 'tp' / 'tpm' / etc. | String | V
+ref_model | 參考的 model (Redis model name) e.g. 'tp' / 'tpm' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -277,7 +273,7 @@ uid5 -> gid6, gid7, gid8<br/>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'U2I_Model' | String | V
-ref_model | 參考的 model (MS model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | String | V
+ref_model | 參考的 model (Redis model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
