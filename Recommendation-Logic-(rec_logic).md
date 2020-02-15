@@ -4,7 +4,6 @@
   * [Rec_logic 的成員 - Alg 及 Logic](#rec_logic-的成員---alg-及-logic)
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
-  * [VIG 隨機換位機制](#vig-隨機換位機制)
   * [進階用法](#進階用法)
     * [Ensemble](#ensemble)
     * [Tag Re-Order](#tag-re-order)
@@ -25,6 +24,9 @@
   * [WhiteCategory](#logic-whitecategory)  => replace by CurrentPosition
   * [FavorCategory](#logic-favorcategory)  => replace by CurrentPosition
 
+* [詳細說明](#詳細說明)
+  * [VIG 隨機換位機制](#vig-隨機換位機制)
+
 
 ## Overview
 
@@ -40,7 +42,7 @@ TODO: <br/>
 1. 參數名稱 -> 邏輯參數名稱<br/>
 2. 傳入參數 -> rec api 傳入參數<br/>
 3. 用實際例子當例子<br/>
-4. VIG random 放到下面，進階說明<br/>
+4. 首頁樓層只講用歷程來產生推薦，不講 group_sort & feat_rank<br/>
 ...<br/>
 
 
@@ -103,11 +105,6 @@ TODO: <br/>
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
 依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Logic。<br/>
 ...
-
-
-### VIG 隨機換位機制
-VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
-
 
 
 ### 進階用法
@@ -428,3 +425,9 @@ max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (
 logic_name | 必須設定為 'FavoriteCategory' | String | V
 alg_list | [Alg](#alg) array | List<Object> | V | 
 category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
+
+
+## 詳細說明
+
+### VIG 隨機換位機制
+VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
