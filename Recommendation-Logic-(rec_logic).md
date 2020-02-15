@@ -4,7 +4,7 @@
   * [Rec_logic 的成員 - Alg 及 Logic](#rec_logic-的成員---alg-及-logic)
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
-  * [VIG 隨機換位機制](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
+  * [VIG 隨機換位機制](#vig-隨機換位機制)
   * [進階用法](#進階用法)
     * [Ensemble](#ensemble)
     * [Tag Re-Order](#tag-re-order)
