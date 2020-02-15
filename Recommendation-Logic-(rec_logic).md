@@ -275,7 +275,9 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 參考 key 為 uid 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
 uid1 -> gid2, gid3, gid4<br/>
 uid5 -> gid6, gid7, gid8<br/>
-...
+...<br/>
+
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)
 
 #### 參數
 參數名稱 | 說明 | 型態 | 必填 
