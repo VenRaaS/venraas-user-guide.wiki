@@ -47,12 +47,12 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
    "rec_logic":{
       "logic_list":[
          {
-            "logic_name":"CurrentItem", --------------- (1)
-            "alg_list":[ ------------------------------ (2)
+            "logic_name":"CurrentItem", ------------------------- (1)
+            "alg_list":[
                {
-                  "alg_name":"I2I_Model", ------------- (3)
-                  "ref_model":"cooc_pn", -------------- (4)
-                  "weight":1,
+                  "alg_name":"I2I_Model", ----------------------- (2)
+                  "ref_model":"cooc_pn", ------------------------ (3)
+                  "weight":1, ----------------------------------- (4)
                   "random_by_vig":false
                },
                {
@@ -74,7 +74,7 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
                   "is_random_by_vig":false
                }
             ],
-            "weight_of_alg_rec_gids_size":1.5, -------- (5)
+            "weight_of_alg_rec_gids_size":1.5, ------------------ (5)
             "sort_by_socre":false
          },
          {
@@ -82,10 +82,10 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
             "num_of_ref_cs":5,
             "alg_list":[
                {
-                  "ref_model":"cooc_i2i",
+                  "ref_model":"cooc_pn",
                   "weight":1,
                   "alg_name":"I2I_Model",
-                  "is_random_by_vig":false
+                  "random_by_vig":false
                }
             ],
             "weight_of_alg_rec_gids_size":1.5,
@@ -103,17 +103,16 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_last_7_day_bought_items":true,
-      "filter_out_last_60_unfav_items":true
+      "filter_out_non_repurchase_items": true  ------------------ (6)
    }
 }
 ```
-(1) 使用 CurrentItem 這個 logic<br/>
-(2) 參考的 alg_list <br/>
-(3) <br/>
-(4) <br/>
-(5) <br/>
-
+(1) 選擇使用 Logic 'CurrentItem'<br/>
+(2) 選擇使用 Alg 'I2I_Model'<br/>
+(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定 -------------- (4)<br/>
+(4) Alg 有相關參數可做調整<br/>
+(5) Logic 有相關參數可做調整<br/>
+(6) Rec_logic 有相關參數可做調整<br/>
 
 
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
