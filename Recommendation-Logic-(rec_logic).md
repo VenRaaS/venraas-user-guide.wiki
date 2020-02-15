@@ -32,10 +32,10 @@ https://github.com/VenRaaS/venraas-user-guide/wiki/Recommendation-Logic-(rec_log
 ## Overview
 
 ### 使用 Rec_logic 與 Rec API 溝通，設計推薦清單
-Rec_logic 是一個採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 Rec_logic 來設計推薦清單的內容。
+Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 Rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - Alg 及 Logic
-Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相關參數可做設定；Logic 是推薦邏輯，可結合多種 Alg 依照特定邏輯產生出推薦項目，也提供了相關參數可做設定。Rec_logic 內可使用多個 Logic，透過參數 'logic_list' 設定；每個 Logic 內可使用多個 Alg，透過參數 'alg_list' 設定。Rec_logic 本身也提供了相關參數可做設定。<br/>
+Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提供了相關參數可做設定；Logic 是推薦邏輯，可結合多種 Alg 依照特定邏輯產生出推薦項目，也提供了相關參數可做設定。Rec_logic 內可使用多個 Logic，透過參數 'logic_list' 設定；每個 Logic 內可使用多個 Alg，透過參數 'alg_list' 設定。Rec_logic 本身也提供了相關參數可做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)
 
