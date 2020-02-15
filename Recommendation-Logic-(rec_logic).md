@@ -122,7 +122,7 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
 
 
 ### VIG 隨機換位機制
-VIG 是指 Very Important Good，VIG 隨機換位機制會調整 model 推薦項目的順序，若商品是 VIG，會有較高的機率被重新排到 model 的前面。<br/>
+VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有較高的機率被重新排到 model 的前面。<br/>
 ...
 
 
