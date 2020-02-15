@@ -237,7 +237,7 @@ Alg 是推薦演算法，連接到 MS 資料庫的 model 資料，提供了相�
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'ClickStream' | String | V
-alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+alg_list | [Alg](#alg) array | List<Object> | V | 
 num_of_ref_cs | 參考歷程數<br/>預設值為 5 | int |
 random_cs_pool_order | 是否啟用歷程池機制，歷程池目前預設為近60步歷程<br/>預設值為 false | boolean | 
 random_ref_cs_order | 隨機或依時間近遠選取歷程，true為隨機<br/>預設值為 true | boolean | 
@@ -267,7 +267,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentItem' | String | V
-alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+alg_list | [Alg](#alg) array | List<Object> | V | 
 use_all_alg_rec_gids | 是否參考 model 的所有推薦項目 (false為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)<br/>預設值為 false | boolean | 
 weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score<br/>預設值為 false | boolean | 
@@ -284,7 +284,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentPosition' | String | V
-alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+alg_list | [Alg](#alg) array | List<Object> | V | 
 ref_from | 參考來源，可設定為 f_categ_info、w_categ_info 或 ref_info<br/>預設值為 "ref_info" | String | 
 num_of_ref_info_item | 參考 ref_info 項目的數量<br/>預設值為 Integer.MAX_VALUE | int | 
 random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目，true 為隨機<br/>預設值為 true | boolean | 
@@ -336,7 +336,7 @@ weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此�
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'FavorCategory' | String | V
-alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+alg_list | [Alg](#alg) array | List<Object> | V | 
 num_of_ref_fc | 參考偏好類別數量<br/>預設值為 Integer.MAX_VALUE | int |
 random_fc_order | 隨機或依排順序選取偏好類別，true 為隨機<br/>預設值為 true | boolean | 
 weight_of_alg_rec_gids_size | 每個演算法推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
@@ -352,7 +352,7 @@ max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'FavoriteCategory' | String | V
-alg_list | [Alg](https://github.com/VenRaaS/rec-api/wiki/Rec_logic#alg) array | List<Object> | V | 
+alg_list | [Alg](#alg) array | List<Object> | V | 
 category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
 
 
