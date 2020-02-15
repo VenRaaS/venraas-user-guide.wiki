@@ -24,7 +24,7 @@
   * [WhiteCategory](#logic-whitecategory)  => replace by CurrentPosition
   * [FavorCategory](#logic-favorcategory)  => replace by CurrentPosition
 
-* [詳細說明](#詳細說明)
+* [補充說明](#補充說明)
   * [VIG 隨機換位機制](#vig-隨機換位機制)
 
 
@@ -427,7 +427,7 @@ alg_list | [Alg](#alg) array | List<Object> | V |
 category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
 
 
-## 詳細說明
+## 補充說明
 
 ### VIG 隨機換位機制
 VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
