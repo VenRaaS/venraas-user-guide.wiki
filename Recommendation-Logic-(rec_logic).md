@@ -210,6 +210,8 @@ VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推
 
 ## Alg
 
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)
+
 ### Alg 'I2I_Model'
 
 #### 演算法說明
