@@ -78,24 +78,6 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
             "sort_by_socre":false
          },
          {
-            "logic_name":"ClickStream",
-            "num_of_ref_cs":5,
-            "alg_list":[
-               {
-                  "ref_model":"cooc_pn",
-                  "weight":1,
-                  "alg_name":"I2I_Model",
-                  "random_by_vig":false
-               }
-            ],
-            "weight_of_alg_rec_gids_size":1.5,
-            "sort_by_socre":false,
-            "insert_cs_item_to_rec_items_first":true,
-            "cs_must_in_current_categ_code":false,
-            "use_all_alg_rec_gids":false,
-            "random_cs_order":true
-         },
-         {
             "logic_name":"WhiteCategory",
             "weight_of_alg_rec_gids_size":1.5
          },
