@@ -293,9 +293,9 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Logic 'ClickStream'
 
 #### 邏輯說明
-參考使用者的線上歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
-...
-根據參數傳入之 ven_guid 或 uid，找到此 user 的其他 ven_guid，參考跨裝置的歷程 (User Alignment)，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)<br/>
+參考使用者的線上瀏覽歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+...<br/>
+根據參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
 
 
 #### 參數
