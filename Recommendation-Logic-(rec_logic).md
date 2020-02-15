@@ -37,8 +37,8 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
 TODO: <br/>
-1. 參數 -> 傳入參數<br/>
-2. 參數 -> rec api 傳入參數<br/>
+1. 參數名稱 -> 邏輯參數名稱<br/>
+2. 傳入參數 -> rec api 傳入參數<br/>
 3. 用實際例子當例子<br/>
 4. VIG random 放到下面，進階說明<br/>
 ...<br/>
