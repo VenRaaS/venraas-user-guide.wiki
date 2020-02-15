@@ -212,6 +212,77 @@ VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推
 ```
 
 
+## Alg
+
+### Alg 'I2I_Model'
+
+#### 演算法說明
+參考 key 為 gid 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
+gid1 -> gid2, gid3, gid4<br/>
+gid5 -> gid6, gid7, gid8<br/>
+...
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+alg_name | 必須設定為 'I2I_Model' | String | V
+ref_model | 參考的 model (MS model name) e.g. 'cooc_i2i' / 'content_i2i' / etc. | String | V
+weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
+random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
+
+
+### Alg 'C2I_Model'
+
+#### 演算法說明
+參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
+categ_code1 -> gid2, gid3, gid4<br/>
+categ_code5 -> gid6, gid7, gid8<br/>
+...
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+alg_name | 必須設定為 'CP2I_Model' | String | V
+ref_model | 參考的 model (MS model name) e.g. 'tp' / 'tpm' / etc. | String | V
+weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
+random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
+
+
+### Alg 'CP2I_Model'
+
+#### 演算法說明
+參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
+categ_code1 -> gid2, gid3, gid4<br/>
+categ_code5 -> gid6, gid7, gid8<br/>
+...
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+alg_name | 必須設定為 'CP2I_Model' | String | V
+ref_model | 參考的 model (MS model name) e.g. 'tp' / 'tpm' / etc. | String | V
+weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
+random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
+
+
+### Alg 'U2I_Model'
+
+#### 演算法說明
+參考 key 為 uid 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
+uid1 -> gid2, gid3, gid4<br/>
+uid5 -> gid6, gid7, gid8<br/>
+...
+
+#### 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+alg_name | 必須設定為 'U2I_Model' | String | V
+ref_model | 參考的 model (MS model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | String | V
+weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
+random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
+
+
+
 
 ## Logic
 
@@ -341,73 +412,3 @@ max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (
 logic_name | 必須設定為 'FavoriteCategory' | String | V
 alg_list | [Alg](#alg) array | List<Object> | V | 
 category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
-
-
-## Alg
-
-### Alg 'I2I_Model'
-
-#### 演算法說明
-參考 key 為 gid 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
-gid1 -> gid2, gid3, gid4<br/>
-gid5 -> gid6, gid7, gid8<br/>
-...
-
-#### 參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-alg_name | 必須設定為 'I2I_Model' | String | V
-ref_model | 參考的 model (MS model name) e.g. 'cooc_i2i' / 'content_i2i' / etc. | String | V
-weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
-random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
-
-
-### Alg 'C2I_Model'
-
-#### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
-categ_code1 -> gid2, gid3, gid4<br/>
-categ_code5 -> gid6, gid7, gid8<br/>
-...
-
-#### 參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model (MS model name) e.g. 'tp' / 'tpm' / etc. | String | V
-weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
-random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
-
-
-### Alg 'CP2I_Model'
-
-#### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
-categ_code1 -> gid2, gid3, gid4<br/>
-categ_code5 -> gid6, gid7, gid8<br/>
-...
-
-#### 參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model (MS model name) e.g. 'tp' / 'tpm' / etc. | String | V
-weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
-random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
-
-
-### Alg 'U2I_Model'
-
-#### 演算法說明
-參考 key 為 uid 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
-uid1 -> gid2, gid3, gid4<br/>
-uid5 -> gid6, gid7, gid8<br/>
-...
-
-#### 參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-alg_name | 必須設定為 'U2I_Model' | String | V
-ref_model | 參考的 model (MS model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | String | V
-weight | 設定 model 推薦項目 score 的權重 (用於 emsemble 調整)<br/>預設值為 1 | double |
-random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
