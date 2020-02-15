@@ -4,6 +4,7 @@
   * [Rec_logic 的成員 - Alg 及 Logic](#rec_logic-的成員---alg-及-logic)
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
+  * [VIG 隨機換位機制](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
   * [進階用法](#進階用法)
     * [Ensemble](#ensemble)
     * [Tag Re-Order](#tag-re-order)
@@ -118,6 +119,12 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
 依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Logic。<br/>
 ...
+
+
+### VIG 隨機換位機制
+VIG 是指 Very Important Good，VIG 隨機換位機制會調整 model 推薦項目的順序，若商品是 VIG，會有較高的機率被重新排到 model 的前面。<br/>
+...
+
 
 
 ### 進階用法
