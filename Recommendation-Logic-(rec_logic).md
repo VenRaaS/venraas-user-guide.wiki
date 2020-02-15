@@ -109,7 +109,7 @@ Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提�
 ```
 (1) 選擇使用 Logic 'CurrentItem'<br/>
 (2) 選擇使用 Alg 'I2I_Model'<br/>
-(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定 -------------- (4)<br/>
+(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定<br/>
 (4) Alg 有相關參數可做調整<br/>
 (5) Logic 有相關參數可做調整<br/>
 (6) Rec_logic 有相關參數可做調整<br/>
