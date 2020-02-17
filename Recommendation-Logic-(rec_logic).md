@@ -106,7 +106,7 @@ TODO: <br/>
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
 依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Logic。<br/>
 ...<br/>
-以下圖為例，topk 設為 12，topk 數量 / 參考的 model 數量 = 12 / 3 = 4，無條件進位取 4，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的推薦項目有 12 個 (topk = 12)，依序為 gid11、gid12、gid13、gid14、gid21、gid22、gid23、gid 24、gid31、gid32、gid33 及 gid34。
+以下圖為例，topk 設為 12，參考的 model 數量為 3 個，採平均分配的方式決定每個 model 參考的 rec_gids 數量，即 12 / 3 = 4 (無條件進位取 4)，每個 model 會參考 4 個 rec_gids，最後會被推薦出來的推薦項目有 12 個 (topk = 12)，依序為 gid11、gid12、gid13、gid14、gid21、gid22、gid23、gid 24、gid31、gid32、gid33 及 gid34。
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)
 
