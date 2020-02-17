@@ -58,25 +58,21 @@ TODO: <br/>
                {
                   "alg_name":"I2I_Model", ----------------------- (2)
                   "ref_model":"cooc_pn", ------------------------ (3)
-                  "weight":1, ----------------------------------- (4)
-                  "random_by_vig":false
+                  "random_by_vig":false ------------------------- (4)
                },
                {
                   "alg_name":"I2I_Model",
                   "ref_model":"content_i2i",
-                  "weight":1,
                   "random_by_vig":false
                },
                {
                   "alg_name":"C2I_Model",
                   "ref_model":"tp",
-                  "weight":1,
                   "is_random_by_vig":false
                },
                {
-                  "ref_model":"tp",
-                  "weight":1,
                   "alg_name":"CP2I_Model",
+                  "ref_model":"tp",
                   "is_random_by_vig":false
                }
             ],
@@ -131,13 +127,13 @@ TODO: <br/>
                {
                   "alg_name":"C2I_Model", ----------------------- (5)
                   "ref_model":"tp", ----------------------------- (6)
-                  "weight":1, ----------------------------------- (7)
+                  "weight":1,
                   "is_random_by_vig":false
                }
             ],
-            "use_all_alg_rec_gids":true, ------------------------ (8)
-            "weight_of_alg_rec_gids_size":15, ------------------- (9)
-            "sort_by_score":false ------------------------------- (10)
+            "use_all_alg_rec_gids":true, ------------------------ (7)
+            "weight_of_alg_rec_gids_size":15, ------------------- (8)
+            "sort_by_score":false ------------------------------- (9)
          },
          {
             "logic_name":"WhiteCategory",
@@ -146,8 +142,7 @@ TODO: <br/>
          {
             "logic_name":"GlobalTP"
          }
-      ],
-      "filter_out_non_repurchase_items": true
+      ]
    }
 }
 ```
