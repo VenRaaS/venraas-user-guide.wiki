@@ -35,7 +35,7 @@
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 Rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - Alg 及 Logic
-Alg 是推薦演算法，會從後端 Redis 資料庫讀取 model 資料，根據演算法邏輯產生「Alg 推薦項目 (rec_gids)」，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定；Logic 是推薦邏輯，可結合多種 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，Logic 也提供了其他相關參數可做設定。Rec_logic 內可使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 內可使用多個 Alg，透過參數 'alg_list' 設定，Rec_logic 本身也提供了相關參數可做設定。<br/>
+Alg 是推薦演算法，會從後端資料庫讀取 model 資料，根據演算法邏輯產生「Alg 推薦項目 (rec_gids)」，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定；Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，Logic 也提供了其他相關參數可做設定。一個 Rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，Rec_logic 本身也提供了相關參數可做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -102,7 +102,7 @@ TODO: <br/>
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
 依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Logic。<br/>
 ...<br/>
-以下圖為例，topk 設為 10，參考的 model 數量為 3，採平均分配的方式決定每個 model 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 model 會參考 4 個 rec_gids，最後會被推薦出來的推薦項目有 10 個 (topk = 10)，依序為 gid11、gid12、gid13、gid14、gid21、gid22、gid23、gid 24、gid31 及 gid32。
+以下圖為例，topk 設為 10，參考的 model 數量為 3，採平均分配的方式決定每個 model 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 model 會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 gid11、gid12、gid13、gid14、gid21、gid22、gid23、gid 24、gid31 及 gid32。
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)
 
@@ -423,7 +423,7 @@ category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
 ## 補充說明
 
 ### 推薦項目數量加成機制
-有些原因會造成 model 的推薦項目無法被使用，例如 avai_ 被設定為 0 或是推薦項目不存在於 goods 資料表，可以用參數 'weight_of_topk' 或 'weight_of_alg_rec_gids_size' 加大參考推薦項目數量。以下圖為例，topk 設為 8，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.5，且 gid13 及 gid21 無法被使用，topk * weight_of_topk = 8 * 1.5 = 12，加大後的 topk 數量 / 參考的 model 數量 = 12 / 3 = 4，無條件進位取 4，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的推薦項目有 8 個 (topk = 8)，依序為 gid11、gid12、gid14、gid22、gid23、gid 24、gid31 及 gid32。
+有些原因會造成 model 的推薦項目無法被使用，例如 avai_ 被設定為 0 或是推薦項目不存在於 goods 資料表，可以用參數 'weight_of_topk' 或 'weight_of_alg_rec_gids_size' 加大參考推薦項目數量。以下圖為例，topk 設為 8，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.5，且 gid13 及 gid21 無法被使用，topk * weight_of_topk = 8 * 1.5 = 12，加大後的 topk 數量 / 參考的 model 數量 = 12 / 3 = 4 (無條件進位取 4)，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 8 個 (topk = 8)，依序為 gid11、gid12、gid14、gid22、gid23、gid 24、gid31 及 gid32。
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example4.JPG)
 
