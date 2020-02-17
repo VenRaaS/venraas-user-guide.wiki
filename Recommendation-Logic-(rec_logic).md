@@ -81,7 +81,7 @@ TODO: <br/>
                }
             ],
             "weight_of_alg_rec_gids_size":1.5, ------------------ (5)
-            "sort_by_socre":false
+            "sort_by_score":false
          },
          {
             "logic_name":"WhiteCategory",
@@ -91,7 +91,7 @@ TODO: <br/>
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_non_repurchase_items": true  ------------------ (6)
+      "filter_out_non_repurchase_items": true ------------------- (6)
    }
 }
 ```
@@ -118,38 +118,26 @@ TODO: <br/>
 ```
 {
    "rec_logic":{
-      "filter_out_last_7_day_bought_items":false,
-      "filter_out_last_60_unfav_items":false,
       "logic_list":[
          {
-            "sort_by_score":true,
-            "logic_name":"ClickStream",
-            "num_of_ref_cs":8,
+            "logic_name":"CurrentItem", ------------------------- (1)
             "alg_list":[
                {
-                  "model_type":"cooc_pn",
-                  "weight":1,
-                  "alg_name":"I2I_Model"
+                  "alg_name":"I2I_Model", ----------------------- (2)
+                  "ref_model":"cooc_pn", ------------------------ (3)
+                  "weight":1, ----------------------------------- (4)
+                  "random_by_vig":false
                },
                {
-                  "model_type":"tp",
-                  "weight":1,
-                  "alg_name":"C2I_Model"
-               },
-               {
-                  "model_type":"tp",
-                  "weight":1,
-                  "alg_name":"CP2I_Model"
+                  "alg_name":"C2I_Model", ----------------------- (5)
+                  "ref_model":"tp", ----------------------------- (6)
+                  "weight":1, ----------------------------------- (7)
+                  "is_random_by_vig":false
                }
             ],
-            "weight_of_alg_rec_gids_size":15,
-            "insert_cs_item_to_rec_items_first":true,
-            "cs_must_in_current_categ_code":false,
-            "random_cs_pool_order":true,
-            "use_all_alg_rec_gids":true,
-            "group_category_code_le":"3",
-            "max_size_of_rec_item_per_group":5,
-            "random_ref_cs_order":false
+            "use_all_alg_rec_gids":true, ------------------------ (8)
+            "weight_of_alg_rec_gids_size":15, ------------------- (9)
+            "sort_by_score":false ------------------------------- (10)
          },
          {
             "logic_name":"WhiteCategory",
@@ -159,10 +147,16 @@ TODO: <br/>
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_non_repurchase_items":true
+      "filter_out_non_repurchase_items": true
    }
 }
 ```
+(1) 選擇使用 Logic 'CurrentItem'<br/>
+(2) 選擇使用 Alg 'I2I_Model'<br/>
+(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定<br/>
+(4) Alg 有相關參數可做調整<br/>
+(5) Logic 有相關參數可做調整<br/>
+(6) Rec_logic 有相關參數可做調整<br/>
 
 #### Tag Re-Order
 參考 Tag 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
