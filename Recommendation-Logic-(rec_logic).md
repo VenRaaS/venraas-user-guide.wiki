@@ -108,7 +108,7 @@ TODO: <br/>
 ...<br/>
 以下圖為例，topk 設為 12，topk 數量 / 參考的 model 數量 = 12 / 3 = 4，無條件進位取 4，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的推薦項目有 12 個 (topk = 12)，依序為 gid11、gid12、gid13、gid14、gid21、gid22、gid23、gid 24、gid31、gid32、gid33 及 gid34。
 
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example4.JPG)
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)
 
 
 ### 進階用法
