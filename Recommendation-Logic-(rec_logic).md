@@ -349,7 +349,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 ### Logic 'CurrentPosition'
 
 #### 邏輯說明
-參考目前頁面的資訊產生推薦項目，可透過參數 f_categ_info、w_categ_info 或 ref_info 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+參考目前頁面的資訊產生推薦項目，可透過參數 f_categ_info、w_categ_info 或 ref_info 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。每個 Alg 會同時參考多個 ref_info 項目，每個 ref_info 項目的推薦項目數量採平均分配的方式<br/>
 
 #### 參數
 參數名稱 | 說明 | 型態 | 必填 
