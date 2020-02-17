@@ -35,7 +35,7 @@
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 Rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - Alg 及 Logic
-Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提供了相關參數可做設定；Logic 是推薦邏輯，可結合多種 Alg 依照特定邏輯產生出推薦項目，也提供了相關參數可做設定。Rec_logic 內可使用多個 Logic，透過參數 'logic_list' 設定；每個 Logic 內可使用多個 Alg，透過參數 'alg_list' 設定。Rec_logic 本身也提供了相關參數可做設定。<br/>
+Alg 是推薦演算法，關聯到後端 Redis 資料庫的 model 資料，提供了相關參數可做設定；Logic 是推薦邏輯，可結合多種 Alg 依照特定邏輯產生出推薦項目，也提供了相關參數可做設定。Rec_logic 內可使用多個 Logic，透過參數 'logic_list' 設定；每個 Logic 內可使用多個 Alg，透過參數 'alg_list' 設定。Rec_logic 本身也提供了相關參數可做設定。Alg 會從後端 Redis 資料庫讀取 model 資料，根據特定演算法邏輯產生「Alg 推薦項目 (rec_gids)」，參考的 model 可從 Alg 參數 'ref_model' 做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -93,7 +93,7 @@ TODO: <br/>
 ```
 (1) 選擇使用 Logic 'CurrentItem'<br/>
 (2) 選擇使用 Alg 'I2I_Model'<br/>
-(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定<br/>
+(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model<br/>
 (4) Alg 有相關參數可做調整<br/>
 (5) Logic 有相關參數可做調整<br/>
 (6) Rec_logic 有相關參數可做調整<br/>
@@ -102,7 +102,7 @@ TODO: <br/>
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
 依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Logic。<br/>
 ...<br/>
-以下圖為例，topk 設為 10，參考的 model 數量為 3 個，採平均分配的方式決定每個 model 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 model 會參考 4 個 rec_gids，最後會被推薦出來的推薦項目有 10 個 (topk = 10)，依序為 gid11、gid12、gid13、gid14、gid21、gid22、gid23、gid 24、gid31 及 gid32。
+以下圖為例，topk 設為 10，參考的 model 數量為 3，採平均分配的方式決定每個 model 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 model 會參考 4 個 rec_gids，最後會被推薦出來的推薦項目有 10 個 (topk = 10)，依序為 gid11、gid12、gid13、gid14、gid21、gid22、gid23、gid 24、gid31 及 gid32。
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)
 
