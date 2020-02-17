@@ -25,6 +25,7 @@
   * [FavorCategory](#logic-favorcategory)  => replace by CurrentPosition
 
 * [補充說明](#補充說明)
+  * [推薦項目數量加成機制](#推薦項目數量加成機制)
   * [VIG 隨機換位機制](#vig-隨機換位機制)
 
 
@@ -429,11 +430,14 @@ category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
 
 ## 補充說明
 
-### VIG 隨機換位機制
-VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
-
-
 ### 推薦項目數量加成機制
 有些原因會造成 model 的推薦項目無法被使用，例如 avai_ 被設定為 0 或是推薦項目不存在於 goods 資料表，可以用參數 'weight_of_topk' 或 'weight_of_alg_rec_gids_size' 加大參考推薦項目數量。以下圖舉例來說，topk 設為 8，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.5，且 gid13 及 gid21 無法被使用，topk * weight_of_topk = 8 * 1.5 = 12，12 / 3 = 4 無條件進位取 4，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的推薦項目有 8 個 (topk = 8)，依序為 gid11、gid12、gid14、gid22、gid23、gid 24、gid31 及 gid32。
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example4.JPG)
+
+
+### VIG 隨機換位機制
+VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
+
+
+
