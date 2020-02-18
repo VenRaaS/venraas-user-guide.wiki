@@ -39,12 +39,6 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏�
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
-TODO: <br/>
-1. 參數名稱 -> 邏輯參數名稱<br/>
-2. 傳入參數 -> rec api 傳入參數<br/>
-3. 用實際例子當例子<br/>
-...<br/>
-
 
 ### 一個 Rec_logic 範例
 ```
@@ -431,3 +425,12 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 
 ### VIG 隨機換位機制
 VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
+
+
+<br/>
+<br/>
+TODO: <br/>
+1. 參數名稱 -> 邏輯參數名稱<br/>
+2. 傳入參數 -> rec api 傳入參數<br/>
+3. 用實際例子當例子<br/>
+...<br/>
