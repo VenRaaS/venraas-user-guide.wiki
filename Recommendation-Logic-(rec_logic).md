@@ -35,7 +35,7 @@
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic
-Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 是推薦演算法，根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Logic 也提供了相關參數可做設定。一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
+Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Logic 也提供了相關參數可做設定。一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -195,7 +195,7 @@ Rec API 會依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使�
 
 ## 演算法 Alg
 
-Alg 是推薦演算法，會從後端資料庫讀取 model 資料，根據演算法邏輯產生 rec_gids，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定。<br/>
+Alg 會從後端資料庫讀取 model 資料，根據演算法邏輯產生 rec_gids，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定。<br/>
 
 ### Alg 'I2I_Model'
 
@@ -278,7 +278,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 邏輯-logic
 ## 邏輯 Logic
-Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。<br/>
+Logic 可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。<br/>
 
 ### Logic 'ClickStream'
 
