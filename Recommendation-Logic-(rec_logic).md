@@ -195,7 +195,7 @@ Rec API 會依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使�
 
 ## 演算法 Alg
 
-Alg 是推薦演算法，會從後端資料庫讀取 model 資料，根據演算法邏輯產生「Alg 推薦項目 (rec_gids)」，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定。<br/>
+Alg 是推薦演算法，會從後端資料庫讀取 model 資料，根據演算法邏輯產生 rec_gids，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定。<br/>
 
 以下圖為例，topk 設為 10，參考的 model 數量為 3，採平均分配的方式決定每個 model 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 model 會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
 
