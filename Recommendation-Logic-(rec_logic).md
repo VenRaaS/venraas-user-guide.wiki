@@ -206,6 +206,10 @@ TODO: <br/>
 
 ## 演算法 Alg
 
+依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+以下圖為例，topk 設為 10，參考的 model 數量為 3，採平均分配的方式決定每個 model 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 model 會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。
+
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)
 
 ### Alg 'I2I_Model'
