@@ -8,21 +8,21 @@
     * [Ensemble](#ensemble)
     * [Tag Re-Order](#tag-re-order)
 
-* [演算法 Alg](#alg)
+* [演算法 Alg](#演算法-alg)
   * [I2I_Model](#alg-i2i_model)
   * [C2I_Model](#alg-c2i_model)
   * [CP2I_Model](#alg-cp2i_model)
   * [U2I_Model](#alg-u2i_model)   
 
-* [邏輯 Logic](#logic)
+* [邏輯 Logic](#邏輯-logic)
   * [ClickStream](#logic-clickstream)
   * [CurrentItem](#logic-currentitem)
+  * [WhiteCategory](#logic-whitecategory)
+  * [FavorCategory](#logic-favorcategory)
   * [CurrentPosition](#logic-currentposition)
-  * [FavoriteCategory](#logic-favoritecategory)
   * [GlobalTP](#logic-globaltp)
   * [Group_FavorCateg](#logic-group_favorcateg)
-  * [WhiteCategory](#logic-whitecategory)  => replace by CurrentPosition
-  * [FavorCategory](#logic-favorcategory)  => replace by CurrentPosition
+  * [FavoriteCategory](#logic-favoritecategory)
 
 * [補充說明](#補充說明)
   * [推薦項目數量加成機制](#推薦項目數量加成機制)
