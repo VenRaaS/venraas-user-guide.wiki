@@ -319,9 +319,9 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 ### Logic 'CurrentItem'
 
 #### 邏輯說明
-參考目前頁面的資訊產生推薦項目，可透過參數 gid、category_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+參考目前頁面的資訊產生推薦項目，可透過參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
 <br/>
-邏輯參考 Alg 的方式以下圖為例，topk 設為 10，先參考 Rec API 傳入參數 'gid' 產生 I2I_Model 的 rec_gids，若不足 10 個 rec_items 再參考 Rec API 傳入參數 'categ_code' 產生 C2I_Model 的 rec_gids，若依然不足 10 個 rec_items 將再參考 Rec API 傳入參數 'categ_code' 產生 CP2I_Model 的 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。.....<br/>
+邏輯參考 Alg 的方式以下圖為例，topk 設為 10，參考 Rec API 傳入之參數(例如，gid 或是 categ_code)，使用 Alg1 產生 10 個 rec_gids (實際 model rules 只有 4 個)，若不足 10 個 rec_gids，再使用 Alg2 產生 10 個 rec_gids (實際 model rules 只有 4 個)，若再不足 10 個 rec_gids，將再使用 Alg3 產生 10 個 rec_gids (實際 model rules 只有 4 個)，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
 
