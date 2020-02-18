@@ -43,7 +43,6 @@ TODO: <br/>
 1. 參數名稱 -> 邏輯參數名稱<br/>
 2. 傳入參數 -> rec api 傳入參數<br/>
 3. 用實際例子當例子<br/>
-4. 首頁樓層只講用歷程來產生推薦，不講 group_sort & feat_rank<br/>
 ...<br/>
 
 
@@ -314,8 +313,8 @@ insert_cs_item_to_rec_items_first | 推薦清單中是否包含歷程本身<br/>
 max_size_of_rec_item_per_op | 限制每個歷程參考每個model可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
 use_all_alg_rec_gids | 是否參考 model 的所有推薦項目 (false為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)<br/>預設值為 false | boolean | 
 weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
-group_category_code_le | 參考第3層的category_code進行grouping<br/>預設值為 "" | String | 
-max_size_of_rec_item_per_group | 限制每個group的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
+group_category_code_le | 參考第幾層的 category_code 進行 grouping<br/>預設值為 "" ("" 表示不做 grouping) | String | 
+max_size_of_rec_item_per_group | 限制每個 group 的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 key_tag_list_score_weight | key tag score 權重<br/>預設值為 100 | double |  
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
@@ -370,7 +369,7 @@ logic_name | 必須設定為 'GlobalTP' | String | V
 ### Logic 'Group_FavorCateg'
 
 #### 邏輯說明
-參考使用者的線上歷程產生首頁樓層推薦，樓層推薦包含樓層的排序及各樓層的推薦商品。<br/>
+參考使用者的線上歷程產生樓層推薦，樓層推薦包含樓層的排序及各樓層的推薦商品。樓層的排序會參考使用者的短期歷程(近15步商品頁及分類頁)及長期歷程(歷程資料庫中的所有歷程)進行統整，將使用者最常瀏覽的類別排到樓層的最上方。各樓層的推薦商品會推薦樓層下類別的Top-Popular商品。....首頁樓層只講用歷程來產生推薦，不講 group_sort & feat_rank<br/>
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -417,7 +416,7 @@ max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (
 --- | --- | --- | --- 
 logic_name | 必須設定為 'FavoriteCategory' | String | V
 alg_list | [Alg](#alg) array | List<Object> | V | 
-category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
+category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 
 
 ## 補充說明
