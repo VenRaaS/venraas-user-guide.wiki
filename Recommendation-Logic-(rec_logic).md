@@ -253,7 +253,7 @@ Logic 可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透�
 <br/>
 歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
 <br/>
-邏輯參考 Alg 的方式以下圖為例，topk 設為 8，從歷程池參考的歷程數量為 2，Alg1 同時參考 2 個歷程，採平均分配的方式決定每個歷程參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個歷程會參考 4 個 rec_gids，若不足 6 個 rec_gids，以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 會有 8 個 (topk = 8)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid31。<br/>
+邏輯參考 Alg 的方式以下圖為例，topk 設為 8，從歷程池參考的歷程數量為 2，Alg1 同時參考 2 個歷程，採平均分配的方式決定每個歷程參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個歷程會參考 4 個 rec_gids，若不足 8 個 rec_gids，以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 會有 8 個 (topk = 8)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid31。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example6.JPG)<br/>
 
