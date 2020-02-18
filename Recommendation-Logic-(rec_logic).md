@@ -4,9 +4,6 @@
   * [Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic](#rec_logic-的成員---演算法-alg-與-邏輯-logic)
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
-  * [進階用法](#進階用法)
-    * [Ensemble](#ensemble)
-    * [Tag Re-Order](#tag-re-order)
 
 * [演算法 Alg](#演算法-alg)
   * [I2I_Model](#alg-i2i_model)
@@ -23,6 +20,10 @@
   * [GlobalTP](#logic-globaltp)
   * [Group_FavorCateg](#logic-group_favorcateg)
   * [FavoriteCategory](#logic-favoritecategory)
+
+* [進階用法](#進階用法)
+  * [Ensemble](#ensemble)
+  * [Tag Re-Order](#tag-re-order)
 
 * [補充說明](#補充說明)
   * [推薦項目數量加成機制](#推薦項目數量加成機制)
@@ -93,104 +94,6 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏�
 
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
 Rec API 會依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的 rec_items，便會停止參考後續的 Logic。<br/>
-
-
-### 進階用法
-
-#### Ensemble
-結合多個 model 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
-```
-{
-   "rec_logic":{
-      "logic_list":[
-         {
-            "logic_name":"CurrentItem", ------------------------- (1)
-            "alg_list":[
-               {
-                  "alg_name":"I2I_Model", ----------------------- (2)
-                  "ref_model":"cooc_pn", ------------------------ (3)
-                  "weight":1, ----------------------------------- (4)
-                  "random_by_vig":false
-               },
-               {
-                  "alg_name":"C2I_Model", ----------------------- (5)
-                  "ref_model":"tp", ----------------------------- (6)
-                  "weight":1,
-                  "is_random_by_vig":false
-               }
-            ],
-            "use_all_alg_rec_gids":true, ------------------------ (7)
-            "weight_of_alg_rec_gids_size":15, ------------------- (8)
-            "sort_by_score":false ------------------------------- (9)
-         },
-         {
-            "logic_name":"WhiteCategory",
-            "weight_of_alg_rec_gids_size":1.5
-         },
-         {
-            "logic_name":"GlobalTP"
-         }
-      ]
-   }
-}
-```
-(1) 選擇使用 Logic 'CurrentItem'<br/>
-(2) 選擇使用 Alg 'I2I_Model'<br/>
-(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定<br/>
-(4) Alg 有相關參數可做調整<br/>
-(5) Logic 有相關參數可做調整<br/>
-(6) Rec_logic 有相關參數可做調整<br/>
-
-#### Tag Re-Order
-參考 Tag 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
-```
-{
-   "rec_logic":{
-      "filter_out_last_7_day_bought_items":false,
-      "filter_out_last_60_unfav_items":false,
-      "logic_list":[
-         {
-            "sort_by_score":true,
-            "logic_name":"ClickStream",
-            "num_of_ref_cs":8,
-            "alg_list":[
-               {
-                  "model_type":"cooc_pn",
-                  "weight":1,
-                  "alg_name":"I2I_Model"
-               },
-               {
-                  "model_type":"tp",
-                  "weight":1,
-                  "alg_name":"C2I_Model"
-               },
-               {
-                  "model_type":"tp",
-                  "weight":1,
-                  "alg_name":"CP2I_Model"
-               }
-            ],
-            "weight_of_alg_rec_gids_size":15,
-            "insert_cs_item_to_rec_items_first":true,
-            "cs_must_in_current_categ_code":false,
-            "random_cs_pool_order":true,
-            "use_all_alg_rec_gids":true,
-            "group_category_code_le":"3",
-            "max_size_of_rec_item_per_group":5,
-            "random_ref_cs_order":false
-         },
-         {
-            "logic_name":"WhiteCategory",
-            "weight_of_alg_rec_gids_size":1.5
-         },
-         {
-            "logic_name":"GlobalTP"
-         }
-      ],
-      "filter_out_non_repurchase_items":true
-   }
-}
-```
 
 
 ## 演算法 Alg
@@ -416,6 +319,110 @@ max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (
 logic_name | 必須設定為 'FavoriteCategory' | String | V
 alg_list | [Alg](#alg) array | List<Object> | V | 
 category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
+
+
+
+
+### 進階用法
+
+#### Ensemble
+結合多個 model 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
+```
+{
+   "rec_logic":{
+      "logic_list":[
+         {
+            "logic_name":"CurrentItem", ------------------------- (1)
+            "alg_list":[
+               {
+                  "alg_name":"I2I_Model", ----------------------- (2)
+                  "ref_model":"cooc_pn", ------------------------ (3)
+                  "weight":1, ----------------------------------- (4)
+                  "random_by_vig":false
+               },
+               {
+                  "alg_name":"C2I_Model", ----------------------- (5)
+                  "ref_model":"tp", ----------------------------- (6)
+                  "weight":1,
+                  "is_random_by_vig":false
+               }
+            ],
+            "use_all_alg_rec_gids":true, ------------------------ (7)
+            "weight_of_alg_rec_gids_size":15, ------------------- (8)
+            "sort_by_score":false ------------------------------- (9)
+         },
+         {
+            "logic_name":"WhiteCategory",
+            "weight_of_alg_rec_gids_size":1.5
+         },
+         {
+            "logic_name":"GlobalTP"
+         }
+      ]
+   }
+}
+```
+(1) 選擇使用 Logic 'CurrentItem'<br/>
+(2) 選擇使用 Alg 'I2I_Model'<br/>
+(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定<br/>
+(4) Alg 有相關參數可做調整<br/>
+(5) Logic 有相關參數可做調整<br/>
+(6) Rec_logic 有相關參數可做調整<br/>
+
+#### Tag Re-Order
+參考 Tag 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
+```
+{
+   "rec_logic":{
+      "filter_out_last_7_day_bought_items":false,
+      "filter_out_last_60_unfav_items":false,
+      "logic_list":[
+         {
+            "sort_by_score":true,
+            "logic_name":"ClickStream",
+            "num_of_ref_cs":8,
+            "alg_list":[
+               {
+                  "model_type":"cooc_pn",
+                  "weight":1,
+                  "alg_name":"I2I_Model"
+               },
+               {
+                  "model_type":"tp",
+                  "weight":1,
+                  "alg_name":"C2I_Model"
+               },
+               {
+                  "model_type":"tp",
+                  "weight":1,
+                  "alg_name":"CP2I_Model"
+               }
+            ],
+            "weight_of_alg_rec_gids_size":15,
+            "insert_cs_item_to_rec_items_first":true,
+            "cs_must_in_current_categ_code":false,
+            "random_cs_pool_order":true,
+            "use_all_alg_rec_gids":true,
+            "group_category_code_le":"3",
+            "max_size_of_rec_item_per_group":5,
+            "random_ref_cs_order":false
+         },
+         {
+            "logic_name":"WhiteCategory",
+            "weight_of_alg_rec_gids_size":1.5
+         },
+         {
+            "logic_name":"GlobalTP"
+         }
+      ],
+      "filter_out_non_repurchase_items":true
+   }
+}
+```
+
+
+
+
 
 
 ## 補充說明
