@@ -118,10 +118,13 @@ redis-node-01:6379> scan 0 match *i2i* count 100
     9) "[\"com_mod_20200101\",\"i2i_test\",\"gid9\"]"
 redis-node-01:6379>
 ```
-<br/>
-一條 model rule 的資料範例如下：<br/>
-<br/>
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)<br/>
+
+一條 model rule 的資料範例如下：
+```
+redis-node-01:6379> lrange "[\"com_mod_20200101\",\"i2i_test\",\"gid3\"]" 0 -1
+1) "{\"indicators_raw\": \"rec_gid31:94.9,rec_gid32:94.5,rec_gid33:94.4,rec_gid34:94.2,rec_gid35:93.9,rec_gid36:93.8\"}"
+redis-node-01:6379>
+```
 
 #### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -136,12 +139,27 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 #### 演算法說明
 參考 key 為 category_code 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
-<br/>
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
-<br/>
-一條 model rule 的資料範例如下：<br/>
-<br/>
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example3.JPG)<br/>
+```
+redis-node-01:6379> scan 0 match *tp* count 100
+1) "666"
+2)  1) "[\"com_mod_20200101\",\"tp\",\"categ_code1\"]"
+    2) "[\"com_mod_20200101\",\"tp\",\"categ_code2\"]"
+    3) "[\"com_mod_20200101\",\"tp\",\"categ_code3\"]"
+    4) "[\"com_mod_20200101\",\"tp\",\"categ_code4\"]"
+    5) "[\"com_mod_20200101\",\"tp\",\"categ_code5\"]"
+    6) "[\"com_mod_20200101\",\"tp\",\"categ_code6\"]"
+    7) "[\"com_mod_20200101\",\"tp\",\"categ_code7\"]"
+    8) "[\"com_mod_20200101\",\"tp\",\"categ_code8\"]"
+    9) "[\"com_mod_20200101\",\"tp\",\"categ_code9\"]"
+redis-node-01:6379>
+```
+
+一條 model rule 的資料範例如下：
+```
+redis-node-01:6379> lrange "[\"com_mod_20200101\",\"tp\",\"categ_code3\"]" 0 -1
+1) "{\"indicators_raw\": \"rec_gid31:94.9,rec_gid32:94.5,rec_gid33:94.4,rec_gid34:94.2,rec_gid35:93.9,rec_gid36:93.8\"}"
+redis-node-01:6379>
+```
 
 #### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
