@@ -36,7 +36,7 @@
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic
-Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 會根據演算法邏輯產生「演算法推薦項目 (alg_rec_items)」，Alg 提供了相關參數可做設定。Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (logic_rec_items)」，Logic 也提供了相關參數可做設定。一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
+Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Logic 也提供了相關參數可做設定。一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -93,17 +93,17 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏�
 
 
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
-Rec API 會依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的 logic_rec_items，便會停止參考後續的 Logic。<br/>
+Rec API 會依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的 rec_items，便會停止參考後續的 Logic。<br/>
 
 
 ## 演算法 Alg
 
-Alg 會從後端資料庫讀取 model 資料，根據演算法邏輯產生 alg_rec_items，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定。<br/>
+Alg 會從後端資料庫讀取 model 資料，根據演算法邏輯產生 rec_gids，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定。<br/>
 
 ### Alg 'I2I_Model'
 
 #### 演算法說明
-參考 key 為 gid 且 value 為 gid list 的 model 產生 alg_rec_items，一個 model 包含多筆 model rules，資料範例如下：<br/>
+參考 key 為 gid 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
 <br/>
@@ -123,7 +123,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'C2I_Model'
 
 #### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生 alg_rec_items，一個 model 包含多筆 model rules，資料範例如下：<br/>
+參考 key 為 category_code 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
 <br/>
@@ -143,7 +143,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'CP2I_Model'
 
 #### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生 alg_rec_items，一個 model 包含多筆 model rules，資料範例如下：<br/>
+參考 key 為 category_code 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
 <br/>
@@ -190,7 +190,7 @@ Logic 可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透�
 <br/>
 歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
 <br/>
-邏輯參考 Alg 的方式以下圖為例，topk 設為 10，從歷程池參考的歷程數量為 3，使用了 3 個 Alg，採平均分配的方式決定每個 Alg 參考的 alg_rec_items 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 Alg 會參考 4 個 alg_rec_items，最後會被推薦出來的 logic_rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
+邏輯參考 Alg 的方式以下圖為例，topk 設為 10，從歷程池參考的歷程數量為 3，使用了 3 個 Alg，採平均分配的方式決定每個 Alg 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 Alg 會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
 
@@ -224,7 +224,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 #### 邏輯說明
 參考目前頁面的資訊產生推薦項目，可透過參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
 <br/>
-邏輯參考 Alg 的方式以下圖為例，topk 設為 10，參考 Rec API 傳入之參數(例如，gid 或是 categ_code)，使用 Alg1 產生 10 個 alg_rec_items (實際 model rules 只有 4 個)，若不足 10 個 alg_rec_items，再使用 Alg2 產生 10 個 alg_rec_items (實際 model rules 只有 4 個)，若再不足 10 個 alg_rec_items，將再使用 Alg3 產生 10 個 alg_rec_items (實際 model rules 只有 4 個)，最後會被推薦出來的 logic_rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
+邏輯參考 Alg 的方式以下圖為例，topk 設為 10，參考 Rec API 傳入之參數(例如，gid 或是 categ_code)，使用 Alg1 產生 10 個 rec_gids (實際 model rules 只有 4 個)，若不足 10 個 rec_gids，再使用 Alg2 產生 10 個 rec_gids (實際 model rules 只有 4 個)，若再不足 10 個 rec_gids，將再使用 Alg3 產生 10 個 rec_gids (實際 model rules 只有 4 個)，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
 
@@ -428,7 +428,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 ## 補充說明
 
 ### 推薦項目數量加成機制
-有些原因會造成 model 的推薦項目無法被使用，例如 availability 被設定為 0 或是推薦項目不存在於 goods 資料表，可以用參數 'weight_of_topk' 或 'weight_of_alg_rec_gids_size' 加大參考推薦項目數量。以下圖為例，topk 設為 10，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.5，且 rec_gid13 及 rec_gid21 無法被使用，topk * weight_of_topk = 8 * 1.5 = 12，加大後的 topk 數量 / 參考的 model 數量 = 12 / 3 = 4 (無條件進位取 4)，每個 model 會撈 4 個 alg_rec_items，最後會被推薦出來的 logic_rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23、rec_gid24、rec_gid31、rec_gid32、rec_gid33 及 rec_gid34。
+有些原因會造成 model 的推薦項目無法被使用，例如 availability 被設定為 0 或是推薦項目不存在於 goods 資料表，可以用參數 'weight_of_topk' 或 'weight_of_alg_rec_gids_size' 加大參考推薦項目數量。以下圖為例，topk 設為 10，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.5，且 rec_gid13 及 rec_gid21 無法被使用，topk * weight_of_topk = 8 * 1.5 = 12，加大後的 topk 數量 / 參考的 model 數量 = 12 / 3 = 4 (無條件進位取 4)，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23、rec_gid24、rec_gid31、rec_gid32、rec_gid33 及 rec_gid34。
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example4.JPG)
 
