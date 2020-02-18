@@ -515,7 +515,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 <br/>
 以下圖為例，topk 設為 10，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.5，且 rec_gid13 及 rec_gid21 無法被使用，topk * weight_of_topk = 8 * 1.5 = 12，加大後的 topk 數量 / 參考的 model 數量 = 12 / 3 = 4 (無條件進位取 4)，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23、rec_gid24、rec_gid31、rec_gid32、rec_gid33 及 rec_gid34。
 
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example4.JPG)
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example10.JPG)
 
 
 ### VIG 隨機換位機制
