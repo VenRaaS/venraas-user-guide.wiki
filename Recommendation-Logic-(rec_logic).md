@@ -372,6 +372,13 @@ weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此�
 
 #### 邏輯說明
 參考傳入參數 f_categ_info 產生推薦項目。<br/>
+參考使用者的線上瀏覽歷程產生 rec_items，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+<br/>
+歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
+<br/>
+邏輯參考 Alg 的方式以下圖為例，topk 設為 10，從歷程池參考的歷程數量為 3，使用了 3 個 Alg，採平均分配的方式決定每個 Alg 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 Alg 會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
+
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example9.JPG)<br/>
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
