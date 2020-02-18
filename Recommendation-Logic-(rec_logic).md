@@ -35,7 +35,7 @@
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 Rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic
-Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 是推薦演算法，會從後端資料庫讀取 model 資料，再根據演算法邏輯產生「Alg 推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，Logic 也提供了其他相關參數可做設定。一個 Rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，Rec_logic 本身也提供了其他相關參數可做設定。<br/>
+Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 是推薦演算法，會從後端資料庫讀取 model 資料，再根據演算法邏輯產生「Alg 推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，Logic 也提供了其他相關參數可做設定。一個 Rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，Rec_logic 本身也提供了相關參數可做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -50,8 +50,8 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏�
             "alg_list":[
                {
                   "alg_name":"I2I_Model", ----------------------- (2)
-                  "ref_model":"cooc_pn", ------------------------ (3)
-                  "random_by_vig":false ------------------------- (4)
+                  "ref_model":"cooc_pn",
+                  "random_by_vig":false ------------------------- (3)
                },
                {
                   "alg_name":"I2I_Model",
@@ -69,7 +69,7 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏�
                   "is_random_by_vig":false
                }
             ],
-            "weight_of_alg_rec_gids_size":1.5, ------------------ (5)
+            "weight_of_alg_rec_gids_size":1.5, ------------------ (4)
             "sort_by_score":false
          },
          {
@@ -80,16 +80,15 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏�
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_non_repurchase_items": true ------------------- (6)
+      "filter_out_non_repurchase_items": true ------------------- (5)
    }
 }
 ```
 (1) 選擇使用 Logic 'CurrentItem'<br/>
 (2) 選擇使用 Alg 'I2I_Model'<br/>
-(4) 關聯到後端資料庫的 'cooc_pn' model<br/>
-(4) Alg 有相關參數可做調整<br/>
-(5) Logic 有相關參數可做調整<br/>
-(6) Rec_logic 有相關參數可做調整<br/>
+(3) Alg 有相關參數可做調整<br/>
+(4) Logic 有相關參數可做調整<br/>
+(5) Rec_logic 有相關參數可做調整<br/>
 
 
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
