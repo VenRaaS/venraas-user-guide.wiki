@@ -210,12 +210,11 @@ TODO: <br/>
 ### Alg 'I2I_Model'
 
 #### 演算法說明
-參考 key 為 gid 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
-gid1 -> gid2, gid3, gid4<br/>
-gid5 -> gid6, gid7, gid8<br/>
-...<br/>
+參考 key 為 gid 且 value 為 gid list 的 model 產生推薦項目，一條 model rule 的資料範例如下：
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)<br/>
+<br/>
+一個 model 包含多筆 model rule
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)
 
 #### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
