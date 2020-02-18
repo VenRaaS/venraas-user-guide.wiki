@@ -210,11 +210,13 @@ TODO: <br/>
 ### Alg 'I2I_Model'
 
 #### 演算法說明
-參考 key 為 gid 且 value 為 gid list 的 model 產生推薦項目，一條 model rule 的資料範例如下：
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)<br/>
+參考 key 為 gid 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
 <br/>
-一個 model 包含多筆 model rule
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
+<br/>
+一條 model rule 的資料範例如下：<br/>
+<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)<br/>
 
 #### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -228,12 +230,13 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'C2I_Model'
 
 #### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
-categ_code1 -> gid2, gid3, gid4<br/>
-categ_code5 -> gid6, gid7, gid8<br/>
-...<br/>
-
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example3.JPG)
+參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
+<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
+<br/>
+一條 model rule 的資料範例如下：<br/>
+<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example3.JPG)<br/>
 
 #### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -247,12 +250,13 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'CP2I_Model'
 
 #### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
-categ_code1 -> gid2, gid3, gid4<br/>
-categ_code5 -> gid6, gid7, gid8<br/>
-...<br/>
-
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example3.JPG)
+參考 key 為 category_code 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
+<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
+<br/>
+一條 model rule 的資料範例如下：<br/>
+<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example3.JPG)<br/>
 
 #### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -266,12 +270,13 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'U2I_Model'
 
 #### 演算法說明
-參考 key 為 uid 且 value 為 gid list 的 model 產生推薦項目，model 資料範例如下：<br/>
-uid1 -> gid2, gid3, gid4<br/>
-uid5 -> gid6, gid7, gid8<br/>
-...<br/>
-
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)
+參考 key 為 uid 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
+<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
+<br/>
+一條 model rule 的資料範例如下：<br/>
+<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)<br/>
 
 #### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -280,8 +285,6 @@ alg_name | 必須設定為 'U2I_Model' | String | V
 ref_model | 參考的 model (Redis model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
-
-
 
 
 ## Logic
