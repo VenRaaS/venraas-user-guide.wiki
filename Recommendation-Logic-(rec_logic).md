@@ -239,7 +239,8 @@ ref_model | 參考的 model (model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | Str
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
-邏輯-logic
+
+
 ## 邏輯 Logic
 Logic 可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。<br/>
 
