@@ -8,13 +8,13 @@
     * [Ensemble](#ensemble)
     * [Tag Re-Order](#tag-re-order)
 
-* [Alg](#alg)
+* [演算法 Alg](#alg)
   * [I2I_Model](#alg-i2i_model)
   * [C2I_Model](#alg-c2i_model)
   * [CP2I_Model](#alg-cp2i_model)
   * [U2I_Model](#alg-u2i_model)   
 
-* [Logic](#logic)
+* [邏輯 Logic](#logic)
   * [ClickStream](#logic-clickstream)
   * [CurrentItem](#logic-currentitem)
   * [CurrentPosition](#logic-currentposition)
@@ -205,7 +205,7 @@ TODO: <br/>
 ```
 
 
-## Alg
+## 演算法 Alg
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)
 
@@ -219,7 +219,7 @@ gid5 -> gid6, gid7, gid8<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)
 
-#### 參數
+#### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'I2I_Model' | String | V
@@ -238,7 +238,7 @@ categ_code5 -> gid6, gid7, gid8<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example3.JPG)
 
-#### 參數
+#### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
@@ -257,7 +257,7 @@ categ_code5 -> gid6, gid7, gid8<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example3.JPG)
 
-#### 參數
+#### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
@@ -276,7 +276,7 @@ uid5 -> gid6, gid7, gid8<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example2.JPG)
 
-#### 參數
+#### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'U2I_Model' | String | V
@@ -297,7 +297,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 根據參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
 
 
-#### 參數
+#### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'ClickStream' | String | V
@@ -327,7 +327,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 參考目前頁面的資訊產生推薦項目，可透過參數 gid、category_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
 
 
-#### 參數
+#### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentItem' | String | V
@@ -344,7 +344,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 #### 邏輯說明
 參考目前頁面的資訊產生推薦項目，可透過參數 f_categ_info、w_categ_info 或 ref_info 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。每個 Alg 會同時參考多個 ref_info 項目，每個 ref_info 項目的推薦項目數量採平均分配的方式<br/>
 
-#### 參數
+#### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentPosition' | String | V
@@ -361,7 +361,7 @@ weight_of_topk | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /�
 #### 邏輯說明
 參考全站熱門商品產生推薦項目。<br/>
 
-#### 參數
+#### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'GlobalTP' | String | V
@@ -372,7 +372,7 @@ logic_name | 必須設定為 'GlobalTP' | String | V
 #### 邏輯說明
 參考使用者的線上歷程產生首頁樓層推薦，樓層推薦包含樓層的排序及各樓層的推薦商品。<br/>
 
-#### 參數
+#### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'Group_FavorCateg' | String | V
@@ -384,7 +384,7 @@ group_category_le | 統計樓層偏好類別的 le<br/>預設值為 "3" | String
 #### 邏輯說明
 參考參數傳入之 w_categ_info 產生推薦項目。<br/>
 
-#### 參數
+#### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'WhiteCategory' | String | V
@@ -396,7 +396,7 @@ weight_of_alg_rec_gids_size | 每個 alg?? 推薦出的商品個數 (Y1) = (此�
 #### 邏輯說明
 參考傳入參數 f_categ_info 產生推薦項目。<br/>
 
-#### 參數
+#### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'FavorCategory' | String | V
@@ -412,7 +412,7 @@ max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (
 #### 邏輯說明
 參考使用者的線上歷程推薦偏好類別。<br/>
 
-#### 參數
+#### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'FavoriteCategory' | String | V
@@ -430,6 +430,3 @@ category_le | 統計偏好類別的 le<br/>預設值為 "4" | String |
 
 ### VIG 隨機換位機制
 VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
-
-
-
