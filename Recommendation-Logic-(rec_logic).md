@@ -283,7 +283,9 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 邏輯-logic
 ## 邏輯 Logic
-Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，透過參數 'alg_list' 依序設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。<br/>
+Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，透過參數 'alg_list' 依序設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。參考 Alg 的方式以下圖為例，topk 設為 10，參考的 Alg 數量為 3，採平均分配的方式決定每個 Alg 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 Alg 會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
+
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
 
 ### Logic 'ClickStream'
 
@@ -297,17 +299,17 @@ Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「
 logic_name | 必須設定為 'ClickStream' | String | V
 alg_list | [Alg](#alg) array | List<Object> | V | 
 num_of_ref_cs | 參考歷程數<br/>預設值為 5 | int |
-random_cs_pool_order | 是否啟用歷程池機制，歷程池目前預設為近60步歷程<br/>預設值為 false | boolean | 
-random_ref_cs_order | 隨機或依時間近遠選取歷程，true為隨機<br/>預設值為 true | boolean | 
-append_user_prefer_goods_to_ref_cs | <br/>預設值為 false | boolean | 
-num_of_ref_user_prefer_goods | <br/>預設值為 5 | int | 
-append_cartadd_goods_to_ref_cs | <br/>預設值為 false | boolean | 
-num_of_ref_cartadd_goods | <br/>預設值為 5 | int | 
-cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於傳入之 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
+random_cs_pool_order | 是否啟用歷程池機制<br/>預設值為 false | boolean | 
+random_ref_cs_order | 隨機或依時間近遠選取歷程，true 為隨機<br/>預設值為 true | boolean | 
+append_user_prefer_goods_to_ref_cs | 是否將 user_prefer_goods 加入參考的歷程<br/>預設值為 false | boolean | 
+num_of_ref_user_prefer_goods | user_prefer_goods 參考數量<br/>預設值為 5 | int | 
+append_cartadd_goods_to_ref_cs | 是否將 cartadd_goods 加入參考的歷程<br/>預設值為 false | boolean | 
+num_of_ref_cartadd_goods | cartadd_goods 參考數量<br/>預設值為 5 | int | 
+cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於 Rec API 參數傳入的 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
 insert_cs_item_to_rec_items_first | 推薦清單中是否包含歷程本身<br/>預設值為 true | boolean | 
-max_size_of_rec_item_per_op | 限制每個歷程參考每個model可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
-use_all_alg_rec_gids | 是否參考 model 的所有推薦項目 (false為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)<br/>預設值為 false | boolean | 
-weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) /取得歷程個數<br/>預設值為 1 | double | 
+max_size_of_rec_item_per_op | 限制每個歷程參考每個 Alg 可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)<br/>預設值為 Integer.MAX_VALUE | int | 
+use_all_alg_rec_gids | 是否參考 Alg 的所有推薦項目 (false 為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)<br/>預設值為 false | boolean | 
+weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) / 取得歷程個數<br/>預設值為 1 | double | 
 group_category_code_le | 參考第幾層的 category_code 進行 grouping<br/>預設值為 "" ("" 表示不做 grouping) | String | 
 max_size_of_rec_item_per_group | 限制每個 group 的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
