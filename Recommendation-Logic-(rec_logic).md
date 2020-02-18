@@ -104,7 +104,19 @@ Alg 會從後端資料庫讀取 model 資料，根據演算法邏輯產生 rec_g
 
 #### 演算法說明
 參考 key 為 gid 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
-<br/>
+```
+redis-node-01:6379> scan 0 match *i2i* count 100
+1) "666"
+2)  1) "[\"com_mod_20200101\",\"i2i_test\",\"gid1\"]"
+    2) "[\"com_mod_20200101\",\"i2i_test\",\"gid2\"]"
+    3) "[\"com_mod_20200101\",\"i2i_test\",\"gid3\"]"
+    4) "[\"com_mod_20200101\",\"i2i_test\",\"gid4\"]"
+    5) "[\"com_mod_20200101\",\"i2i_test\",\"gid5\"]"
+    6) "[\"com_mod_20200101\",\"i2i_test\",\"gid6\"]"
+    7) "[\"com_mod_20200101\",\"i2i_test\",\"gid7\"]"
+    8) "[\"com_mod_20200101\",\"i2i_test\",\"gid8\"]"
+    9) "[\"com_mod_20200101\",\"i2i_test\",\"gid9\"]"
+```
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
 <br/>
 一條 model rule 的資料範例如下：<br/>
