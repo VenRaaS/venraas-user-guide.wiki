@@ -116,8 +116,8 @@ redis-node-01:6379> scan 0 match *i2i* count 100
     7) "[\"com_mod_20200101\",\"i2i_test\",\"gid7\"]"
     8) "[\"com_mod_20200101\",\"i2i_test\",\"gid8\"]"
     9) "[\"com_mod_20200101\",\"i2i_test\",\"gid9\"]"
+redis-node-01:6379>
 ```
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example1.JPG)<br/>
 <br/>
 一條 model rule 的資料範例如下：<br/>
 <br/>
