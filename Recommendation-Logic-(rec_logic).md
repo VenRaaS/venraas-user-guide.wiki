@@ -278,7 +278,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 邏輯-logic
 ## 邏輯 Logic
-Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，透過參數 'alg_list' 依序設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。<br/>
+Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。<br/>
 
 ### Logic 'ClickStream'
 
