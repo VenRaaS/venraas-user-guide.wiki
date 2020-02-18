@@ -36,7 +36,9 @@
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic
-Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Logic 也提供了相關參數可做設定。一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
+Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Logic 也提供了相關參數可做設定。<br/>
+<br/>
+一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -304,7 +306,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 ### Logic 'CurrentPosition'
 
 #### 邏輯說明
-參考目前頁面的資訊產生 rec_items，可透過 Rec API 參數 f_categ_info、w_categ_info 或 ref_info 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。
+參考目前頁面的資訊產生 rec_items，可透過 Rec API 參數 f_categ_info、w_categ_info 或 ref_info 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
 <br/>
 歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
 <br/>
