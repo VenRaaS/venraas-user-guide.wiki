@@ -1,7 +1,7 @@
 ## TOC
 * [Overview](#overview)
   * [使用 Rec_logic 與 Rec API 溝通，設計推薦清單](#使用-rec_logic-與-rec-api-溝通設計推薦清單)
-  * [Rec_logic 的成員 - Alg 與 Logic](#rec_logic-的成員---alg-及-logic)
+  * [Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic](##rec_logic-的成員---演算法-alg-與-邏輯-logic)
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
   * [進階用法](#進階用法)
@@ -35,7 +35,7 @@
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 Rec_logic 來設計推薦清單的內容。
 
 ### Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic
-Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 是推薦演算法，會從後端資料庫讀取 model 資料，再根據演算法邏輯產生「Alg 推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，Logic 也提供了其他相關參數可做設定。一個 Rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，Rec_logic 本身也提供了其他相關參數可做設定。<br/>
+Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)，Alg 是推薦演算法，會從後端資料庫讀取 model 資料，再根據演算法邏輯產生「Alg 推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，Logic 也提供了其他相關參數可做設定。一個 Rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，Rec_logic 本身也提供了其他相關參數可做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -282,14 +282,14 @@ ref_model | 參考的 model (Redis model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc.
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
-
-## Logic
-Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，Logic 也提供了其他相關參數可做設定。<br/>
+邏輯-logic
+## 邏輯 Logic
+Logic 是推薦邏輯，可結合多個 Alg 依照特定推薦邏輯產生出「Logic 推薦項目 (rec_items)」，透過參數 'alg_list' 依序設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。<br/>
 
 ### Logic 'ClickStream'
 
 #### 邏輯說明
-參考使用者的線上瀏覽歷程產生 rec_items，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
+參考使用者的線上瀏覽歷程產生 rec_items，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
 
 
 #### 邏輯參數
