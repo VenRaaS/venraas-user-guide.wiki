@@ -135,7 +135,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model (Redis model name) e.g. 'tp' / 'tpm' / etc. | String | V
+ref_model | 參考的 model (model name) e.g. 'tp' / 'tpm' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -155,7 +155,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model (Redis model name) e.g. 'tp' / 'tpm' / etc. | String | V
+ref_model | 參考的 model (model name) e.g. 'tp' / 'tpm' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -175,7 +175,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'U2I_Model' | String | V
-ref_model | 參考的 model (Redis model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | String | V
+ref_model | 參考的 model (model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -364,7 +364,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 ```
 (1) 選擇使用 Logic 'CurrentItem'<br/>
 (2) 選擇使用 Alg 'I2I_Model'<br/>
-(4) 關聯到後端 Redis 資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定<br/>
+(4) 關聯到後端資料庫的 'cooc_pn' model，從 'ref_model' 參數做設定<br/>
 (4) Alg 有相關參數可做調整<br/>
 (5) Logic 有相關參數可做調整<br/>
 (6) Rec_logic 有相關參數可做調整<br/>
