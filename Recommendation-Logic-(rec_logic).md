@@ -41,9 +41,9 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 跟 [邏輯 Logic](#邏�
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_list | 使用的 [邏輯 Logic](#邏輯-logic) 清單 | List<Object> | V | 
-filter_out_non_repurchase_items | 是否過濾已購商品<br/>預設值為 false | boolean | 
-repurchase_items_consider_category_le | 過濾類別的 le<br/>預設值為 "3" | String | 
-repurchase_items_also_consider_ref_info | 是否也參考 ref_info 過濾已購商品<br/>預設值為 false | boolean | 
+filter_out_non_repurchase_items | 是否過濾掉 user 已買過且不會重複購買的推薦項目<br/>預設值為 false | boolean | 
+repurchase_items_consider_category_le | 過濾不會重複購買推薦項目時，參考的類別 le<br/>預設值為 "3" | String | 
+repurchase_items_also_consider_ref_info | 過濾不會重複購買推薦項目時，是否也考慮 ref_info<br/>預設值為 false | boolean | 
 filter_out_last_60_unfav_items | 是否過濾近 60 個 unfav 商品<br/>預設值為 false | boolean | 
 detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 key_tag 並加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 detect_goods_name_key_tag_list_ref_cs_num | key_tag 的參考數量<br/>預設值為 5，通常用於 [Tag Re-Order](#tag-re-order) | int | 
