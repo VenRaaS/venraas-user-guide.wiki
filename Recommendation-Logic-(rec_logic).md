@@ -38,6 +38,7 @@ Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可�
 Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Logic 也提供了相關參數可做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
+<br/>
 一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
 
 #### Rec_logic 參數
@@ -48,11 +49,11 @@ filter_out_non_repurchase_items | 是否過濾已購商品<br/>預設值為 fals
 repurchase_items_consider_category_le | 過濾類別的 le<br/>預設值為 "3" | String | 
 repurchase_items_also_consider_ref_info | 是否也參考 ref_info 過濾已購商品<br/>預設值為 false | boolean | 
 filter_out_last_60_unfav_items | 是否過濾近 60 個 unfav 商品<br/>預設值為 false | boolean | 
-detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 goods_name key tag<br/>預設值為 false | boolean | 
-detect_goods_name_key_tag_list_ref_cs_num | goods_name key tag 的參考數量<br/>預設值為 5 | int | 
-goods_name_key_tag_list_min_sup | goods_name key tag 的 min support<br/>預設值為 0.6 | double | 
-add_current_item_tag_list_to_key_tag_list | 是否將當下 item 的 tag 加到 key_tag_list<br/>預設值為 false | boolean | 
-add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 key_tag_list<br/>預設值為 false | boolean | 
+detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 key_tag 並加到 key_tag list<br/>預設值為 false | boolean | 
+detect_goods_name_key_tag_list_ref_cs_num | key_tag 的參考數量<br/>預設值為 5 | int | 
+goods_name_key_tag_list_min_sup | goods_name key_tag 的 min support<br/>預設值為 0.6 | double | 
+add_current_item_tag_list_to_key_tag_list | 是否將當下 item 的 tag 加到 key_tag list<br/>預設值為 false | boolean | 
+add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 key_tag list<br/>預設值為 false | boolean | 
 
 
 ### 一個 Rec_logic 範例
