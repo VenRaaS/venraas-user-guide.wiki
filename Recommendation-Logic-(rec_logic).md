@@ -272,7 +272,7 @@ append_cartadd_goods_to_ref_cs | 是否將 cartadd_goods 放在參考歷程(ref_
 num_of_ref_cartadd_goods | 參考 cartadd_goods 的數量<br/>預設值為 5 | int | 
 cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
 insert_cs_item_to_rec_items_first | 是否將歷程本身(CS_ITEM)加入到推薦清單<br/>預設值為 true | boolean | 
-weight_of_alg_rec_gids_size | rec_gids 參考數量調整權重，參考推薦項目數量加成機制<br/>預設值為 1 | double | 
+weight_of_alg_rec_gids_size | rec_gids 參考數量調整權重，參考推薦項目數量加成機制<br/>預設值為 1，最小值為 0 | double | 
 use_all_alg_rec_gids | 是否參考 Alg 的所有 rec_gids。若設定為 false，當目標推薦個數足夠便停止參考後續 rec_gids，目標推薦個數 = weight_of_alg_rec_gids_size * topk<br/>預設值為 false | boolean | 
 
 max_size_of_rec_item_per_op | 限制每個歷程參考每個 Alg 可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
@@ -506,12 +506,9 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 
 
 
-
-
-
 ## 補充說明
 
-### 推薦項目數量加成機制
+### 推薦項目數量權重調整機制
 有些原因會造成 model 的推薦項目無法被使用，例如 availability 被設定為 0 或是推薦項目不存在於 goods 資料表，可以用參數 'weight_of_topk' 或 'weight_of_alg_rec_gids_size' 加大參考推薦項目數量。<br/>
 <br/>
 以下圖為例，topk 設為 10，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.5，且 rec_gid13 及 rec_gid21 無法被使用，topk * weight_of_topk = 8 * 1.5 = 12，加大後的 topk 數量 / 參考的 model 數量 = 12 / 3 = 4 (無條件進位取 4)，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23、rec_gid24、rec_gid31、rec_gid32、rec_gid33 及 rec_gid34。
