@@ -319,7 +319,7 @@ logic_name | 必須設定為 'CurrentPosition' | String | V
 alg_list | [Alg](#alg) array | List<Object> | V | 
 ref_from | 參考來源，可設定為 f_categ_info、w_categ_info 或 ref_info<br/>預設值為 "ref_info" | String | 
 num_of_ref_info_item | 參考 ref_info 項目的數量<br/>預設值為 Integer.MAX_VALUE | int | 
-random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目，true 為隨機<br/>預設值為 true | boolean | 
+random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目<br/>預設值為 true | boolean | 
 max_size_of_rec_item_per_alg | 限制每個演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
 weight_of_topk | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 
@@ -351,12 +351,9 @@ group_category_le | 統計偏好類別的 le<br/>預設值為 "3" | String |
 ### Logic 'WhiteCategory'
 
 #### 邏輯說明
-參考參數傳入之 w_categ_info 產生推薦項目。<br/>
-參考使用者的線上瀏覽歷程產生 rec_items，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+參考 Rec API 參數傳入之 w_categ_info 使用 C2I_Model 產生 rec_items。<br/>
 <br/>
-歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
-<br/>
-邏輯參考 Alg 的方式以下圖為例，topk 設為 10，從歷程池參考的歷程數量為 3，使用了 3 個 Alg，採平均分配的方式決定每個 Alg 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 Alg 會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
+WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，w_categ_info 的數量為 2，C2I_Model 會同時參考 2 個 w_categ_info，採平均分配的方式決定每個 w_categ_info 參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 w_categ_info 最多會採用 4 個 rec_gids.....，Alg1 因為只產生了 7 個 rec_gids，不足 8 個，再以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23、rec_gid24 及 rec_gid31。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)<br/>
 
