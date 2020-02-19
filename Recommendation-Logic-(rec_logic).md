@@ -285,9 +285,9 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 ### Logic 'CurrentItem'
 
 #### 邏輯說明
-參考目前頁面的資訊產生推薦項目，可透過參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+參考目前頁面的資訊產生 rec_items，可透過 Rec API 參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的演算法。<br/>
 <br/>
-邏輯參考 Alg 的方式以下圖為例，topk 設為 10，參考 Rec API 傳入之參數(例如，gid 或是 categ_code)，使用 Alg1 產生 10 個 rec_gids (實際 model rules 只有 4 個)，若不足 10 個 rec_gids，再使用 Alg2 產生 10 個 rec_gids (實際 model rules 只有 4 個)，若再不足 10 個 rec_gids，將再使用 Alg3 產生 10 個 rec_gids (實際 model rules 只有 4 個)，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
+CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考 Rec API 傳入之參數(e.g. gid or categ_code)，先使用 Alg1 產生 8 個 rec_gids，若不足 8 個 rec_gids，再使用 Alg2 產生 8 個 rec_gids，若再不足 8 個 rec_gids，但沒有更多 Alg 可供使用，便結束 CurrentItem 的運作，最後會被推薦出來的 rec_items 會有 7 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。topk 設為 8，但 CurrentItem 實際只產生出 7 個 rec_items，剩下的 1 個 rec_items 將由後續的 Logic 產生。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
 
