@@ -251,9 +251,9 @@ Logic 可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透�
 #### 邏輯說明
 參考使用者的線上瀏覽歷程產生 rec_items，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
 <br/>
-歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
+歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在「歷程池(cs_pool)」中，依時間由新到舊排列，最新的歷程會被放在第一個，ClickStream 會從歷程池中取得「參考歷程(ref_cs)」用來產生推薦清單，由第一個歷程開始使用。<br/>
 <br/>
-邏輯參考 Alg 的方式以下圖為例，topk 設為 8，從歷程池參考的歷程數量為 2，Alg1 同時參考 2 個歷程，採平均分配的方式決定每個歷程參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個歷程會參考 4 個 rec_gids，若不足 8 個 rec_gids，以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 會有 8 個 (topk = 8)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid31。<br/>
+ClickStream 參考 Alg 的方式以下圖為例，topk 設為 8，從歷程池參考的歷程數量為 2，Alg1 同時參考 2 個歷程，採平均分配的方式決定每個歷程參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個歷程會參考 4 個 rec_gids，若不足 8 個 rec_gids，以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 會有 8 個 (topk = 8)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid31。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example6.JPG)<br/>
 
@@ -263,18 +263,19 @@ Logic 可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透�
 --- | --- | --- | --- 
 logic_name | 必須設定為 'ClickStream' | String | V
 alg_list | [Alg](#alg) array | List<Object> | V | 
-num_of_ref_cs | 參考歷程數<br/>預設值為 5 | int |
-random_cs_pool_order | 是否啟用歷程池機制<br/>預設值為 false | boolean | 
-random_ref_cs_order | 隨機或依時間近遠選取歷程，true 為隨機<br/>預設值為 true | boolean | 
-append_user_prefer_goods_to_ref_cs | 是否將 user_prefer_goods 加入參考的歷程<br/>預設值為 false | boolean | 
-num_of_ref_user_prefer_goods | user_prefer_goods 參考數量<br/>預設值為 5 | int | 
-append_cartadd_goods_to_ref_cs | 是否將 cartadd_goods 加入參考的歷程<br/>預設值為 false | boolean | 
-num_of_ref_cartadd_goods | cartadd_goods 參考數量<br/>預設值為 5 | int | 
-cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於 Rec API 參數傳入的 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
-insert_cs_item_to_rec_items_first | 推薦清單中是否包含歷程本身<br/>預設值為 true | boolean | 
-max_size_of_rec_item_per_op | 限制每個歷程參考每個 Alg 可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)<br/>預設值為 Integer.MAX_VALUE | int | 
-use_all_alg_rec_gids | 是否參考 Alg 的所有推薦項目 (false 為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)<br/>預設值為 false | boolean | 
-weight_of_alg_rec_gids_size | 每個歷程推薦出的商品個數 (Y1) = (此值 * topk) / 取得歷程個數<br/>預設值為 1 | double | 
+random_cs_pool_order | 是否隨機排序歷程池(cs_pool)中的歷程<br/>預設值為 false | boolean | 
+num_of_ref_cs | 參考歷程(ref_cs)的數量<br/>預設值為 5 | int |
+random_ref_cs_order | 是否隨機排序參考歷程(ref_cs)<br/>預設值為 true | boolean | 
+append_user_prefer_goods_to_ref_cs | 是否將 user_prefer_goods 放在參考歷程(ref_cs)的後面<br/>預設值為 false | boolean | 
+num_of_ref_user_prefer_goods | 參考 user_prefer_goods 的數量<br/>預設值為 5 | int | 
+append_cartadd_goods_to_ref_cs | 是否將 cartadd_goods 放在參考歷程(ref_cs)的後面<br/>預設值為 false | boolean | 
+num_of_ref_cartadd_goods | 參考 cartadd_goods 的數量<br/>預設值為 5 | int | 
+cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
+insert_cs_item_to_rec_items_first | 是否將歷程本身(CS_ITEM)加入到推薦清單<br/>預設值為 true | boolean | 
+weight_of_alg_rec_gids_size | rec_gids 參考數量調整權重，參考推薦項目數量加成機制<br/>預設值為 1 | double | 
+use_all_alg_rec_gids | 是否參考 Alg 的所有 rec_gids。若設定為 false，當目標推薦個數足夠便停止參考後續 rec_gids，目標推薦個數 = weight_of_alg_rec_gids_size * topk<br/>預設值為 false | boolean | 
+
+max_size_of_rec_item_per_op | 限制每個歷程參考每個 Alg 可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
 group_category_code_le | 參考第幾層的 category_code 進行 grouping<br/>預設值為 "" ("" 表示不做 grouping) | String | 
 max_size_of_rec_item_per_group | 限制每個 group 的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
@@ -517,6 +518,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example10.JPG)
 
+use_all_alg_rec_gids use_all_alg_rec_gids use_all_alg_rec_gids use_all_alg_rec_gids 
 
 ### VIG 隨機換位機制
 VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
