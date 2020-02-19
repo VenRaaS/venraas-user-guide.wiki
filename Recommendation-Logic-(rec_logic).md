@@ -44,7 +44,7 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏�
 #### Rec_logic 參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
-logic_list | [Logic](#logic) array | List<Object> | V
+logic_list | 使用的 [邏輯 Logic](#邏輯-logic) | List<Object> | V | 
 filter_out_non_repurchase_items | 是否過濾已購商品<br/>預設值為 false | boolean | 
 repurchase_items_consider_category_le | 過濾類別的 le<br/>預設值為 "3" | String | 
 repurchase_items_also_consider_ref_info | 是否也參考 ref_info 過濾已購商品<br/>預設值為 false | boolean | 
@@ -272,7 +272,7 @@ CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentItem' | String | V
-alg_list | [Alg](#alg) array | List<Object> | V | 
+alg_list | 使用的 [演算法 Alg](#演算法-alg) | List<Object> | V | 
 weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 key_tag_list_score_weight | key tag score 權重<br/>預設值為 100  | double |  
@@ -295,7 +295,7 @@ ClickStream 產生推薦清單的方式以下圖做說明，假設 topk 設為 8
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'ClickStream' | String | V
-alg_list | 使用的 [Alg](#alg)，由第一個開始使用 | List<Object> | V | 
+alg_list | 使用的 [演算法 Alg](#演算法-alg) | List<Object> | V | 
 random_cs_pool_order | 是否隨機排序歷程池(cs_pool)中的歷程<br/>預設值為 false | boolean | 
 num_of_ref_cs | 參考歷程(ref_cs)的數量<br/>預設值為 5 | int |
 random_ref_cs_order | 是否隨機排序參考歷程(ref_cs)<br/>預設值為 true | boolean | 
@@ -344,7 +344,7 @@ CurrentPosition 產生推薦清單的方式以下圖做說明，假設 topk 設�
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentPosition' | String | V
-alg_list | [Alg](#alg) array | List<Object> | V | 
+alg_list | 使用的 [演算法 Alg](#演算法-alg) | List<Object> | V | 
 ref_from | 參考來源，可設定為 f_categ_info、w_categ_info 或 ref_info<br/>預設值為 "ref_info" | String | 
 num_of_ref_info_item | 參考 ref_info 項目的數量<br/>預設值為 Integer.MAX_VALUE | int | 
 random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目<br/>預設值為 true | boolean | 
