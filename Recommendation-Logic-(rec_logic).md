@@ -377,7 +377,6 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 
 
 
-
 ### 進階用法
 
 #### Ensemble
@@ -393,14 +392,12 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
                {
                   "alg_name":"I2I_Model", ----------------------- (2)
                   "ref_model":"cooc_pn", ------------------------ (3)
-                  "weight":1, ----------------------------------- (4)
-                  "random_by_vig":false
+                  "weight":1 ------------------------------------ (4)
                },
                {
                   "alg_name":"C2I_Model", ----------------------- (5)
                   "ref_model":"tp", ----------------------------- (6)
-                  "weight":1,
-                  "is_random_by_vig":false
+                  "weight":1
                }
             ],
             "weight_of_alg_rec_gids_size":15, ------------------- (7)
@@ -414,15 +411,16 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
    }
 }
 ```
-(1) 選擇使用 Logic 'CurrentItem'<br/>
-(2) 選擇使用 Alg 'I2I_Model' 加入 Ensemble<br/>
+(1) 選擇使用 Logic 'CurrentItem' 做 Ensemble<br/>
+(2) 選擇使用 Alg 'I2I_Model' 加入做 Ensemble<br/>
 (3) I2I_Model 參考 'cooc_pn' model<br/>
 (4) weight 可調整 Alg 的分數權重，score = score * weight<br/>
-(5) 選擇使用 Alg 'C2I_Model' 加入 Ensemble<br/>
+(5) 選擇使用 Alg 'C2I_Model' 加入做 Ensemble<br/>
 (6) C2I_Model 參考 'tp' model<br/>
-(7) 調整 weight_of_alg_rec_gids_size，加大參考演算法推薦項目數量的權重，在 ensemble 通常會設成 topk。<br/>
-(8) use_all_alg_rec_gids 設定為 true，讓所有演算法項目都可以拿進來做 ensemble，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目。<br/>
-(9) sort_by_score 設定為 true，讓推薦項目根據做過 ensemble 的 score 排序。<br/>
+(7) 調整 weight_of_alg_rec_gids_size，加大參考演算法推薦項目數量的權重，在 ensemble 通常會設成 topk<br/>
+(8) use_all_alg_rec_gids 設定為 true，讓所有演算法項目都可以拿進來做 ensemble，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目<br/>
+(9) sort_by_score 設定為 true，讓推薦項目根據做過 ensemble 的 score 排序<br/>
+
 
 #### Tag Re-Order
 參考 Tag 的分數，將分數較高的推薦項目往前排。<br/>
@@ -436,20 +434,20 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
             "alg_list":[
                {
                   "alg_name":"I2I_Model", ----------------------- (2)
-                  "ref_model":"cooc_pn", ------------------------ (3)
-                  "weight":1, ----------------------------------- (4)
-                  "random_by_vig":false
+                  "ref_model":"cooc_pn",
+                  "weight":1
                },
                {
-                  "alg_name":"C2I_Model", ----------------------- (5)
-                  "ref_model":"tp", ----------------------------- (6)
-                  "weight":1,
-                  "is_random_by_vig":false
+                  "alg_name":"C2I_Model", ----------------------- (3)
+                  "ref_model":"tp",
+                  "weight":1
                }
             ],
-            "weight_of_alg_rec_gids_size":15, ------------------- (7)
-            "use_all_alg_rec_gids":true, ------------------------ (8)
-            "sort_by_score":true -------------------------------- (9)
+            "weight_of_alg_rec_gids_size":15,
+            "use_all_alg_rec_gids":true,
+            "add_key_tag_list_score":true, ---------------------- (4)
+            "key_tag_list_score_weight":100, -------------------- (5)
+            "sort_by_score":true -------------------------------- (6)
          },
          {
             "logic_name":"GlobalTP"
@@ -458,15 +456,12 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
    }
 }
 ```
-(1) 選擇使用 Logic 'CurrentItem'<br/>
-(2) 選擇使用 Alg 'I2I_Model' 加入 Ensemble<br/>
-(3) I2I_Model 參考 'cooc_pn' model<br/>
-(4) weight 可調整 Alg 的分數權重，score = score * weight<br/>
-(5) 選擇使用 Alg 'C2I_Model' 加入 Ensemble<br/>
-(6) C2I_Model 參考 'tp' model<br/>
-(7) 調整 weight_of_alg_rec_gids_size，加大參考演算法推薦項目數量的權重，在 ensemble 通常會設成 topk。<br/>
-(8) use_all_alg_rec_gids 設定為 true，讓所有演算法項目都可以拿進來做 ensemble，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目。<br/>
-(9) sort_by_score 設定為 true，讓推薦項目根據做過 ensemble 的 score 排序。<br/>
+(1) 選擇使用 Logic 'CurrentItem' 做 Tag Re-Order<br/>
+(2) 選擇使用 Alg 'I2I_Model' 加入做 Tag Re-Order<br/>
+(3) 選擇使用 Alg 'C2I_Model' 加入做 Tag Re-Order<br/>
+(4) add_key_tag_list_score 設定為 true，會將有 match 到 user tag 的推薦項目的 tag 分數加到原有推薦項目分數上<br/>
+(5) key_tag_list_score_weight 用來設定 tag 分數的權重，tag score = tag score * key_tag_list_score_weight<br/>
+(7) sort_by_score 設定為 true，讓推薦項目根據加上 tag score 的 score 排序<br/>
 
 
 ## 補充說明
