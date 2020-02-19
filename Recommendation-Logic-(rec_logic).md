@@ -131,7 +131,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'I2I_Model' | String | V
-ref_model | 參考的 model (model name) e.g. 'cooc_i2i' / 'content_i2i' / etc. | String | V
+ref_model | 參考的 model name e.g.'cooc_i2i' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -166,7 +166,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model (model name) e.g. 'tp' / 'tpm' / etc. | String | V
+ref_model | 參考的 model name e.g.'tp' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -201,7 +201,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model (model name) e.g. 'tp' / 'tpm' / etc. | String | V
+ref_model | 參考的 model name e.g.'tp' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -236,7 +236,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'U2I_Model' | String | V
-ref_model | 參考的 model (model name) e.g. 'uuu_i2i' / 'uuu_i2i' / etc. | String | V
+ref_model | 參考的 model name e.g.'uuu_u2i' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -381,7 +381,8 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 ### 進階用法
 
 #### Ensemble
-Ensemble 是指同時使用多個 model，結合多個 model 的分數，並將推薦項目依結合過後的分數，由高到低往前排，示範的 rec_logic 如下：
+Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目的分數，將推薦項目依照結合過後的分數由高到低排序，分數最高的推薦項目會在第一個。<br/>
+示範的 rec_logic 如下：
 ```
 {
    "rec_logic":{
@@ -407,8 +408,48 @@ Ensemble 是指同時使用多個 model，結合多個 model 的分數，並將�
             "sort_by_score":true -------------------------------- (9)
          },
          {
-            "logic_name":"WhiteCategory",
-            "weight_of_alg_rec_gids_size":1.5
+            "logic_name":"GlobalTP"
+         }
+      ]
+   }
+}
+```
+(1) 選擇使用 Logic 'CurrentItem'<br/>
+(2) 選擇使用 Alg 'I2I_Model' 加入 Ensemble<br/>
+(3) I2I_Model 參考 'cooc_pn' model<br/>
+(4) weight 可調整 Alg 的分數權重，score = score * weight<br/>
+(5) 選擇使用 Alg 'C2I_Model' 加入 Ensemble<br/>
+(6) C2I_Model 參考 'tp' model<br/>
+(7) 調整 weight_of_alg_rec_gids_size，加大參考演算法推薦項目數量的權重，在 ensemble 通常會設成 topk。<br/>
+(8) use_all_alg_rec_gids 設定為 true，讓所有演算法項目都可以拿進來做 ensemble，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目。<br/>
+(9) sort_by_score 設定為 true，讓推薦項目根據做過 ensemble 的 score 排序。<br/>
+
+#### Tag Re-Order
+參考 Tag 的分數，將分數較高的推薦項目往前排。<br/>
+示範的 rec_logic 如下：
+```
+{
+   "rec_logic":{
+      "logic_list":[
+         {
+            "logic_name":"CurrentItem", ------------------------- (1)
+            "alg_list":[
+               {
+                  "alg_name":"I2I_Model", ----------------------- (2)
+                  "ref_model":"cooc_pn", ------------------------ (3)
+                  "weight":1, ----------------------------------- (4)
+                  "random_by_vig":false
+               },
+               {
+                  "alg_name":"C2I_Model", ----------------------- (5)
+                  "ref_model":"tp", ----------------------------- (6)
+                  "weight":1,
+                  "is_random_by_vig":false
+               }
+            ],
+            "weight_of_alg_rec_gids_size":15, ------------------- (7)
+            "use_all_alg_rec_gids":true, ------------------------ (8)
+            "sort_by_score":true -------------------------------- (9)
          },
          {
             "logic_name":"GlobalTP"
@@ -425,59 +466,7 @@ Ensemble 是指同時使用多個 model，結合多個 model 的分數，並將�
 (6) C2I_Model 參考 'tp' model<br/>
 (7) 調整 weight_of_alg_rec_gids_size，加大參考演算法推薦項目數量的權重，在 ensemble 通常會設成 topk。<br/>
 (8) use_all_alg_rec_gids 設定為 true，讓所有演算法項目都可以拿進來做 ensemble，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目。<br/>
-(9) sort_by_score 設定為 true，讓邏輯推薦項目(rec_items)根據做過 ensemble 的 score 排序。<br/>
-
-#### Tag Re-Order
-參考 Tag 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
-```
-{
-   "rec_logic":{
-      "filter_out_last_7_day_bought_items":false,
-      "filter_out_last_60_unfav_items":false,
-      "logic_list":[
-         {
-            "sort_by_score":true,
-            "logic_name":"ClickStream",
-            "num_of_ref_cs":8,
-            "alg_list":[
-               {
-                  "model_type":"cooc_pn",
-                  "weight":1,
-                  "alg_name":"I2I_Model"
-               },
-               {
-                  "model_type":"tp",
-                  "weight":1,
-                  "alg_name":"C2I_Model"
-               },
-               {
-                  "model_type":"tp",
-                  "weight":1,
-                  "alg_name":"CP2I_Model"
-               }
-            ],
-            "weight_of_alg_rec_gids_size":15,
-            "insert_cs_item_to_rec_items_first":true,
-            "cs_must_in_current_categ_code":false,
-            "random_cs_pool_order":true,
-            "use_all_alg_rec_gids":true,
-            "group_category_code_le":"3",
-            "max_size_of_rec_item_per_group":5,
-            "random_ref_cs_order":false
-         },
-         {
-            "logic_name":"WhiteCategory",
-            "weight_of_alg_rec_gids_size":1.5
-         },
-         {
-            "logic_name":"GlobalTP"
-         }
-      ],
-      "filter_out_non_repurchase_items":true
-   }
-}
-```
-
+(9) sort_by_score 設定為 true，讓推薦項目根據做過 ensemble 的 score 排序。<br/>
 
 
 ## 補充說明
