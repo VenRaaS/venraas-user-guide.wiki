@@ -33,7 +33,9 @@
 ### Rec_logic 及其成員
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。<br/>
 <br/>
-Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 跟 [邏輯 Logic](#邏輯-logic)。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Alg、Logic 跟 rec_logic 都提供了相關參數可做設定。一個 rec_logic 可同時使用多個 Logic，可透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg<br/>
+Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 跟 [邏輯 Logic](#邏輯-logic)。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Alg、Logic 跟 rec_logic 都提供了相關參數可做設定。<br/>
+<br/>
+一個 rec_logic 可同時使用多個 Logic，每個 Logic 也可同時使用多個 Alg。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -56,14 +58,14 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
 ```
 {
    "rec_logic":{
-      "logic_list":[
+      "logic_list":[ -------------------------------------------- (1)
          {
-            "logic_name":"CurrentItem", ------------------------- (1)
+            "logic_name":"CurrentItem", ------------------------- (2)
             "alg_list":[
                {
-                  "alg_name":"I2I_Model", ----------------------- (2)
+                  "alg_name":"I2I_Model", ----------------------- (3)
                   "ref_model":"cooc_pn",
-                  "random_by_vig":false ------------------------- (3)
+                  "random_by_vig":false ------------------------- (4)
                },
                {
                   "alg_name":"I2I_Model",
@@ -81,7 +83,7 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
                   "is_random_by_vig":false
                }
             ],
-            "weight_of_alg_rec_gids_size":1.5, ------------------ (4)
+            "weight_of_alg_rec_gids_size":1.5, ------------------ (5)
             "sort_by_score":false
          },
          {
@@ -92,15 +94,16 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_non_repurchase_items": true ------------------- (5)
+      "filter_out_non_repurchase_items": true ------------------- (6)
    }
 }
 ```
-(1) 選擇使用 Logic 'CurrentItem'<br/>
-(2) 選擇使用 Alg 'I2I_Model'<br/>
-(3) Alg 有相關參數可做調整<br/>
-(4) Logic 有相關參數可做調整<br/>
-(5) Rec_logic 有相關參數可做調整<br/>
+(1) 透過 'logic_list' 設定要使用的 Logic，此 rec_logic 依序會使用 CurrentItem、WhiteCategory 及 GlobalTP 這三個 Logic<br/>
+(2) 選擇使用 Logic 'CurrentItem'<br/>
+(3) 選擇使用 Alg 'I2I_Model'<br/>
+(4) Alg 有相關參數可做調整<br/>
+(5) Logic 有相關參數可做調整<br/>
+(6) Rec_logic 有相關參數可做調整<br/>
 
 
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
