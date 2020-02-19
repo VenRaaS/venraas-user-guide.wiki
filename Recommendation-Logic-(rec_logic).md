@@ -272,7 +272,7 @@ append_cartadd_goods_to_ref_cs | 是否將 cartadd_goods 放在參考歷程(ref_
 num_of_ref_cartadd_goods | 參考 cartadd_goods 的數量<br/>預設值為 5 | int | 
 cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
 insert_cs_item_to_rec_items_first | 是否將歷程本身(CS_ITEM)加入到推薦清單<br/>預設值為 true | boolean | 
-weight_of_alg_rec_gids_size | rec_gids 參考數量調整權重，參考推薦項目數量加成機制<br/>預設值為 1，最小值為 0 | double | 
+weight_of_alg_rec_gids_size | rec_gids 參考數量調整權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1，最小值為 0 | double | 
 use_all_alg_rec_gids | 是否參考 Alg 的所有 rec_gids。若設定為 false，當目標推薦個數足夠便停止參考後續 rec_gids，目標推薦個數 = weight_of_alg_rec_gids_size * topk<br/>預設值為 false | boolean | 
 
 max_size_of_rec_item_per_op | 限制每個歷程參考每個 Alg 可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
