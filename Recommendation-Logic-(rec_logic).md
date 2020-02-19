@@ -353,7 +353,7 @@ group_category_le | 統計偏好類別的 le<br/>預設值為 "3" | String |
 #### 邏輯說明
 參考 Rec API 參數傳入之 w_categ_info 使用 C2I_Model 產生 rec_items。<br/>
 <br/>
-WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，w_categ_info 的數量為 2，C2I_Model 會同時參考 2 個 w_categ_info，採平均分配的方式決定每個 w_categ_info 參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 w_categ_info 最多會採用 4 個 rec_gids.....，Alg1 因為只產生了 7 個 rec_gids，不足 8 個，再以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23、rec_gid24 及 rec_gid31。<br/>
+WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，w_categ_info 的數量為 2，C2I_Model 會同時參考 2 個 w_categ_info，採平均分配的方式決定每個 w_categ_info 參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 w_categ_info 最多會採用 4 個 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)<br/>
 
