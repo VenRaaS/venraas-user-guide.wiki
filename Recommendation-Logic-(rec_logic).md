@@ -49,11 +49,11 @@ filter_out_non_repurchase_items | 是否過濾已購商品<br/>預設值為 fals
 repurchase_items_consider_category_le | 過濾類別的 le<br/>預設值為 "3" | String | 
 repurchase_items_also_consider_ref_info | 是否也參考 ref_info 過濾已購商品<br/>預設值為 false | boolean | 
 filter_out_last_60_unfav_items | 是否過濾近 60 個 unfav 商品<br/>預設值為 false | boolean | 
-detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 key_tag 並加到 key_tag list<br/>預設值為 false | boolean | 
-detect_goods_name_key_tag_list_ref_cs_num | key_tag 的參考數量<br/>預設值為 5 | int | 
-goods_name_key_tag_list_min_sup | goods_name key_tag 的 min support<br/>預設值為 0.6 | double | 
-add_current_item_tag_list_to_key_tag_list | 是否將當下 item 的 tag 加到 key_tag list<br/>預設值為 false | boolean | 
-add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 key_tag list<br/>預設值為 false | boolean | 
+detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 key_tag 並加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+detect_goods_name_key_tag_list_ref_cs_num | key_tag 的參考數量<br/>預設值為 5，通常用於 [Tag Re-Order](#tag-re-order) | int | 
+goods_name_key_tag_list_min_sup | goods_name key_tag 的 min support<br/>預設值為 0.6，通常用於 [Tag Re-Order](#tag-re-order) | double | 
+add_current_item_tag_list_to_key_tag_list | 是否將當下 item 的 tag 加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 
 
 ### 一個 Rec_logic 範例
