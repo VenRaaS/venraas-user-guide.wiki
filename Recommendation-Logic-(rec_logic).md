@@ -1,7 +1,6 @@
 ## TOC
 * [Overview](#overview)
-  * [使用 Rec_logic 與 Rec API 溝通，設計推薦清單](#使用-rec_logic-與-rec-api-溝通設計推薦清單)
-  * [Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic](#rec_logic-的成員---演算法-alg-與-邏輯-logic)
+  * [Rec_logic 及其成員](#rec_logic-及其成員)
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
 
@@ -32,11 +31,11 @@
 ## Overview
 
 ### Rec_logic 及其成員
-Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Logic 也提供了相關參數可做設定。<br/>
+Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。<br/>
+<br/>
+Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Alg、Logic 跟 rec_logic 都提供了相關參數可做設定。一個 rec_logic 可同時使用多個 Logic，可透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
-<br/>
-一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
 
 #### Rec_logic 參數
 參數名稱 | 說明 | 型態 | 必填 
