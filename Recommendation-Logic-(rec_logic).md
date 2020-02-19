@@ -431,7 +431,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
             ],
             "use_all_alg_rec_gids":true, ------------------------ (7)
             "weight_of_alg_rec_gids_size":15, ------------------- (8)
-            "sort_by_score":false ------------------------------- (9)
+            "sort_by_score":true ------------------------------- (9)
          },
          {
             "logic_name":"WhiteCategory",
@@ -450,7 +450,9 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 (4) Alg 有相關參數可做調整<br/>
 (5) Logic 有相關參數可做調整<br/>
 (6) Rec_logic 有相關參數可做調整<br/>
-(7) use_all_alg_rec_gids 須設定為 true，參考演算法的所有推薦項目，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目，讓所有演算法項目都可以拿進來做 ensemble。<br/>
+(7) use_all_alg_rec_gids 設定為 true，讓所有演算法項目都可以拿進來做 ensemble，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目。<br/>
+(8) 加大 weight_of_alg_rec_gids_size 參考演算法推薦項目數量的權重。<br/>
+(9) sort_by_score 設定為 true，讓邏輯推薦項目(rec_items)根據做過 ensemble 的 score 排序。<br/>
 
 #### Tag Re-Order
 參考 Tag 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
