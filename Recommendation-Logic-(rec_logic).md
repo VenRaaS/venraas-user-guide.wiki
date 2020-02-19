@@ -479,9 +479,9 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
 ### 推薦項目數量權重調整機制
 有些原因會造成 model 的推薦項目無法被使用，例如 availability 被設定為 0 或是推薦項目不存在於 goods 資料表，可以用參數 'weight_of_topk' 或 'weight_of_alg_rec_gids_size' 加大參考推薦項目數量，解決用來參考的 rec_gids 不足的問題。<br/>
 <br/>
-以下圖為例，topk 設為 10，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.5，且 rec_gid13 及 rec_gid21 無法被使用，topk * weight_of_topk = 8 * 1.5 = 12，加大後的 topk 數量 / 參考的 model 數量 = 12 / 3 = 4 (無條件進位取 4)，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23、rec_gid24、rec_gid31、rec_gid32、rec_gid33 及 rec_gid34。
+以下圖為例，topk 設為 6，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.2，且 rec_gid13 及 rec_gid21 無法被使用，topk * weight_of_topk = 6 * 1.2 = 7.2，加大後的 topk 數量 / 參考的 model 數量 = 7.2 / 2 = 3.6 (無條件進位取 4)，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 6 個，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23 及 rec_gid24。
 
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example10.JPG)
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)
 
 
 ### VIG 隨機換位機制
