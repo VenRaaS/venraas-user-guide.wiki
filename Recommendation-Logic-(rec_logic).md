@@ -34,12 +34,25 @@
 ### 使用 Rec_logic 與 Rec API 溝通，設計推薦清單
 Rec_logic 是一種採用 JSON 格式的語法，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。
 
-### Rec_logic 的成員 - 演算法 Alg 與 邏輯 Logic
+### Rec_logic 及其成員
 Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏輯-logic)。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Alg 提供了相關參數可做設定。Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，Logic 也提供了相關參數可做設定。<br/>
 <br/>
-一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
-<br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
+一個 rec_logic 可同時使用多個 Logic，透過參數 'logic_list' 設定，每個 Logic 也可同時使用多個 Alg，透過參數 'alg_list' 設定，rec_logic 本身也提供了其他相關參數可做設定。<br/>
+
+#### Rec_logic 參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_list | [Logic](#logic) array | List<Object> | V
+filter_out_non_repurchase_items | 是否過濾已購商品<br/>預設值為 false | boolean | 
+repurchase_items_consider_category_le | 過濾類別的 le<br/>預設值為 "3" | String | 
+repurchase_items_also_consider_ref_info | 是否也參考 ref_info 過濾已購商品<br/>預設值為 false | boolean | 
+filter_out_last_60_unfav_items | 是否過濾近 60 個 unfav 商品<br/>預設值為 false | boolean | 
+detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 goods_name key tag<br/>預設值為 false | boolean | 
+detect_goods_name_key_tag_list_ref_cs_num | goods_name key tag 的參考數量<br/>預設值為 5 | int | 
+goods_name_key_tag_list_min_sup | goods_name key tag 的 min support<br/>預設值為 0.6 | double | 
+add_current_item_tag_list_to_key_tag_list | 是否將當下 item 的 tag 加到 key_tag_list<br/>預設值為 false | boolean | 
+add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 key_tag_list<br/>預設值為 false | boolean | 
 
 
 ### 一個 Rec_logic 範例
@@ -372,7 +385,6 @@ group_category_le | 統計偏好類別的 le<br/>預設值為 "3" | String |
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'FavoriteCategory' | String | V
-alg_list | [Alg](#alg) array | List<Object> | V | 
 category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 
 
@@ -423,7 +435,7 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
 
 
 #### Tag Re-Order
-參考 Tag 的分數，將分數較高的推薦項目往前排。<br/>
+Tag Re-Order 是指參考 商品被標記的 tag (item-tag) 及 使用者身上的 tag (user-tag)，重新調整推薦項目的分數，將推薦項目依照調整過後的分數由高到低排序，分數最高的推薦項目會在第一個。<br/>
 示範的 rec_logic 如下：
 ```
 {
