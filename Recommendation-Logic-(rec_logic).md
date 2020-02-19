@@ -44,7 +44,7 @@ Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 與 [邏輯 Logic](#邏�
 #### Rec_logic 參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
-logic_list | 使用的 [邏輯 Logic](#邏輯-logic) | List<Object> | V | 
+logic_list | 使用的 [邏輯 Logic](#邏輯-logic) 清單 | List<Object> | V | 
 filter_out_non_repurchase_items | 是否過濾已購商品<br/>預設值為 false | boolean | 
 repurchase_items_consider_category_le | 過濾類別的 le<br/>預設值為 "3" | String | 
 repurchase_items_also_consider_ref_info | 是否也參考 ref_info 過濾已購商品<br/>預設值為 false | boolean | 
