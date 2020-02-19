@@ -145,7 +145,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'I2I_Model' | String | V
-ref_model | 參考的 model name e.g.'cooc_i2i' | String | V
+ref_model | 參考的 model name，例如 'cooc_i2i' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -180,7 +180,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model name e.g.'tp' | String | V
+ref_model | 參考的 model name，例如 'tp' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -215,7 +215,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
-ref_model | 參考的 model name e.g.'tp' | String | V
+ref_model | 參考的 model name，例如 'tp' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -250,7 +250,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'U2I_Model' | String | V
-ref_model | 參考的 model name e.g.'uuu_u2i' | String | V
+ref_model | 參考的 model name，例如 'uuu_u2i' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
@@ -272,7 +272,7 @@ CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentItem' | String | V
-alg_list | 使用的 [演算法 Alg](#演算法-alg) | List<Object> | V | 
+alg_list | 使用的 [演算法 Alg](#演算法-alg) 清單 | List<Object> | V | 
 weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 key_tag_list_score_weight | key tag score 權重<br/>預設值為 100  | double |  
@@ -295,7 +295,7 @@ ClickStream 產生推薦清單的方式以下圖做說明，假設 topk 設為 8
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'ClickStream' | String | V
-alg_list | 使用的 [演算法 Alg](#演算法-alg) | List<Object> | V | 
+alg_list | 使用的 [演算法 Alg](#演算法-alg) 清單 | List<Object> | V | 
 random_cs_pool_order | 是否隨機排序歷程池(cs_pool)中的歷程<br/>預設值為 false | boolean | 
 num_of_ref_cs | 參考歷程(ref_cs)的數量<br/>預設值為 5 | int |
 random_ref_cs_order | 是否隨機排序參考歷程(ref_cs)<br/>預設值為 true | boolean | 
@@ -344,7 +344,7 @@ CurrentPosition 產生推薦清單的方式以下圖做說明，假設 topk 設�
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentPosition' | String | V
-alg_list | 使用的 [演算法 Alg](#演算法-alg) | List<Object> | V | 
+alg_list | 使用的 [演算法 Alg](#演算法-alg) 清單 | List<Object> | V | 
 ref_from | 參考來源，可設定為 f_categ_info、w_categ_info 或 ref_info<br/>預設值為 "ref_info" | String | 
 num_of_ref_info_item | 參考 ref_info 項目的數量<br/>預設值為 Integer.MAX_VALUE | int | 
 random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目<br/>預設值為 true | boolean | 
