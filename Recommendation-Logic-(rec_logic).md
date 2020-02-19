@@ -273,12 +273,12 @@ num_of_ref_cartadd_goods | 參考 cartadd_goods 的數量<br/>預設值為 5 | i
 cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
 insert_cs_item_to_rec_items_first | 是否將歷程本身(CS_ITEM)加入到推薦清單<br/>預設值為 true | boolean | 
 weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
-use_all_alg_rec_gids | 是否參考演算法的所有推薦項目，通常用於 [Ensemble](#ensemble)。若設定為 false，當目標推薦個數足夠便停止參考後續 rec_gids，目標推薦個數 = weight_of_alg_rec_gids_size * topk<br/>預設值為 false | boolean | 
 max_size_of_rec_item_per_op | 限制每個歷程參考每個演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
 group_category_code_le | 參考第幾層的 category_code 進行 grouping<br/>預設值為 "" (表示不做 grouping) | String | 
 max_size_of_rec_item_per_group | 限制每個 group 的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 key_tag_list_score_weight | key tag score 權重<br/>預設值為 100 | double |  
+use_all_alg_rec_gids | 是否參考所有演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
@@ -296,10 +296,10 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentItem' | String | V
 alg_list | [Alg](#alg) array | List<Object> | V | 
-use_all_alg_rec_gids | 是否參考 model 的所有推薦項目 (false為當「目標推薦個數足夠」即停止，目標推薦個數 = weight_of_alg_rec_gids_size * topk)<br/>預設值為 false | boolean | 
 weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 key_tag_list_score_weight | key tag score 權重<br/>預設值為 100  | double |  
+use_all_alg_rec_gids | 是否參考所有演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
@@ -450,7 +450,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 (4) Alg 有相關參數可做調整<br/>
 (5) Logic 有相關參數可做調整<br/>
 (6) Rec_logic 有相關參數可做調整<br/>
-(7) use_all_alg_rec_gids 須設定為 true，參考演算法的所有推薦項目，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目，如此可以讓所有演算法項目都拿進來做 ensemble<br/>
+(7) use_all_alg_rec_gids 須設定為 true，參考演算法的所有推薦項目，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目，讓所有演算法項目都可以拿進來做 ensemble。<br/>
 
 #### Tag Re-Order
 參考 Tag 的分數，將分數較高的推薦項目往前排，示範的 rec_logic 如下：
@@ -514,7 +514,6 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example10.JPG)
 
-use_all_alg_rec_gids use_all_alg_rec_gids use_all_alg_rec_gids use_all_alg_rec_gids 
 
 ### VIG 隨機換位機制
 VIG 是指 Very Important Good，VIG 隨機換位機制會隨機調整 model 推薦項目的順序，若商品是 VIG，會有 80% 機率被重新排列到 model 的前面，而非 VIG 只有 20% 的機率。<br/>
