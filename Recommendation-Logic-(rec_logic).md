@@ -12,10 +12,9 @@
   * [U2I_Model](#alg-u2i_model)   
 
 * [邏輯 Logic](#邏輯-logic)
-  * [ClickStream](#logic-clickstream)
   * [CurrentItem](#logic-currentitem)
+  * [ClickStream](#logic-clickstream)
   * [WhiteCategory](#logic-whitecategory)
-  * [FavorCategory](#logic-favorcategory)
   * [CurrentPosition](#logic-currentposition)
   * [GlobalTP](#logic-globaltp)
   * [Group_FavorCateg](#logic-group_favorcateg)
@@ -246,6 +245,27 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ## 邏輯 Logic
 Logic 可結合多個演算法依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的演算法，Logic 也提供了其他相關參數可做設定。<br/>
 
+### Logic 'CurrentItem'
+
+#### 邏輯說明
+參考目前頁面的資訊產生 rec_items，可透過 Rec API 參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的演算法。<br/>
+<br/>
+CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考 Rec API 傳入之參數(e.g. gid or categ_code)，先使用 Alg1 參考 current_item_info1 (e.g. gid) 產生 8 個 rec_gids，若不足 8 個演算法推薦項目，再使用 Alg2 參考 current_item_info2 (e.g. categ_code) 產生 8 個演算法推薦項目，最後會被推薦出來的 rec_items 會有 7 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。因 topk 設為 8，但 CurrentItem 實際只產生出 7 個 rec_items，剩下的 1 個 rec_items 將由後續的 Logic 產生。<br/>
+
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
+
+#### 邏輯參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'CurrentItem' | String | V
+alg_list | [Alg](#alg) array | List<Object> | V | 
+weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
+add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+key_tag_list_score_weight | key tag score 權重<br/>預設值為 100  | double |  
+use_all_alg_rec_gids | 是否參考所有演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
+sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
+
+
 ### Logic 'ClickStream'
 
 #### 邏輯說明
@@ -256,7 +276,6 @@ Logic 可結合多個演算法依照特定推薦邏輯產生出 rec_items，可�
 ClickStream 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考歷程(ref_cs)的數量為 2，每個 Alg 會同時參考 2 個歷程，採平均分配的方式決定每個歷程參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個歷程最多會採用 4 個 rec_gids，Alg1 因為只產生了 7 個 rec_gids，不足 8 個，再以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23、rec_gid24 及 rec_gid31。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example6.JPG)<br/>
-
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -282,25 +301,20 @@ use_all_alg_rec_gids | 是否參考所有演算法推薦項目，通常用於 [E
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
-### Logic 'CurrentItem'
+### Logic 'WhiteCategory'
 
 #### 邏輯說明
-參考目前頁面的資訊產生 rec_items，可透過 Rec API 參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的演算法。<br/>
+參考 Rec API 參數傳入之 w_categ_info 使用 C2I_Model 產生 rec_items。<br/>
 <br/>
-CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考 Rec API 傳入之參數(e.g. gid or categ_code)，先使用 Alg1 參考 current_item_info1 (e.g. gid) 產生 8 個 rec_gids，若不足 8 個演算法推薦項目，再使用 Alg2 參考 current_item_info2 (e.g. categ_code) 產生 8 個演算法推薦項目，最後會被推薦出來的 rec_items 會有 7 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。因 topk 設為 8，但 CurrentItem 實際只產生出 7 個 rec_items，剩下的 1 個 rec_items 將由後續的 Logic 產生。<br/>
+WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，w_categ_info 的數量為 2，C2I_Model 會同時參考 2 個 w_categ_info，採平均分配的方式決定每個 w_categ_info 參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 w_categ_info 最多會採用 4 個 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。<br/>
 
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)<br/>
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
-logic_name | 必須設定為 'CurrentItem' | String | V
-alg_list | [Alg](#alg) array | List<Object> | V | 
+logic_name | 必須設定為 'WhiteCategory' | String | V
 weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
-add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
-key_tag_list_score_weight | key tag score 權重<br/>預設值為 100  | double |  
-use_all_alg_rec_gids | 是否參考所有演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
-sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
 ### Logic 'CurrentPosition'
@@ -323,6 +337,7 @@ random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目<br/>
 max_size_of_rec_item_per_alg | 限制每個演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
 weight_of_topk | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 
+
 ### Logic 'GlobalTP'
 
 #### 邏輯說明
@@ -339,7 +354,7 @@ logic_name | 必須設定為 'GlobalTP' | String | V
 #### 邏輯說明
 參考使用者的線上歷程產生樓層推薦，樓層推薦包含樓層的排序及各樓層的推薦商品。<br/>
 <br/>
-樓層的排序會參考使用者的短期歷程(近15步商品頁及分類頁)及長期歷程(歷程池中的所有歷程)進行統整，統整出 user 的偏好類別及樓層，依 user 的樓層偏好程度將樓層由上到下排列。各樓層的推薦商品會參考 user 的偏好類別產生推薦。<br/>
+樓層的排序會參考使用者的短期歷程(近15步商品頁及分類頁歷程)及長期歷程(歷程池中的所有歷程)進行彙整，彙整出 user 的偏好類別及偏好樓層，依 user 的樓層偏好程度將樓層由上到下排列。每個樓層內的推薦商品會參考 user 的偏好類別產生推薦。<br/>
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
@@ -348,49 +363,10 @@ logic_name | 必須設定為 'Group_FavorCateg' | String | V
 group_category_le | 統計偏好類別的 le<br/>預設值為 "3" | String |
 
 
-### Logic 'WhiteCategory'
-
-#### 邏輯說明
-參考 Rec API 參數傳入之 w_categ_info 使用 C2I_Model 產生 rec_items。<br/>
-<br/>
-WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，w_categ_info 的數量為 2，C2I_Model 會同時參考 2 個 w_categ_info，採平均分配的方式決定每個 w_categ_info 參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 w_categ_info 最多會採用 4 個 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。<br/>
-
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)<br/>
-
-#### 邏輯參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-logic_name | 必須設定為 'WhiteCategory' | String | V
-weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
-
-
-### Logic 'FavorCategory'
-
-#### 邏輯說明
-參考傳入參數 f_categ_info 產生推薦項目。<br/>
-參考使用者的線上瀏覽歷程產生 rec_items，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
-<br/>
-歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在歷程池(cs_pool)供推薦使用。<br/>
-<br/>
-邏輯參考 Alg 的方式以下圖為例，topk 設為 10，從歷程池參考的歷程數量為 3，使用了 3 個 Alg，採平均分配的方式決定每個 Alg 參考的 rec_gids 數量，即 10 / 3 = 3.33 (無條件進位取 4)，每個 Alg 會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 10 個 (topk = 10)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23、rec_gid24、rec_gid31 及 rec_gid32。<br/>
-
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example9.JPG)<br/>
-
-#### 邏輯參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-logic_name | 必須設定為 'FavorCategory' | String | V
-alg_list | [Alg](#alg) array | List<Object> | V | 
-num_of_ref_fc | 參考偏好類別數量<br/>預設值為 Integer.MAX_VALUE | int |
-random_fc_order | 隨機或依排順序選取偏好類別，true 為隨機<br/>預設值為 true | boolean | 
-weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
-max_size_of_rec_item_per_fc | 限制每個演算法可推薦出的商品個數 (Y2)，因此每個歷程推薦的商品個數為 min(Y1, Y2)。(目前沒有設)<br/>預設值為 Integer.MAX_VALUE | int | 
-
-
 ### Logic 'FavoriteCategory'
 
 #### 邏輯說明
-參考使用者的線上歷程推薦偏好類別。<br/>
+參考使用者的線上瀏覽歷程推薦偏好類別。<br/>
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
