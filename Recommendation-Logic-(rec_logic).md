@@ -46,8 +46,8 @@ repurchase_items_consider_category_le | 過濾不會重複購買推薦項目時�
 repurchase_items_also_consider_ref_info | 過濾不會重複購買推薦項目時，是否也考慮 Rec API 傳入之 ref_info<br/>預設值為 false | boolean | 
 filter_out_last_60_unfav_items | 是否過濾近 60 個 [unfavadd](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-action) 商品<br/>預設值為 false | boolean | 
 detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 key_tag 並加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
-detect_goods_name_key_tag_list_ref_cs_num | key_tag 的參考數量<br/>預設值為 5，通常用於 [Tag Re-Order](#tag-re-order) | int | 
-goods_name_key_tag_list_min_sup | goods_name key_tag 的 min support<br/>預設值為 0.6，通常用於 [Tag Re-Order](#tag-re-order) | double | 
+detect_goods_name_key_tag_list_ref_cs_num | 偵測 key_tag 的歷程參考數量<br/>預設值為 5，通常用於 [Tag Re-Order](#tag-re-order) | int | 
+goods_name_key_tag_list_min_sup | 偵測 key_tag 的 min support，min support 越大，產生的 key_tag 會較少但較精準<br/>預設值為 0.6，通常用於 [Tag Re-Order](#tag-re-order) | double | 
 add_current_item_tag_list_to_key_tag_list | 是否將當下 item 的 tag 加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 
@@ -433,7 +433,7 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
 
 
 #### Tag Re-Order
-Tag Re-Order 是指參考 商品被標記的 tag (item-tag) 及 使用者身上的 tag (user-tag)，重新調整推薦項目的分數，將推薦項目依照調整過後的分數由高到低排序，分數最高的推薦項目會在第一個。<br/>
+Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者身上的 tag (user-tag)」，重新調整推薦項目的分數，將推薦項目依照調整過後的分數由高到低排序，分數最高的推薦項目會在第一個。<br/>
 示範的 rec_logic 如下：
 ```
 {
@@ -471,7 +471,7 @@ Tag Re-Order 是指參考 商品被標記的 tag (item-tag) 及 使用者身上�
 (3) 選擇使用 Alg 'C2I_Model' 加入做 Tag Re-Order<br/>
 (4) add_key_tag_list_score 設定為 true，會將有 match 到 user tag 的推薦項目的 tag 分數加到原有推薦項目分數上<br/>
 (5) key_tag_list_score_weight 用來設定 tag 分數的權重，tag score = tag score * key_tag_list_score_weight<br/>
-(7) sort_by_score 設定為 true，讓推薦項目根據加上 tag score 的 score 排序<br/>
+(7) sort_by_score 設定為 true，讓推薦項目根據加上 tag score 的分數排序<br/>
 
 
 ## 補充說明
