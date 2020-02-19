@@ -262,7 +262,7 @@ ClickStream 產生推薦清單的方式以下圖為例，假設 topk 設為 8，
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'ClickStream' | String | V
-alg_list | [Alg](#alg) array | List<Object> | V | 
+alg_list | 使用的 [Alg](#alg)，由第一個開始使用 | List<Object> | V | 
 random_cs_pool_order | 是否隨機排序歷程池(cs_pool)中的歷程<br/>預設值為 false | boolean | 
 num_of_ref_cs | 參考歷程(ref_cs)的數量<br/>預設值為 5 | int |
 random_ref_cs_order | 是否隨機排序參考歷程(ref_cs)<br/>預設值為 true | boolean | 
@@ -272,11 +272,10 @@ append_cartadd_goods_to_ref_cs | 是否將 cartadd_goods 放在參考歷程(ref_
 num_of_ref_cartadd_goods | 參考 cartadd_goods 的數量<br/>預設值為 5 | int | 
 cs_must_in_current_categ_code | 參考的歷程是否必須隸屬於 category_code 下 (通常用於分類頁推薦)<br/>預設值為 false | boolean | 
 insert_cs_item_to_rec_items_first | 是否將歷程本身(CS_ITEM)加入到推薦清單<br/>預設值為 true | boolean | 
-weight_of_alg_rec_gids_size | rec_gids 參考數量調整權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1，最小值為 0 | double | 
+weight_of_alg_rec_gids_size | [推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1，最小值為 0 | double | 
 use_all_alg_rec_gids | 是否參考 Alg 的所有 rec_gids。若設定為 false，當目標推薦個數足夠便停止參考後續 rec_gids，目標推薦個數 = weight_of_alg_rec_gids_size * topk<br/>預設值為 false | boolean | 
-
 max_size_of_rec_item_per_op | 限制每個歷程參考每個 Alg 可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
-group_category_code_le | 參考第幾層的 category_code 進行 grouping<br/>預設值為 "" ("" 表示不做 grouping) | String | 
+group_category_code_le | 參考第幾層的 category_code 進行 grouping<br/>預設值為 "" (表示不做 grouping) | String | 
 max_size_of_rec_item_per_group | 限制每個 group 的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 key_tag_list_score_weight | key tag score 權重<br/>預設值為 100 | double |  
