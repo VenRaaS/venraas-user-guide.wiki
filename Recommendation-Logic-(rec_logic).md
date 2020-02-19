@@ -244,16 +244,16 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 
 ## 邏輯 Logic
-Logic 可結合多個 Alg 依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的 Alg，Logic 也提供了其他相關參數可做設定。<br/>
+Logic 可結合多個演算法依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的演算法，Logic 也提供了其他相關參數可做設定。<br/>
 
 ### Logic 'ClickStream'
 
 #### 邏輯說明
-參考使用者的線上瀏覽歷程產生 rec_items，依照 alg_list 內 Alg 的順序，從第一個 Alg 開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的 Alg。<br/>
+參考使用者的線上瀏覽歷程產生 rec_items，依照 alg_list 內 Alg 的順序，從第一個演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的演算法。<br/>
 <br/>
-歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在「歷程池(cs_pool)」中，依時間由新到舊排列，最新的歷程會被放在第一個，ClickStream 會從歷程池中取得「參考歷程(ref_cs)」用來產生推薦清單，由第一個歷程開始使用。<br/>
+歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在「歷程池(cs_pool)」中，依時間由新到舊排列，最新的歷程會被放在第一個，優先被使用，ClickStream 會從歷程池中取得「參考歷程(ref_cs)」用來產生推薦清單。<br/>
 <br/>
-ClickStream 產生推薦清單的方式以下圖為例，假設 topk 設為 8，參考歷程(ref_cs)的數量為 2，每個 Alg 會同時參考 2 個歷程，採平均分配的方式決定每個歷程參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個歷程最多會採用 4 個 rec_gids，Alg1 因為只能產生 7 個 rec_gids，不足 8 個，以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 會有 8 個 (topk = 8)，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid31。<br/>
+ClickStream 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考歷程(ref_cs)的數量為 2，每個 Alg 會同時參考 2 個歷程，採平均分配的方式決定每個歷程參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個歷程最多會採用 4 個 rec_gids，Alg1 因為只產生了 7 個 rec_gids，不足 8 個，再以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23、rec_gid24 及 rec_gid31。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example6.JPG)<br/>
 
