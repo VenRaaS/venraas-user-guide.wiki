@@ -31,7 +31,7 @@
 ## Overview
 
 ### Rec_logic 及其成員
-Rec_logic 是一種採用 JSON 格式的語法，用來與 [Rec API](https://github.com/VenRaaS/venraas-user-guide/wiki/Recommendation-Request-(Rec-API)) 溝通，可透過修改 rec_logic 來設計推薦清單的內容。<br/>
+Rec_logic 是一個 [Rec API](https://github.com/VenRaaS/venraas-user-guide/wiki/Recommendation-Request-(Rec-API)) 的傳入參數，語法採用 JSON 格式，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。<br/>
 <br/>
 Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 跟 [邏輯 Logic](#邏輯-logic)，Rec_logic、Alg 跟 Logic 都提供了相關參數可做設定。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，一個 rec_logic 可同時使用多個 Logic，從參數 'logic_list' 做設定，每個 Logic 也可同時使用多個 Alg，從參數 'alg_list' 做設定。<br/>
 <br/>
