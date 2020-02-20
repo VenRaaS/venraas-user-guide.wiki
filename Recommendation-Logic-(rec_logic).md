@@ -81,7 +81,7 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
                   "is_random_by_vig":false
                }
             ],
-            "weight_of_alg_rec_gids_size":1.5, ------------------ (5)
+            "weight_of_alg_rec_gids_size":1.5, ------------------ (6)
             "sort_by_score":false
          },
          {
@@ -92,7 +92,7 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_non_repurchase_items": true ------------------- (6)
+      "filter_out_non_repurchase_items": true ------------------- (7)
    }
 }
 ```
