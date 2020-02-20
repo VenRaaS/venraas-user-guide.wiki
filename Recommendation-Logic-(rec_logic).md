@@ -436,7 +436,9 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
 #### Tag Re-Order
 Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者身上的 tag (user-tag)」，重新調整推薦項目的分數，將推薦項目依照調整過後的分數由高到低排序，分數最高的推薦項目會在第一個。<br/>
 <br/>
+<br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/user_item_tag_example.JPG)
+<br/>
 <br/>
 示範的 rec_logic 如下：
 ```
