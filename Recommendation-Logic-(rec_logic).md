@@ -391,7 +391,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 ### 進階用法
 
 #### Ensemble
-Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目的分數，將推薦項目依照結合過後的分數由高到低排序，分數最高的推薦項目會在第一個。<br/>
+Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目的分數，將推薦項目依照結合過後的分數由高到低排序，分數最高的推薦項目會在第一個。使用 Ensemble 能產生出更精準的推薦清單。<br/>
 示範的 rec_logic 如下：
 ```
 {
@@ -434,7 +434,7 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
 
 
 #### Tag Re-Order
-Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者身上的 tag (user-tag)」，重新調整推薦項目的分數，將推薦項目依照調整過後的分數由高到低排序，分數最高的推薦項目會在第一個。<br/>
+Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者身上的 tag (user-tag)」，重新調整推薦項目的分數，將推薦項目依照調整過後的分數由高到低排序，分數最高的推薦項目會在第一個。使用 Tag Re-Order 能產生出更個人化的推薦清單。<br/>
 <br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/user_item_tag_example.JPG)
