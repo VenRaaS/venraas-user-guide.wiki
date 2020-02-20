@@ -59,11 +59,11 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
       "logic_list":[ -------------------------------------------- (1)
          {
             "logic_name":"CurrentItem", ------------------------- (2)
-            "alg_list":[
+            "alg_list":[ ---------------------------------------- (3)
                {
-                  "alg_name":"I2I_Model", ----------------------- (3)
+                  "alg_name":"I2I_Model", ----------------------- (4)
                   "ref_model":"cooc_pn",
-                  "random_by_vig":false ------------------------- (4)
+                  "random_by_vig":false ------------------------- (5)
                },
                {
                   "alg_name":"I2I_Model",
@@ -96,12 +96,13 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
    }
 }
 ```
-(1) 透過 'logic_list' 設定要使用的 Logic，此 rec_logic 依序會使用 CurrentItem、WhiteCategory 及 GlobalTP 這三個 Logic<br/>
+(1) 透過 'logic_list' 設定要使用的 Logic，此 rec_logic 會依序使用 CurrentItem、WhiteCategory 及 GlobalTP 這三個 Logic<br/>
 (2) 選擇使用 Logic 'CurrentItem'<br/>
-(3) 選擇使用 Alg 'I2I_Model'<br/>
-(4) Alg 有相關參數可做調整<br/>
-(5) Logic 有相關參數可做調整<br/>
-(6) Rec_logic 有相關參數可做調整<br/>
+(3) 透過 'alg_list' 設定要使用的 Alg，此 rec_logic 會依序使用 I2I_Model、I2I_Model、CP2I_Model 及 C2I_Model 這四個 Alg<br/>
+(4) 選擇使用 Alg 'I2I_Model'<br/>
+(5) Alg 有相關參數可做調整<br/>
+(6) Logic 有相關參數可做調整<br/>
+(7) Rec_logic 有相關參數可做調整<br/>
 
 
 ### Rec API 參考 Rec_logic 產生推薦項目的運作方式
@@ -115,7 +116,7 @@ Alg 會從後端資料庫讀取 model 資料，根據演算法邏輯產生 rec_g
 ### Alg 'I2I_Model'
 
 #### 演算法說明
-參考 key 為 gid 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
+產生 Item to item 推薦項目，參考 key 包含有 gid 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *i2i* count 100
 1) "666"
@@ -150,7 +151,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'C2I_Model'
 
 #### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
+產生 Category to item 推薦項目，參考 key 包含有 category_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *tp* count 100
 1) "666"
@@ -185,7 +186,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'CP2I_Model'
 
 #### 演算法說明
-參考 key 為 category_code 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
+產生 Category Parent to item 推薦項目，參考 key 包含有 category_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *tp* count 100
 1) "666"
@@ -220,7 +221,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'U2I_Model'
 
 #### 演算法說明
-參考 key 為 uid 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
+產生 User to item 推薦項目，參考 key 包含有 uid 資訊 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *u2i_test* count 100
 1) "666"
