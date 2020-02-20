@@ -177,7 +177,7 @@ redis-node-01:6379>
 #### 演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
-alg_name | 必須設定為 'CP2I_Model' | String | V
+alg_name | 必須設定為 'C2I_Model' | String | V
 ref_model | 參考的 model name，例如 'tp' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
