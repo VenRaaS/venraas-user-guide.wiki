@@ -483,7 +483,7 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
 ### 推薦項目數量權重調整機制
 有些原因會造成 model 的推薦項目無法被使用，例如 availability 被設定為 0 或是推薦項目不存在於 goods 資料表，可以用參數 'weight_of_topk' 或 'weight_of_alg_rec_gids_size' 加大參考推薦項目數量，避免造成用來參考的 rec_gids 不足。<br/>
 <br/>
-以下圖做說明，假設 topk 設為 6，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.2，且 rec_gid13 及 rec_gid21 無法被使用，加大後的 topk 數量 = topk * weight_of_topk = 6 * 1.2 = 7.2，加大後的 topk 數量 / 參考的 model 數量 = 7.2 / 2 = 3.6 (無條件進位取 4)，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 6 個，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23 及 rec_gid24。若 weight_of_topk (或 weight_of_alg_rec_gids_size) 不做調整維持為 1，最後會被推薦出來的 rec_items 只會有 4 個，依序為 rec_gid11、rec_gid12、rec_gid22 及 rec_gid23。
+以下圖做說明，假設 topk 設為 6，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.2，且 rec_gid13 及 rec_gid21 無法被使用，weighted_topk = topk * weight_of_topk = 6 * 1.2 = 7.2 (無條件進位取 8)，weighted_topk = 8 / 2 = 4 (無條件進位取 4)，每個 model 最多會參考 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 6 個，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23 及 rec_gid24。若 weight_of_topk (或 weight_of_alg_rec_gids_size) 不做調整維持為 1，最後會被推薦出來的 rec_items 只會有 4 個，依序為 rec_gid11、rec_gid12、rec_gid22 及 rec_gid23。
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example10.JPG)
 
