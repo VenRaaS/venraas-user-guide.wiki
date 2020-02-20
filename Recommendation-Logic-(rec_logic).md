@@ -444,39 +444,37 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
    "rec_logic":{
       "logic_list":[
          {
-            "logic_name":"CurrentItem", ------------------------- (1)
+            "logic_name":"CurrentItem",
             "alg_list":[
                {
-                  "alg_name":"I2I_Model", ----------------------- (2)
+                  "alg_name":"I2I_Model",
                   "ref_model":"cooc_pn",
                   "weight":1
                },
                {
-                  "alg_name":"C2I_Model", ----------------------- (3)
+                  "alg_name":"C2I_Model",
                   "ref_model":"tp",
                   "weight":1
                }
             ],
             "weight_of_alg_rec_gids_size":15,
             "use_all_alg_rec_gids":true,
-            "add_key_tag_list_score":true, ---------------------- (4)
-            "key_tag_list_score_weight":100, -------------------- (5)
-            "sort_by_score":true -------------------------------- (6)
+            "add_key_tag_list_score":true, ---------------------- (1)
+            "key_tag_list_score_weight":100, -------------------- (2)
+            "sort_by_score":true -------------------------------- (3)
          },
          {
             "logic_name":"GlobalTP"
          }
-      ]
+      ],
+      "detect_goods_name_key_tag_list_by_click_stream":true ----- (4)
    }
 }
 ```
-(1) 選擇使用 Logic 'CurrentItem' 做 Tag Re-Order<br/>
-(2) 選擇使用 Alg 'I2I_Model' 加入做 Tag Re-Order<br/>
-(3) 選擇使用 Alg 'C2I_Model' 加入做 Tag Re-Order<br/>
-(4) add_key_tag_list_score 設定為 true，會將有 match 到 user tag 的推薦項目的 tag 分數加到原有推薦項目分數上<br/>
-(5) key_tag_list_score_weight 用來設定 tag 分數的權重，tag score = tag score * key_tag_list_score_weight<br/>
-(7) sort_by_score 設定為 true，讓推薦項目根據加上 tag score 的分數排序<br/>
-
+(1) add_key_tag_list_score 設定為 true，將 key_tag 的分數加到推薦項目的分數上<br/>
+(2) key_tag_list_score_weight 用來設定 tag 分數的權重，tag score = tag score * key_tag_list_score_weight<br/>
+(3) sort_by_score 設定為 true，讓推薦項目根據加上 key_tag score 的分數排序<br/>
+(4) detect_goods_name_key_tag_list_by_click_stream 設定為 true，從瀏覽歷程偵測 user 的歷程 key_tag 並加到 key_tag list<br/>
 
 ## 補充說明
 
