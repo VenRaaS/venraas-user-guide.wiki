@@ -116,7 +116,7 @@ Alg 會從後端資料庫讀取 model 資料，根據演算法邏輯產生 rec_g
 ### Alg 'I2I_Model'
 
 #### 演算法說明
-產生 Item to item 推薦項目，參考 key 包含有 gid 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
+產生 Item to item list 推薦項目，參考 key 包含有 gid 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *i2i* count 100
 1) "666"
@@ -151,7 +151,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'C2I_Model'
 
 #### 演算法說明
-產生 Category to item 推薦項目，參考 key 包含有 category_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
+產生 Category to item list 推薦項目，參考 key 包含有 category_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *tp* count 100
 1) "666"
@@ -186,7 +186,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'CP2I_Model'
 
 #### 演算法說明
-產生 Category Parent to item 推薦項目，參考 key 包含有 category_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
+產生 Category_Parent to item list 推薦項目，Category_Parent 是指父類別，演算法會去尋找當下 category_code 的上一層類別 category_code，參考 key 包含有 category_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *tp* count 100
 1) "666"
@@ -221,7 +221,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 ### Alg 'U2I_Model'
 
 #### 演算法說明
-產生 User to item 推薦項目，參考 key 包含有 uid 資訊 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
+產生 User to item list 推薦項目，參考 key 包含有 uid 資訊 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *u2i_test* count 100
 1) "666"
