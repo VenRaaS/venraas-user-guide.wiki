@@ -485,7 +485,7 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
 <br/>
 以下圖做說明，假設 topk 設為 6，weight_of_topk (或 weight_of_alg_rec_gids_size) 設為 1.2，且 rec_gid13 及 rec_gid21 無法被使用，加大後的 topk 數量 = topk * weight_of_topk = 6 * 1.2 = 7.2，加大後的 topk 數量 / 參考的 model 數量 = 7.2 / 2 = 3.6 (無條件進位取 4)，每個 model 會撈 4 個 rec_gids，最後會被推薦出來的 rec_items 會有 6 個，依序為 rec_gid11、rec_gid12、rec_gid14、rec_gid22、rec_gid23 及 rec_gid24。若 weight_of_topk (或 weight_of_alg_rec_gids_size) 不做調整維持為 1，最後會被推薦出來的 rec_items 只會有 4 個，依序為 rec_gid11、rec_gid12、rec_gid22 及 rec_gid23。
 
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example10.JPG)
 
 
 ### VIG 隨機換位機制
