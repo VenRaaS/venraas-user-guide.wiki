@@ -469,14 +469,14 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
             "logic_name":"GlobalTP"
          }
       ],
-      "detect_goods_name_key_tag_list_by_click_stream":true ----- (4)
+      "detect_goods_name_key_tag_list_by_click_stream":false ---- (4)
    }
 }
 ```
 (1) add_key_tag_list_score 設定為 true，將 key_tag 的分數加到推薦項目的分數上<br/>
 (2) key_tag_list_score_weight 用來設定 tag 分數的權重，tag score = tag score * key_tag_list_score_weight<br/>
 (3) sort_by_score 設定為 true，讓推薦項目根據加上 key_tag score 的分數排序<br/>
-(4) detect_goods_name_key_tag_list_by_click_stream 設定為 true，從瀏覽歷程偵測 user 的歷程 key_tag 並加到 key_tag list<br/>
+(4) 若 detect_goods_name_key_tag_list_by_click_stream 設定為 true，可從瀏覽歷程偵測 user 的歷程 key_tag 並加到 key_tag list<br/>
 
 ## 補充說明
 
