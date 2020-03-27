@@ -152,13 +152,13 @@ where **$CODENAME** is specified in file **codename.txt** along with the given p
 `gsutil ls gs://ven-cust-$CODENAME/weblog/`
 
 * Download weblog to local current folder  
-`gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_20160418.tsv.gz .`
+`gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_20160418*.tsv.gz .`
 
 * Download weblog to local with the duration from Apr,18 to Apr,21  
-`gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
+`gsutil cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}*.tsv.gz .`
 
 * Download weblog to local in parallel (perform a parallel copy with multi-threaded/multi-processing)  
-`gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}.tsv.gz .`
+`gsutil -m cp gs://ven-cust-$CODENAME/weblog/weblog_201604{18..21}*.tsv.gz .`
 
 
 ---
