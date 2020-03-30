@@ -217,6 +217,7 @@ ORDER_NO | 訂單編號 | v
 SEQ | [正整數值] 訂單中物品被給予的順序號, EX: 1, 2, 3, … | v
 ORDER_DATE | 訂單日期時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 GID | 商品碼 | v
+SKU | SKU碼，區別顏色、尺寸..等 |
 CURRENCY | ISO 4217貨幣代碼, EX: TWD | v
 SALE_PRICE | [數值] 物品單價 | v
 FINAL_PRICE | [數值] 最後結帳物品單價 | v
