@@ -34,6 +34,9 @@ Please see [managing data encryption](https://cloud.google.com/storage/docs/encr
 * CentOS 7.x or Ubuntu 14.04
 * Python 2.7
 
+If you need upload gocc from Windows system, you could refer the following directions.
+(https://paper.dropbox.com/doc/Windows-10batch_data_transfer-rEHDxWIvpCpm6pkHcRUAq) ([Using batch_data_transfer on Windows 10]
+
 ## Installation
 #### Unpack package
 `tar -xvf batch_data_transfer.tar`
