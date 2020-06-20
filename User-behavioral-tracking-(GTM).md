@@ -60,4 +60,10 @@ For more information about installing the Google Tag Manager snippet, visit our 
    </p>    上圖，可以預覽合併作業對於個別物件(Variable, Tags, Trigger, …) 的 新增，修改項目。</p>
 
 ## Step 2: Customize js codes
+* Objective：由於各家網站對於細部的作法不同，需要配合網站的設計來調整後續的程式碼。
+![](https://storage.googleapis.com/venraas-github/img/sequencediagram.png)
+
+* Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
+  使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
+  ![](https://storage.googleapis.com/venraas-github/img/tags.png)
 ### Terminology
