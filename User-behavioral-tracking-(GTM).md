@@ -7,7 +7,7 @@
   * [Step 1: Create/Import Container](#step-1-createimport-container)
   * [Step 2: Customize js codes](#step-2-customize-js-codes)
     * [Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）](#step-2-1-調整-gtm-tags-程式碼取得主要變數例如uid-category)
-    * Step 2-2: 加入 js codes 在電商各相關網頁（例如：首頁、商品頁…）(#step-2-2-加入-js-codes-在電商各相關網頁例如首頁商品頁)
+    * [Step 2-2: 加入 js codes 在電商各相關網頁（例如：首頁、商品頁…）](#step-2-2-加入-js-codes-在電商各相關網頁例如首頁商品頁)
 * [Terminology](#terminology)
 
 ### Overview
@@ -329,7 +329,7 @@ eDM頁      | function ven_edm(){}        | [eDM頁範例](https://venraas.githu
 ```
 gtm內設置的代碼(ven_init)會在載入venraaspt.min.js後會去確認是否有venraasJob這個function，有就會去執行venraasJob。
 
-# Step 3: Publish & Testing
-Objective：發布 GTM 程式，建議發布前可以 Preview 並且測試成功後再發布上線。
+## Step 3: Publish & Testing
+* Objective：發布 GTM 程式，建議發布前可以 Preview 並且測試成功後再發布上線。
 
 ### Terminology
