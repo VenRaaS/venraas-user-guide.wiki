@@ -281,6 +281,13 @@ For more information about installing the Google Tag Manager snippet, visit our 
   ![](https://storage.googleapis.com/venraas-github/img/SampleSiteGoods.png)
 
 * 各頁面呼叫log的function列表
+頁面/事件 | js function | 範例頁URL
+--- | --- | ---
+首頁 | function ven_portal(){} | https://venraas.github.io/demo/GTM/portal.html
+
+
+
+
 
 * 呼叫推薦 (ven_recomd) 的rec_type, rec_pos參數值列表
 
