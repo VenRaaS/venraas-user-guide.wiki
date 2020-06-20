@@ -46,6 +46,8 @@
     </script>
     <!-- End Google Tag Manager -->
 ```
+> `GTM-XXXXXXX` 需置換為您上個步驟所產生的 [GTM Container ID](#whats-gtm-container-id)
+
   * Additionally, paste this code immediately after the opening **&lt;body&gt;** tag:
 ```
     <!-- Google Tag Manager (noscript) -->
@@ -166,7 +168,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
     ven_int("xxxxxxx", "sampleec.com.tw");
   })();
 ```
-> [token](#token) 需與 VenRaaS Console 上的設定相同
+> [token](#whats-venraas-token-and-code_name) 需與 VenRaaS Console 上的設定相同
 
 ##### [參考] gtm代碼主要函數（一般情況不需要修改）
 ###### 網頁瀏覽紀錄(weblog)(定義於GTM console中)： 
