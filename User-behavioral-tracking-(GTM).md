@@ -3,6 +3,7 @@
 * [GTM setting steps](#gtm-setting-steps)
   * [Step 0: Create GTM Account](#step-0-create-gtm-account)
   * [Step 1: Create/Import Container](#step-1-createimport-container)
+  * [Step 2: Customize js codes](#step-2-customize-js-codes)
 * [Terminology](#terminology)
 
 ### Overview
@@ -56,6 +57,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
   ### VenRaaSPageTag gtm代碼匯入:
 ![](https://storage.googleapis.com/venraas-github/img/containerfile.png)
 ![](https://storage.googleapis.com/venraas-github/img/containermerge.png)
-   </p>    上圖，可以預覽合併作業對於個別物件(Variable, Tags, Trigger, …) 的 新增，修改項目。
-## Step 2 Customize js codes
+   </p>    上圖，可以預覽合併作業對於個別物件(Variable, Tags, Trigger, …) 的 新增，修改項目。</p>
+
+## Step 2: Customize js codes
 ### Terminology
