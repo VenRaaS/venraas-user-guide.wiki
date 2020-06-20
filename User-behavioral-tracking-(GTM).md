@@ -161,11 +161,12 @@ For more information about installing the Google Tag Manager snippet, visit our 
 
  (function() {
     //ven_int(token, domain);
-    //token : [VenRaaS Console](http://console.venraas.tw/raas/) 提供的token
-    //domain : 網站主要domain
+    //token : VenRaaS 提供的token
+    //domain : 您的EC Site的主要domain
     ven_int("xxxxxxx", "sampleec.com.tw");
   })();
 ```
+  * [token 需與 VenRaaS Console 上的設定相同]()
 
 ##### [參考] gtm代碼主要函數（一般情況不需要修改）
 ###### 網頁瀏覽紀錄(weblog)(定義於GTM console中)： 
@@ -345,5 +346,6 @@ gtm內設置的代碼(ven_init)會在載入venraaspt.min.js後會去確認是否
 ![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID3.png)
 
 * What's VenRaaS Token and Code_Name?
-###### 請至 [VenRaaS Console](http://console.venraas.tw/raas/) 的「公司管理」中，查看 Token 及 Code_Name，每一個EC Site (公司) 於系統建立時會設定一個唯一的 Token 與 Code_Name。
+  * 請至 [VenRaaS Console](http://console.venraas.tw/raas/) 的「公司管理」中，查看 Token 及 Code_Name，每一個EC Site (公司) 於系統建立時會設定一個唯一的 Token 與 Code_Name。
+###### token
 ![](https://storage.googleapis.com/venraas-github/img/venraas%20token%20and%20codename.PNG)
