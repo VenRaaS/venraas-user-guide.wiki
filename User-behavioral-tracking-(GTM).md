@@ -277,8 +277,12 @@ For more information about installing the Google Tag Manager snippet, visit our 
 ```
 
 ### Step 2-2: 加入 js codes 在電商各相關網頁（例如：首頁、商品頁…）
-請參考範例網站(以 https://venraas.github.io/demo/GTM/portal.html )，並參考不同頁面的 View Source:
+請參考 [範例網站](https://venraas.github.io/demo/GTM/portal.html)，並參考不同頁面的 View Source:
   ![](https://storage.googleapis.com/venraas-github/img/SampleSiteGoods.png)
+
+* 各頁面呼叫log的function列表
+
+* 呼叫推薦 (ven_recomd) 的rec_type, rec_pos參數值列表
 
 # to be continued
 ### Terminology
