@@ -66,7 +66,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
 ![](https://storage.googleapis.com/venraas-github/img/sequencediagram.png)
 
 ### Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
-#### 使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
+##### 使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
   ![](https://storage.googleapis.com/venraas-github/img/tags.png)
 ```
 //使用者自行修改之函數
@@ -163,7 +163,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
 ```
 
 #### [參考] gtm代碼主要函數（一般情況不需要修改）
-   網頁瀏覽紀錄(weblog)(定義於GTM console中)： 
+##### 網頁瀏覽紀錄(weblog)(定義於GTM console中)： 
 
 ```
   //頁面瀏覽紀錄
@@ -226,7 +226,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
     return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
   }
 ```
-  推薦功能(ven_recomd)和其他需要使用之函數 (定義於GTM console中)：
+##### 推薦功能(ven_recomd)和其他需要使用之函數 (定義於GTM console中)：
 ```
 
   //venraas recomd
