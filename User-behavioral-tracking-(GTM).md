@@ -20,13 +20,15 @@
 * Objective：建議一個 GTM 帳號，第一次建立 GTM Account 時會同時要求建立一個 Container ，並取得一個唯一的Container ID
     - 如果已經建立好 GTM 帳號的話，可以直接到 Step 1
 
-* Step 0-0: gtm帳戶(account)和容器(container):
+### Step 0-0: gtm帳戶(account)和容器(container):
   * 使用者若是沒有 GTM帳戶，就需要建立帳戶和容器 (ref)
   * 新增帳戶(account)時，一定要新增一組容器(container)，一個帳號可以有多組容器.
 ![](https://storage.googleapis.com/venraas-github/img/createcontaineraccount.png)
-   </p>  建立帳戶後，會產生第一組容器的GTM程式碼：
+   </p>  建立帳戶後，會產生第一組容器的GTM程式碼：</p>
+
 ![](https://storage.googleapis.com/venraas-github/img/GTMprogram.png)
-* Step 0-1: [Install GTM Codes in WebSite](https://developers.google.com/tag-manager/quickstart):
+
+### Step 0-1: [Install GTM Codes in WebSite](https://developers.google.com/tag-manager/quickstart):
   * Paste this code as high in the **&lt;head&gt;** of the page as possible:
 ```
     <!-- Google Tag Manager -->
@@ -63,7 +65,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
 * Objective：由於各家網站對於細部的作法不同，需要配合網站的設計來調整後續的程式碼。
 ![](https://storage.googleapis.com/venraas-github/img/sequencediagram.png)
 
-* Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
+### Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
   使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
   ![](https://storage.googleapis.com/venraas-github/img/tags.png)
 ```
@@ -159,8 +161,10 @@ For more information about installing the Google Tag Manager snippet, visit our 
     ven_int("xxxxxxx", "sampleec.com.tw");
   })();
 ```
-### [參考] gtm代碼主要函數（一般情況不需要修改）
-    網頁瀏覽紀錄(weblog)(定義於GTM console中)：
+
+#### [參考] gtm代碼主要函數（一般情況不需要修改）
+   網頁瀏覽紀錄(weblog)(定義於GTM console中)： 
+
 ```
   //頁面瀏覽紀錄
   function ven_portal() {
@@ -222,4 +226,56 @@ For more information about installing the Google Tag Manager snippet, visit our 
     return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
   }
 ```
+  推薦功能(ven_recomd)和其他需要使用之函數 (定義於GTM console中)：
+```
+
+  //venraas recomd
+  //recPos : p, cap, gop...
+  //recType : AlsoView, ClickStream
+  //rowItems : 推薦商品數量
+  //recomdCallback : 呼叫推薦功能後, 所呼叫的function. 如：recomdCallback(jsonStr);
+  function ven_recomd(recPos, recType, rowItems, recomdCallback) {
+    //呼叫推薦
+    dataLayer.push({
+      "ven_recomd.rec_pos": recPos,
+      "ven_recomd.rec_type": recType,
+      "ven_recomd.topk": rowItems,
+      "ven_recomd.callback": recomdCallback,
+      "event" : "venRecomd"
+    });
+  }
+
+  //venraas trans_i for 購物車頁面,訂單/結帳頁面
+  function ven_trans_i(trans_i) {
+    dataLayer.push({
+      "ven_weblog.trans_i": trans_i
+    });
+  }
+
+  //venraas ref_info for 購物車頁面
+  function ven_ref_info(ref_info) {
+    dataLayer.push({
+      "ven_recomd.ref_info": ref_info
+    });
+  }
+
+  //venraas w_categ_info
+  function ven_w_categ_info(w_categ_info) {
+    dataLayer.push({
+      "ven_recomd.w_categ_info": w_categ_info
+    });
+  }
+
+  //venraas cartAdd for 商品頁面
+  //將商品放入購物車時呼叫
+  function ven_cartAdd(gid) {
+    dataLayer.push({
+      "ven_weblog.gid": gid,
+      "event" : "venCartAdd"
+    });
+  }
+```
+
+### Step 2-2: 加入 js codes 在電商各相關網頁（例如：首頁、商品頁…）
+請參考範例網站(以 https://venraas.github.io/demo/GTM/portal.html )，並參考不同頁面的 View Source:
 ### Terminology
