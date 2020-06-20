@@ -8,6 +8,7 @@
   * [Step 2: Customize js codes](#step-2-customize-js-codes)
     * [Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）](#step-2-1-調整-gtm-tags-程式碼取得主要變數例如uid-category)
     * [Step 2-2: 加入 js codes 在電商各相關網頁（例如：首頁、商品頁…）](#step-2-2-加入-js-codes-在電商各相關網頁例如首頁商品頁)
+  * [Step 3: Publish & Testing](#step-3-publish--testing)
 * [Terminology](#terminology)
 
 ### Overview
@@ -19,12 +20,12 @@
 ![](https://storage.googleapis.com/venraas-github/img/raas_ubt.PNG)
 ### GTM setting steps
 ![](https://storage.googleapis.com/venraas-github/img/setupGTMforVenraasPageTag.png)
-## Step 0: Create GTM Account
+#### Step 0: Create GTM Account
 
 * Objective：建議一個 GTM 帳號，第一次建立 GTM Account 時會同時要求建立一個 Container ，並取得一個唯一的Container ID
     - 如果已經建立好 GTM 帳號的話，可以直接到 Step 1
 
-### Step 0-0: gtm帳戶(account)和容器(container):
+##### Step 0-0: gtm帳戶(account)和容器(container):
   * 使用者若是沒有 GTM帳戶，就需要建立帳戶和容器 (ref)
   * 新增帳戶(account)時，一定要新增一組容器(container)，一個帳號可以有多組容器.
 ![](https://storage.googleapis.com/venraas-github/img/createcontaineraccount.png)
@@ -32,7 +33,7 @@
 
 ![](https://storage.googleapis.com/venraas-github/img/GTMprogram.png)
 
-### Step 0-1: [Install GTM Codes in WebSite](https://developers.google.com/tag-manager/quickstart):
+##### Step 0-1: [Install GTM Codes in WebSite](https://developers.google.com/tag-manager/quickstart):
   * Paste this code as high in the **&lt;head&gt;** of the page as possible:
 ```
     <!-- Google Tag Manager -->
@@ -53,24 +54,24 @@
     <!-- End Google Tag Manager (noscript) -->
 ```
 For more information about installing the Google Tag Manager snippet, visit our [Quick Start Guide](https://developers.google.com/tag-manager/quickstart)
-## Step 1: Create/Import Container
+#### Step 1: Create/Import Container
 
 * Objective：匯入已經準備好的 VenRaasPageTag 程式碼
     * 請下載檔案 https://venraas.github.io/venraaspt/GTM-K4T7HCQ_workspace230.json 並另存新檔。
     * 在匯入 Container 的時候需要決定匯入時候選項是「覆蓋」或是「合併」，建議可以利用自動合併作法保留 Container 既有的內容。
     * 合併成果後基本範本程式就會匯入到 Container
     * 相關物件命名都會以 ven_ 為開頭名稱
-  ### VenRaaSPageTag gtm代碼匯入:
+###### VenRaaSPageTag gtm代碼匯入:
 ![](https://storage.googleapis.com/venraas-github/img/containerfile.png)
 ![](https://storage.googleapis.com/venraas-github/img/containermerge.png)
    </p>    上圖，可以預覽合併作業對於個別物件(Variable, Tags, Trigger, …) 的 新增，修改項目。</p>
 
-## Step 2: Customize js codes
+#### Step 2: Customize js codes
 * Objective：由於各家網站對於細部的作法不同，需要配合網站的設計來調整後續的程式碼。
 ![](https://storage.googleapis.com/venraas-github/img/sequencediagram.png)
 
-### Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
-##### 使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
+##### Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
+###### 使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
   ![](https://storage.googleapis.com/venraas-github/img/tags.png)
 ```
 //使用者自行修改之函數
@@ -166,8 +167,8 @@ For more information about installing the Google Tag Manager snippet, visit our 
   })();
 ```
 
-#### [參考] gtm代碼主要函數（一般情況不需要修改）
-##### 網頁瀏覽紀錄(weblog)(定義於GTM console中)： 
+##### [參考] gtm代碼主要函數（一般情況不需要修改）
+###### 網頁瀏覽紀錄(weblog)(定義於GTM console中)： 
 
 ```
   //頁面瀏覽紀錄
@@ -230,7 +231,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
     return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
   }
 ```
-##### 推薦功能(ven_recomd)和其他需要使用之函數 (定義於GTM console中)：
+###### 推薦功能(ven_recomd)和其他需要使用之函數 (定義於GTM console中)：
 ```
 
   //venraas recomd
@@ -280,7 +281,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
   }
 ```
 
-### Step 2-2: 加入 js codes 在電商各相關網頁（例如：首頁、商品頁…）
+##### Step 2-2: 加入 js codes 在電商各相關網頁（例如：首頁、商品頁…）
 請參考 [範例網站](https://venraas.github.io/demo/GTM/portal.html)，並參考不同頁面的 View Source:
   ![](https://storage.googleapis.com/venraas-github/img/SampleSiteGoods.png)
 
@@ -329,7 +330,7 @@ eDM頁      | function ven_edm(){}        | [eDM頁範例](https://venraas.githu
 ```
 gtm內設置的代碼(ven_init)會在載入venraaspt.min.js後會去確認是否有venraasJob這個function，有就會去執行venraasJob。
 
-## Step 3: Publish & Testing
+#### Step 3: Publish & Testing
 * Objective：發布 GTM 程式，建議發布前可以 Preview 並且測試成功後再發布上線。
 
 ### Terminology
