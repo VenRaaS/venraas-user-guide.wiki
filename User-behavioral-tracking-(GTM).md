@@ -66,7 +66,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
 ![](https://storage.googleapis.com/venraas-github/img/sequencediagram.png)
 
 ### Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
-  使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
+#### 使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
   ![](https://storage.googleapis.com/venraas-github/img/tags.png)
 ```
 //使用者自行修改之函數
@@ -285,7 +285,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
 頁面/事件 | js function | 範例頁URL
 --- | --- | ---
 首頁 | function ven_portal(){} | [首頁範例](https://venraas.github.io/demo/GTM/portal.html)
-分類頁 (館架頁) | function ven_category(){} | [分類頁範例](https://venraas.github.io/demo/GTM/category.html?cid=)
+分類頁/館架頁 | function ven_category(){} | [分類頁範例](https://venraas.github.io/demo/GTM/category.html?cid=)
 商品頁 | function ven_good(){} | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)
 搜尋頁       | function ven_search(){}     | [搜尋頁範例](https://venraas.github.io/demo/GTM/search.html?search=iPhone+XS+MAX+512G)                                                                                                                                                                        
 購物車頁      | function ven_cart(){}       | [購物車頁範例](https://venraas.github.io/demo/GTM/cart.html) (呼叫ven_cart，將購物車商品傳入trans_i)
@@ -294,17 +294,16 @@ eDM頁      | function ven_edm(){}        | [eDM頁範例](https://venraas.githu
 點擊「加入購物車」鈕 | function ven_cartAdd(){}    | 當客人將商品加入購物車時，需要送出cartadd log，作法可參考 [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg) 點擊「放入購物車」鈕的動作。<br> `ven_cartAdd(gid);  //呼叫ven_cartAdd，並將加入購物車的gid傳入`
 自定頁面/事件 | function ven_log(action, page_type) | ref. [definition of action](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-action) and [definition of page type](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-page-type)
 
-
-
-
-
-
-
-
-
-
-
 * 呼叫推薦 (ven_recomd) 的rec_type, rec_pos參數值列表
+推薦版位 | rec_type | rec_pos | 範例頁URL
+--- | --- | --- | ---
+首頁-猜你喜歡 | ClickStream | p | [首頁範例](https://venraas.github.io/demo/GTM/portal.html)
+分類頁/館架頁-您可能會喜歡 | ClickStream | cap     | [分類頁範例](https://venraas.github.io/demo/GTM/category.html?cid=)
+商品頁-看此商品也看 | AlsoView    | gop     | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)
+商品頁-依您的歷程推薦 | ClickStream | gop_cs | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)<br>
+調整參數 `ven_recomd("gop_cs", "ClickStream", 10, recomd_callback);`
+
+
 
 # to be continued
 ### Terminology
