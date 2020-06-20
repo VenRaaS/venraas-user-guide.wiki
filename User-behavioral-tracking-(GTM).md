@@ -15,6 +15,25 @@
 ![](https://storage.googleapis.com/venraas-github/img/setupGTMforVenraasPageTag.png)
 #### Step 0: Create GTM Account
 
+* Objective：建議一個 GTM 帳號，第一次建立 GTM Account 時會同時要求建立一個 Container ，並取得一個唯一的Container ID
+    - 如果已經建立好 GTM 帳號的話，可以直接到 Step 1
 
-
+* Step 0-0: gtm帳戶(account)和容器(container):
+  * 使用者若是沒有 GTM帳戶，就需要建立帳戶和容器 (ref)
+  * 新增帳戶(account)時，一定要新增一組容器(container)，一個帳號可以有多組容器.
+![](https://storage.googleapis.com/venraas-github/img/createcontaineraccount.png)
+   </p>  建立帳戶後，會產生第一組容器的GTM程式碼：
+![](https://storage.googleapis.com/venraas-github/img/GTMprogram.png)
+* Step 0-1: [Install GTM Codes in WebSite](https://developers.google.com/tag-manager/quickstart):
+  * Paste this code as high in the **&lt;head&gt;** of the page as possible:
+```
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];
+    w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+    var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+    j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-XXXXXXX');
+    </script>
+    <!-- End Google Tag Manager -->
+```
 ### Terminology
