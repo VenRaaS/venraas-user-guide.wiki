@@ -2,7 +2,6 @@
 * [Overview](#overview)
 * [GTM setting steps](#gtm-setting-steps)
   * [Step 0: Create GTM Account](#step-0-create-gtm-account)
-
 * [Terminology](#terminology)
 
 ### Overview
