@@ -288,11 +288,11 @@ For more information about installing the Google Tag Manager snippet, visit our 
 分類頁 (館架頁) | function ven_category(){} | [分類頁範例](https://venraas.github.io/demo/GTM/category.html?cid=)
 商品頁 | function ven_good(){} | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)
 搜尋頁       | function ven_search(){}     | [搜尋頁範例](https://venraas.github.io/demo/GTM/search.html?search=iPhone+XS+MAX+512G)                                                                                                                                                                        
-購物車頁      | function ven_cart(){}       | [購物車頁範例])https://venraas.github.io/demo/GTM/cart.html)
+購物車頁      | function ven_cart(){}       | [購物車頁範例](https://venraas.github.io/demo/GTM/cart.html)
 eDM頁      | function ven_edm(){}        | [eDM頁範例](https://venraas.github.io/demo/GTM/edm.html)
-我的最愛頁     | function ven_MyFavorite(){} | 範例頁面可以參考 [購物車頁範例])https://venraas.github.io/demo/GTM/cart.html)
+我的最愛頁     | function ven_MyFavorite(){} | 範例頁面可以參考 [購物車頁範例](https://venraas.github.io/demo/GTM/cart.html)
 結帳完成頁     | function ven_order(){}      | [結帳完成頁範例](https://venraas.github.io/demo/GTM/checkout.html?amount=1&total=26900)
-點擊「加入購物車」鈕 | function ven_cartAdd(){}    | 當客人將商品加入購物車時，需要送出cartadd log，作法可參考 [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg) 點擊「放入購物車」鈕的動作。<br> `ven_cartAdd(gid);`  //呼叫ven_cartAdd，並將加入購物車的gid傳入
+點擊「加入購物車」鈕 | function ven_cartAdd(){}    | 當客人將商品加入購物車時，需要送出cartadd log，作法可參考 [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg) 點擊「放入購物車」鈕的動作。<br> `ven_cartAdd(gid);  //呼叫ven_cartAdd，並將加入購物車的gid傳入`
 
 
 
