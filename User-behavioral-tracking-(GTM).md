@@ -55,7 +55,10 @@
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 ```
+> `GTM-XXXXXXX` 需置換為您上個步驟所產生的 [GTM Container ID](#whats-gtm-container-id)
+
 For more information about installing the Google Tag Manager snippet, visit our [Quick Start Guide](https://developers.google.com/tag-manager/quickstart)
+
 #### Step 1: Create/Import Container
 
 * Objective：匯入已經準備好的 VenRaasPageTag 程式碼
