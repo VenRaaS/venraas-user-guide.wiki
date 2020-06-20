@@ -17,3 +17,7 @@
 ### GTM setting steps
 
 #### Step 0: Create GTM Account
+
+
+
+### Terminology
