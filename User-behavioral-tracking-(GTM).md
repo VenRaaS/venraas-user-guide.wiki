@@ -66,4 +66,160 @@ For more information about installing the Google Tag Manager snippet, visit our 
 * Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
   使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
   ![](https://storage.googleapis.com/venraas-github/img/tags.png)
+```
+//使用者自行修改之函數
+  //venraas device
+  function ven_device() {
+    //讀取使用者瀏覽網頁的裝置(如:pc, mb,...)
+    var locationUrl = window.location.toLocaleString();
+    var _device = "pc";
+    if (locationUrl.indexOf('https://m.') != -1) {
+      _device = "mb";
+    }
+
+    dataLayer.push({
+      "ven_weblog.device": _device
+    });
+  }
+
+  //venraas get user id if user had login
+  function ven_uid() {
+    //如果使用者已經登入,讀取user id(uid)
+    //此範例為uid在url中帶入
+    //uid=xxxxxx
+    /*
+    var url = new URL(location.href);
+    if (getUrlParameter("uid") != '') {
+      dataLayer.push({
+        "ven_weblog.uid": url.searchParams.get("uid")
+      });
+    }
+    */
+    dataLayer.push({
+      "ven_weblog.uid": "venraaspt.gtm"
+    });
+  }
+
+  //venraas keyword if web page is search page or good page
+  function ven_keyword() {
+    //搜尋頁:傳入搜尋keyword；商品頁:若前一頁是從搜尋結果點過來的，傳入搜尋keyword
+    //此範例為keyword在url中帶入
+    //search=xxxxxx
+    var value = getUrlParameter("search");
+    if (value != '') {
+      dataLayer.push({
+        "ven_weblog.keyword": value
+      });
+    }
+  }
+
+  //venraas categ_code if web page is category page
+  function ven_categ_code() {
+    //當在分類頁面時,抓取分類代碼
+    //此範例為cid在url中帶入
+    //cid=xxxxxx
+    var value = getUrlParameter("cid");
+    if (value != '') {
+      dataLayer.push({
+        "ven_weblog.categ_code": value
+      });
+    }
+  }
+
+  //venraas from_rec if web page is goods page
+  function ven_from_rec() {
+    //當在商品頁面時,抓取前頁推薦代碼
+    //此範例為from_rec在url中帶入
+    //from_rec=xxxxxxxxxx
+    var value = getUrlParameter("from_rec");
+    if (value != '') {
+      dataLayer.push({
+        "ven_weblog.from_rec": value
+      });
+    }
+  }
+
+  //venraas gid if web page is goods page
+  function ven_gid() {
+    //當在商品頁面時,抓取商品代碼
+    //此範例為gid在url中帶入
+    //pid=xxxxxxx
+    var value = getUrlParameter("pid");
+    if (value != '') {
+      dataLayer.push({
+        "ven_weblog.gid": value
+      });
+    }
+  }
+
+ (function() {
+    //ven_int(token, domain);
+    //token : venraas提供的token
+    //domain : 網站主要domain
+    ven_int("xxxxxxx", "sampleec.com.tw");
+  })();
+```
+### [參考] gtm代碼主要函數（一般情況不需要修改）
+    網頁瀏覽紀錄(weblog)(定義於GTM console中)：
+```
+  //頁面瀏覽紀錄
+  function ven_portal() {
+    //首頁
+    ven_log("pageload", "p");
+  }
+  function ven_category() {
+    //分類頁面
+    ven_categ_code();
+    ven_log("pageload", "cap");
+  }
+  function ven_good() {
+    //商品頁面
+    ven_keyword();
+    ven_categ_code();
+    ven_gid();
+    ven_from_rec();
+    ven_log("pageload", "gop");
+  }
+  function ven_edm() {
+    //edm頁面
+    ven_log("pageload", "edm");
+  }
+  function ven_search() {
+    //搜尋頁面
+    ven_keyword();
+    ven_log("pageload", "sep");
+  }
+  function ven_cart(trans_i) {
+    //購物車頁面
+    ven_trans_i(trans_i);
+    ven_log("cartload", "scp");
+  }
+  function ven_order(trans_i) {
+    //結帳頁面
+    ven_trans_i(trans_i);
+    ven_log("checkout", "orp");
+  }
+  function ven_MyFavorite() {
+    //我的最愛頁
+    ven_log("pageload", "wlp");
+  }
+  function ven_log(action, page_type) {
+    //自訂頁面
+    dataLayer.push(
+      {
+            "ven_weblog.action": action,
+            "ven_weblog.page_type": page_type,
+        "event": "venWeblog"
+      }
+    );
+  }
+
+  //其他需要使用之函數
+  function getUrlParameter(name) {
+    name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+    var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+    var results = regex.exec(window.location.href);
+    return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+  }
+```
 ### Terminology
