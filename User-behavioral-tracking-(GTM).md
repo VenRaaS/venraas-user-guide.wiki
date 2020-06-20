@@ -301,8 +301,7 @@ eDM頁      | function ven_edm(){}        | [eDM頁範例](https://venraas.githu
 首頁-猜你喜歡 | ClickStream | p | [首頁範例](https://venraas.github.io/demo/GTM/portal.html)
 分類頁/館架頁-您可能會喜歡 | ClickStream | cap | [分類頁範例](https://venraas.github.io/demo/GTM/category.html?cid=)
 商品頁-看此商品也看 | AlsoView | gop | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)
-商品頁-依您的歷程推薦 | ClickStream | gop_cs | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)<br>
-調整參數 `ven_recomd("gop_cs", "ClickStream", 10, recomd_callback);`
+商品頁-依您的歷程推薦 | ClickStream | gop_cs | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)<br>調整參數 `ven_recomd("gop_cs", "ClickStream", 10, recomd_callback);`
 
 
 
