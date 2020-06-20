@@ -166,7 +166,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
     ven_int("xxxxxxx", "sampleec.com.tw");
   })();
 ```
-  * [token 需與 VenRaaS Console 上的設定相同]()
+    * [token](#token) 需與 VenRaaS Console 上的設定相同]
 
 ##### [參考] gtm代碼主要函數（一般情況不需要修改）
 ###### 網頁瀏覽紀錄(weblog)(定義於GTM console中)： 
