@@ -337,8 +337,10 @@ gtm內設置的代碼(ven_init)會在載入venraaspt.min.js後會去確認是否
 * [What’s GTM Container ID?](https://www.analyticsmania.com/post/google-tag-manager-id/)
   * Once you choose Container, you’ll see that very same GTM ID in the top right corner of the user interface.
 ![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID1.png)
+
   * The ID can also be found in the Admin section of the container.
 ![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID2.jpeg)
+
   * Or in the list of all accounts and containers.
 ![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID3.png)
 
