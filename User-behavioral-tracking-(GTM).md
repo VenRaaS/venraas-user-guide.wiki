@@ -295,11 +295,12 @@ eDM頁      | function ven_edm(){}        | [eDM頁範例](https://venraas.githu
 自定頁面/事件 | function ven_log(action, page_type) | ref. [definition of action](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-action) and [definition of page type](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-page-type)
 
 * 呼叫推薦 ([ven_recomd](#推薦功能ven_recomd和其他需要使用之函數-定義於gtm-console中)) 的rec_type, rec_pos參數值列表
+
 推薦版位 | rec_type | rec_pos | 範例頁URL
 --- | --- | --- | ---
 首頁-猜你喜歡 | ClickStream | p | [首頁範例](https://venraas.github.io/demo/GTM/portal.html)
-分類頁/館架頁-您可能會喜歡 | ClickStream | cap     | [分類頁範例](https://venraas.github.io/demo/GTM/category.html?cid=)
-商品頁-看此商品也看 | AlsoView    | gop     | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)
+分類頁/館架頁-您可能會喜歡 | ClickStream | cap | [分類頁範例](https://venraas.github.io/demo/GTM/category.html?cid=)
+商品頁-看此商品也看 | AlsoView | gop | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)
 商品頁-依您的歷程推薦 | ClickStream | gop_cs | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)<br>
 調整參數 `ven_recomd("gop_cs", "ClickStream", 10, recomd_callback);`
 
