@@ -335,7 +335,7 @@ gtm內設置的代碼(ven_init)會在載入venraaspt.min.js後會去確認是否
 * Objective：發布 GTM 程式，建議發布前可以 Preview 並且測試成功後再發布上線。
 
 ### Terminology
-* [What’s GTM Container ID?](https://www.analyticsmania.com/post/google-tag-manager-id/)
+#### [What’s GTM Container ID?](https://www.analyticsmania.com/post/google-tag-manager-id/)
   * Once you choose Container, you’ll see that very same GTM ID in the top right corner of the user interface.
 ![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID1.png)
 
@@ -345,7 +345,6 @@ gtm內設置的代碼(ven_init)會在載入venraaspt.min.js後會去確認是否
   * Or in the list of all accounts and containers.
 ![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID3.png)
 
-* What's VenRaaS Token and Code_Name?
+#### What's VenRaaS Token and Code_Name?
   * 請至 [VenRaaS Console](http://console.venraas.tw/raas/) 的「公司管理」中，查看 Token 及 Code_Name，每一個EC Site (公司) 於系統建立時會設定一個唯一的 Token 與 Code_Name。
-###### token
 ![](https://storage.googleapis.com/venraas-github/img/venraas%20token%20and%20codename.PNG)
