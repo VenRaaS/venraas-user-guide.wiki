@@ -36,4 +36,12 @@
     </script>
     <!-- End Google Tag Manager -->
 ```
+  * Additionally, paste this code immediately after the opening **&lt;body&gt;** tag:
+```
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+```
+For more information about installing the Google Tag Manager snippet, visit our [Quick Start Guide](https://developers.google.com/tag-manager/quickstart) .
 ### Terminology
