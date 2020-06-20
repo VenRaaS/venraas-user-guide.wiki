@@ -338,10 +338,10 @@ gtm內設置的代碼(ven_init)會在載入venraaspt.min.js後會去確認是否
   * Once you choose Container, you’ll see that very same GTM ID in the top right corner of the user interface.
 ![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID1.png)
   * The ID can also be found in the Admin section of the container.
-![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID2.png)
+![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID2.jpeg)
   * Or in the list of all accounts and containers.
 ![](https://storage.googleapis.com/venraas-github/img/GTM_ContainerID3.png)
 
 * What's VenRaaS Token and Code_Name?
-請至 VenRaaS Console 的「公司管理」中，查看 Token 及 Code_Name，每一個EC Site (公司) 於系統建立時會設定一個唯一的 Token 與 Code_Name。
+  * 請至 VenRaaS Console 的「公司管理」中，查看 Token 及 Code_Name，每一個EC Site (公司) 於系統建立時會設定一個唯一的 Token 與 Code_Name。
 ![](https://storage.googleapis.com/venraas-github/img/venraas%20token%20and%20codename.PNG)
