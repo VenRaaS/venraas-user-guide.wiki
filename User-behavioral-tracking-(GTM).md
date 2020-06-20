@@ -11,9 +11,8 @@
     電商角度希望透過 GTM 安裝 VenRaaS PageTag，如果希望透過 javascript RESTful API 呼叫 VenRaaS 的話，請參考 [VenRaaS User-Guide:User behavioral tracking (Page tagging)](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging))。
 
 ![](https://storage.googleapis.com/venraas-github/img/raas_ubt.PNG)
-
 ### GTM setting steps
-
+![](https://storage.googleapis.com/venraas-github/img/setupGTMforVenraasPageTag.png)
 #### Step 0: Create GTM Account
 
 
