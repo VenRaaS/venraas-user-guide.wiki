@@ -3,8 +3,11 @@
 * [GTM setting steps](#gtm-setting-steps)
   * [Step 0: Create GTM Account](#step-0-create-gtm-account)
     * [Step 0-0: gtm帳戶(account)和容器(container)](#step-0-0-gtm帳戶account和容器container)
+    * [Step 0-1: Install GTM Codes in WebSite](#step-0-1-install-gtm-codes-in-website)
   * [Step 1: Create/Import Container](#step-1-createimport-container)
   * [Step 2: Customize js codes](#step-2-customize-js-codes)
+    * [Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）](#step-2-1-調整-gtm-tags-程式碼取得主要變數例如uid-category)
+    * Step 2-2: 加入 js codes 在電商各相關網頁（例如：首頁、商品頁…）(#step-2-2-加入-js-codes-在電商各相關網頁例如首頁商品頁)
 * [Terminology](#terminology)
 
 ### Overview
@@ -304,7 +307,29 @@ eDM頁      | function ven_edm(){}        | [eDM頁範例](https://venraas.githu
 商品頁-看此商品也看 | AlsoView | gop | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)
 商品頁-依您的歷程推薦 | ClickStream | gop_cs | [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg)<br>調整參數 `ven_recomd("gop_cs", "ClickStream", 10, recomd_callback);`
 
+* View Source: <script>中新增一個function venraasJob
+```
 
+<script>
+    function venraasJob() {
+        ven_portal();//首頁瀏覽紀錄
+        ven_recomd("p", "ClickStream", 10, recomd_callback);  //呼叫推薦功能: 參數1: rec_pos, 參數2: rec_type, 參數3: topk
+    }
+    
+    function recomd_callback(jsonStr) {
+        console.log("recomd callback data: " + jsonStr);
+        //處理recomd傳回資料, 並顯示在網頁上.
+        rowItems = 10;
+        showItems = 5;
+        scrollItems = 5;
+        loop = true;
+        recomdCallback(jsonStr);
+    }
+</script>
+```
+gtm內設置的代碼(ven_init)會在載入venraaspt.min.js後會去確認是否有venraasJob這個function，有就會去執行venraasJob。
 
-# to be continued
+# Step 3: Publish & Testing
+Objective：發布 GTM 程式，建議發布前可以 Preview 並且測試成功後再發布上線。
+
 ### Terminology
