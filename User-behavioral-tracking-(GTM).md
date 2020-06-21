@@ -12,13 +12,13 @@
 * [Terminology](#terminology)
 
 ### Overview
-* Objective </p>
-    介紹主要流程和觀念透過 GTM 埋碼 RaaS Tracking Log 和 推薦 API，目的是可以依照文件的説明快速完成推薦API的整合測試。
+* Objective: </p>
+    介紹三大步驟和架構，利用 [GTM](https://tagmanager.google.com/) 埋碼 RaaS Tracking Log 和 推薦 API，目的是可以依照文件的説明流程快速完成推薦API的整合測試。
 * Audience: </p> 
-    電商角度希望透過 GTM 安裝 VenRaaS PageTag，如果希望透過 javascript RESTful API 呼叫 VenRaaS 的話，請參考 [VenRaaS User-Guide:User behavioral tracking (Page tagging)](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging))。
+    以電商角度出發可以沿用既有的 GTM 匯入 VenRaaS PageTag，或是如果希望透過 javascript RESTful API 呼叫 VenRaaS 的話，請參考 [VenRaaS User-Guide:User behavioral tracking (Page tagging)](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging))。
 
 ![](https://storage.googleapis.com/venraas-github/img/raas_ubt.PNG)
-### GTM setting steps
+### GTM Setting Steps
 ![](https://storage.googleapis.com/venraas-github/img/setupGTMforVenraasPageTag.png)
 #### Step 0: Create GTM Account
 
@@ -65,21 +65,21 @@ For more information about installing the Google Tag Manager snippet, visit our 
     * 請下載檔案 https://venraas.github.io/venraaspt/GTM-K4T7HCQ_workspace230.json 並另存新檔。
     * 在匯入 Container 的時候需要決定匯入時候選項是「覆蓋」或是「合併」，建議可以利用自動合併作法保留 Container 既有的內容。
     * 合併成果後基本範本程式就會匯入到 Container
-    * 相關物件命名都會以 ven_ 為開頭名稱
+    * 相關物件命名都會以 ven_ 為開頭名稱，有利於日後維護管理
 ###### VenRaaSPageTag gtm代碼匯入:
 ![](https://storage.googleapis.com/venraas-github/img/containerfile.png)
 ![](https://storage.googleapis.com/venraas-github/img/containermerge.png)
    </p>    上圖，可以預覽合併作業對於個別物件(Variable, Tags, Trigger, …) 的 新增，修改項目。</p>
 
 #### Step 2: Customize js codes
-* Objective：由於各家網站對於細部的作法不同，需要配合網站的設計來調整後續的程式碼。
+* Objective：客製化以GTM開發指南為依歸，設計一個標準框架，可以透過簡單調整相容與各家網站程式架構中，分為共用的部分在GTM上、和各頁面客製化的部分程式碼。
 ![](https://storage.googleapis.com/venraas-github/img/sequencediagram.png)
 
 ##### Step 2-1: 調整 GTM Tags 程式碼取得主要變數（例如：uid, category…）</p>
 ###### 使用者至GTM console中，自行修改 GTM Tags: ven_init  Tag之函數（請參考function程式註解）:
   ![](https://storage.googleapis.com/venraas-github/img/tags.png)
 ```
-//使用者自行修改之函數
+//電商開發需要自行修改之函數
   //venraas device
   function ven_device() {
     //讀取使用者瀏覽網頁的裝置(如:pc, mb,...)
