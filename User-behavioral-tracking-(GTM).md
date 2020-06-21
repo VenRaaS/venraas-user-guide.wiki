@@ -13,7 +13,7 @@
 
 ### Overview
 * Objective: </p>
-    介紹三大步驟和架構，利用 [GTM](https://tagmanager.google.com/) 埋碼 RaaS Tracking Log 和 推薦 API，目的是可以依照文件的説明流程快速完成推薦API的整合測試。
+    介紹簡單三大步驟和流程架構，利用 [GTM](https://tagmanager.google.com/) 埋碼 RaaS Tracking Log 和 推薦 API，目的是可以依照文件的説明流程快速完成推薦API的整合測試。
 * Audience: </p> 
     以電商角度出發可以沿用既有的 GTM 匯入 VenRaaS PageTag，或是如果希望透過 javascript RESTful API 呼叫 VenRaaS 的話，請參考 [VenRaaS User-Guide:User behavioral tracking (Page tagging)](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging))。
 
