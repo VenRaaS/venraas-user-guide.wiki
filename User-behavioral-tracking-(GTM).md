@@ -291,7 +291,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
 請參考 [範例網站](https://venraas.github.io/demo/GTM/portal.html)，並參考不同頁面的 View Source:
   ![](https://storage.googleapis.com/venraas-github/img/SampleSiteGoods.png)
 
-* 各頁面呼叫 [weblog](#網頁瀏覽紀錄weblog定義於gtm-console中) 的函數列表
+* 以下例舉標準購物網站各頁面對應呼叫 [weblog](#網頁瀏覽紀錄weblog定義於gtm-console中) 的函數範例，最後包含自定擴充頁面寫法：
 
 頁面/事件 | js function | 範例頁URL
 --- | --- | ---
@@ -302,8 +302,8 @@ For more information about installing the Google Tag Manager snippet, visit our 
 購物車頁      | function ven_cart(){}       | [購物車頁範例](https://venraas.github.io/demo/GTM/cart.html) (呼叫ven_cart，將購物車商品傳入trans_i)
 eDM頁      | function ven_edm(){}        | [eDM頁範例](https://venraas.github.io/demo/GTM/edm.html)
 結帳完成頁     | function ven_order(){}      | [結帳完成頁範例](https://venraas.github.io/demo/GTM/checkout.html?amount=1&total=26900)
-點擊「加入購物車」鈕 | function ven_cartAdd(){}    | 當客人將商品加入購物車時，需要送出cartadd log，作法可參考 [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg) 點擊「放入購物車」鈕的動作。<br> `ven_cartAdd(gid);  //呼叫ven_cartAdd，並將加入購物車的gid傳入`
-自定頁面/事件 | function ven_log(action, page_type) | ref. [definition of action](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-action) and [definition of page type](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-page-type)
+點擊「加入購物車」按鈕 | function ven_cartAdd(){}    | 當客人將商品加入購物車時，需要送出cartadd log，作法可參考 [商品頁範例](https://venraas.github.io/demo/GTM/good.html?cid=&pid=QFBW18-A900AC5V7&img_url=https://c.ecimg.tw/items/QFBW18A900AC5V7/000002_1572489444.jpg) 點擊「放入購物車」鈕的動作。<br> `ven_cartAdd(gid);  //呼叫ven_cartAdd，並將加入購物車的gid傳入`
+自定擴充頁面/事件 | function ven_log(action, page_type) | ref. [definition of action](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-action) and [definition of page type](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-page-type)
 
 * 呼叫推薦函數 ([ven_recomd](#推薦功能ven_recomd和其他需要使用之函數-定義於gtm-console中)) 的rec_type, rec_pos參數值列表
 
