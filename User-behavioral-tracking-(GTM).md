@@ -291,7 +291,7 @@ For more information about installing the Google Tag Manager snippet, visit our 
 請參考 [範例網站](https://venraas.github.io/demo/GTM/portal.html)，並參考不同頁面的 View Source:
   ![](https://storage.googleapis.com/venraas-github/img/SampleSiteGoods.png)
 
-* 以下例舉標準購物網站各頁面對應呼叫 [weblog](#網頁瀏覽紀錄weblog定義於gtm-console中) 的函數範例，最後包含自定擴充頁面寫法：
+* 以下列舉標準購物網站各頁面對應呼叫 [weblog](#網頁瀏覽紀錄weblog定義於gtm-console中) 的函數範例，最後包含自定擴充頁面寫法：
 
 頁面/事件 | js function | 範例頁URL
 --- | --- | ---
