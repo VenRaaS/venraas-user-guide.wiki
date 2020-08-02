@@ -69,7 +69,8 @@ Run "gcloud auth login" to configure authentication, unless:
 - You want to authenticate with an HMAC access key and secret, in
   which case run "gsutil config -a".
 ```  
- if so, type `gcloud config set pass_credentials_to_gsutil false` to disable credential passing before following steps.  
+ if so, type `gcloud config set pass_credentials_to_gsutil false` to disable credential passing and  
+ input `gsutil config -e` again.  
 
 2. **Type the full path of the key file**,  
  e.g. `/home/$username/batch_data_transfer/venraas-aabbcc.json` and press Enter  
