@@ -80,27 +80,29 @@ You could try to update the **gcloud sdk** when the CommandException error alway
  You receive the following output:
 
 ```
-Please navigate your browser to https://cloud.google.com/console#/project,
-then find the project you will use, and copy the Project ID string from the
-second column. Older projects do not have Project ID strings. For such projects,
- click the project and then copy the Project Number listed under that project.
-
-What is your project-id?
+Backing up existing config file "/root/.boto" to "/root/.boto.bak"...
+This command will create a boto config file at /root/.boto containing
+your credentials, based on your responses to the following questions.
+What is the full path to your private key file?
 ```
-3. Type "**venraas**" and press Enter.  
- You receive the following output:  
+3. ** Type 'y' to change private key file permissions
 
 ```
-Boto config file "/home/$username/.boto" created. If you need to use a
-proxy to access the Internet please see the instructions in that file.
+Your private key file is readable by people other than yourself.
+This is a security risk, since anyone with this information can use your service account.
+
+Would you like gsutil to change the file permissions for you? (y/N)
+```
+4. **When you see the message below, gsutil config setting is complete.
+
+```
+The permissions on your file have been successfully modified.
+The only access allowed is readability by the user (permissions 0400 in chmod).
+
+Boto config file "/root/.boto" created. If you need to use a proxy to
+access the Internet please see the instructions in that file.
 ```
 
-#### [Set access domains](https://cloud.google.com/storage/docs/troubleshooting#proxy-server)
-```
-accounts.google.com
-*.googleapis.com
-```
-If you are accessing Cloud Storage through a proxy server or behind a firewall, you must allow access to above domains.
 
 ## Upload GOCC
 ### Preparation of uploading data 
