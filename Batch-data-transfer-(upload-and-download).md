@@ -71,6 +71,9 @@ Run "gcloud auth login" to configure authentication, unless:
 ```  
  if so, type `gcloud config set pass_credentials_to_gsutil false` to disable credential passing and  
  input `gsutil config -e` again.  
+ 
+You could try to update the **gcloud sdk** when the CommandException error always been there.
+
 
 2. **Type the full path of the key file**,  
  e.g. `/home/$username/batch_data_transfer/venraas-aabbcc.json` and press Enter  
