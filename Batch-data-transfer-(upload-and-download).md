@@ -69,10 +69,10 @@ Run "gcloud auth login" to configure authentication, unless:
 - You want to authenticate with an HMAC access key and secret, in
   which case run "gsutil config -a".
 ```  
- if so, type `gcloud config set pass_credentials_to_gsutil false` to disable credential passing and  
- input `gsutil config -e` again.  
+  if so, type `gcloud config set pass_credentials_to_gsutil false` to disable credential passing and  
+  input `gsutil config -e` again.  
  
-You could try to update the **gcloud sdk** when the CommandException error always been there.
+  You could try to update the **gcloud sdk** when the CommandException error always been there.
 
 
 2. **Type the full path of the key file**,  
@@ -85,7 +85,7 @@ This command will create a boto config file at /root/.boto containing
 your credentials, based on your responses to the following questions.
 What is the full path to your private key file?
 ```
-3. ** Type 'y' to change private key file permissions
+3. Type 'y' to change private key file permissions
 
 ```
 Your private key file is readable by people other than yourself.
@@ -93,7 +93,7 @@ This is a security risk, since anyone with this information can use your service
 
 Would you like gsutil to change the file permissions for you? (y/N)
 ```
-4. **When you see the message below, gsutil config setting is complete.
+4. When you see the message below, gsutil config setting is complete.
 
 ```
 The permissions on your file have been successfully modified.
