@@ -96,9 +96,6 @@ Would you like gsutil to change the file permissions for you? (y/N)
 4. When you see the message below, gsutil config setting is complete.
 
 ```
-The permissions on your file have been successfully modified.
-The only access allowed is readability by the user (permissions 0400 in chmod).
-
 Boto config file "/root/.boto" created. If you need to use a proxy to
 access the Internet please see the instructions in that file.
 ```
