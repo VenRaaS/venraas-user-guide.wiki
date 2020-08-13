@@ -289,19 +289,19 @@ recomd_id | recommendation id
 took| how many milliseconds the major recommendation process took to execute
 timed_out| whether the major recommendation process timed out (default timeout is 1000ms)
 recomd_list | an array which contains recommendation items
-id | item (goods) id
-name | item (goods) name
-score | item (goods) ranking score
-sale_price | item (goods) price
+id | the id of rec_item
+name | the name of rec_item
+score | the score of rec_item
+sale_price | the sale_price of rec_item
 category_code | the category code which item belongs to
-goods_page_url | the goods page url 
-goods_img_url | the goods image url 
+goods_page_url | the goods_page_url of rec_item
+goods_img_url | the goods_img_url of rec_item
 msg | the method text of the recommendation 
 msg_type | the method type of the recommendation 
 msg_score | the score of method
 why | recommendation reason
-ref_item_list | the reference items are used in major recommendation process
-group_id | recommendation group
+ref_item_list | the list of reference items is used in recommendation process
+group_id | the group_id of rec_item
 
 
 ### DHermes
