@@ -286,8 +286,8 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
 Name | Description
 --- | --- 
 recomd_id | recommendation id
-took| how many milliseconds the request took to execute
-timed_out| whether the request timed out (default timeout is 1000ms)
+took| how many milliseconds the major recommendation process took to execute
+timed_out| whether the major recommendation process timed out (default timeout is 1000ms)
 recomd_list | an array which contains recommendation items
 id | item (goods) id
 name | item (goods) name
@@ -299,8 +299,8 @@ goods_img_url | the goods image url
 msg | the method text of the recommendation 
 msg_type | the method type of the recommendation 
 msg_score | the score of method
-why | recommendation reason 
-ref_item_list | the list of reference items
+why | recommendation reason
+ref_item_list | the reference items are used in major recommendation process
 group_id | recommendation group
 
 
