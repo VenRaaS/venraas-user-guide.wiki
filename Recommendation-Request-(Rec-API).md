@@ -296,9 +296,9 @@ sale_price | the sale_price of rec_item
 category_code | the category code which item belongs to
 goods_page_url | the goods_page_url of rec_item
 goods_img_url | the goods_img_url of rec_item
-msg | the method text of the recommendation 
-msg_type | the method type of the recommendation 
-msg_score | the score of method
+msg | the major method text of the recommendation
+msg_type | the major method type of the recommendation
+msg_score | the score of major method
 why | recommendation reason
 ref_item_list | the list of reference items is used in recommendation process
 group_id | the group_id of rec_item
