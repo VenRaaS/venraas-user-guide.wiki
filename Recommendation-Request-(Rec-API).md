@@ -231,6 +231,8 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
 ```
 {
    "recomd_id":"rec-api-df_normal_119822_2511",
+   "took": 7,
+   "timed_out": false,
    "recomd_list":[
       {
          "id":"6325845",
@@ -284,6 +286,8 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
 Name | Description
 --- | --- 
 recomd_id | recommendation id
+took| how many milliseconds the request took to execute
+timed_out| whether the request timed out (default timeout is 1000ms)
 recomd_list | an array which contains recommendation items
 id | item (goods) id
 name | item (goods) name
@@ -292,11 +296,11 @@ sale_price | item (goods) price
 category_code | the category code which item belongs to
 goods_page_url | the goods page url 
 goods_img_url | the goods image url 
-msg | the methodology of the recommendation 
-msg_type | the methodology of the recommendation 
-msg_score | the score of methodology 
+msg | the method text of the recommendation 
+msg_type | the method type of the recommendation 
+msg_score | the score of method
 why | recommendation reason 
-ref_item_list | ref_item list
+ref_item_list | the list of reference items
 group_id | recommendation group
 
 
