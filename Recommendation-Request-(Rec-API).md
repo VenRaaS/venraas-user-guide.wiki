@@ -235,46 +235,46 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
       {
          "id":"6325845",
          "name":"【宜蘭諾貝爾】人氣奶凍卷",
-         "score":0.939657,
+         "score":93.9,
          "sale_price":500.0,
          "category_code":"656325",
-         "goods_page_url":"",
-         "goods_img_url":"",
+         "goods_page_url":"https://www.sampleec.com.tw/6325845.html?from_rec=rgc-01-vmvw_normal_1597325722_4899",
+         "goods_img_url":"https://www.sampleec.com.tw/6325845.jpg",
          "ref_item_list":[
             {
                "item_name":"5524152",
-               "model_type":"I2I_Model",
-               "model_alg":"cooc_pn",
-               "score":0.939657
+               "alg_name":"I2I_Model",
+               "ref_model":"cooc_pn",
+               "score":93.9
             }
          ],
          "why":"",
          "sales":null,
          "msg_type":"bsim",
          "msg":"看此商品也看",
-         "msg_score":0.939657
+         "msg_score":93.9
       },
       {
          "id":"9653256",
          "name":"【蛋糕專賣】芋頭蛋糕捲",
-         "score":0.928023,
+         "score":92.8,
          "sale_price":360.0,
          "category_code":"126526",
-         "goods_page_url":"",
-         "goods_img_url":"",
+         "goods_page_url":"https://www.sampleec.com.tw/9653256.html?from_rec=rgc-01-vmvw_normal_1597325722_4899",
+         "goods_img_url":"https://www.sampleec.com.tw/9653256.jpg",
          "ref_item_list":[
             {
                "item_name":"5524152",
-               "model_type":"I2I_Model",
-               "model_alg":"cooc_pn",
-               "score":0.928023
+               "alg_name":"I2I_Model",
+               "ref_model":"cooc_pn",
+               "score":92.8
             }
          ],
          "why":"",
-         "sales":null,
+         "sales":"0",
          "msg_type":"bsim",
          "msg":"看此商品也看",
-         "msg_score":0.928023
+         "msg_score":92.8
       }
    ]
 }
@@ -283,7 +283,7 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
 #### Fields definition
 Name (outer) | Name (nested) | Description 
 --- | --- | --- 
-recomd_id | | recommendation log id  
+recomd_id | | recommendation id  
 recomd_list | |an array which contains recommendation items
  | id | item (goods) id
  | name | item (goods) name
