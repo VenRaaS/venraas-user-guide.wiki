@@ -290,10 +290,10 @@ recomd_list | |an array which contains recommendation items
  | score | item (goods) ranking score
  | sale_price | item (goods) price
  | category_code | the category code which item belongs to
- | goods_page_url | the goods **page** url 
- | goods_img_url | the goods **image** url 
- | msg_type | the methodology of the recommendation 
+ | goods_page_url | the goods page url 
+ | goods_img_url | the goods image url 
  | msg | the methodology of the recommendation 
+ | msg_type | the methodology of the recommendation 
  | msg_score | the score of methodology 
  | why | recommendation reason 
  | ref_item_list | ref_item list
