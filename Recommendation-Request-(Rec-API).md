@@ -281,23 +281,23 @@ insert_dt | insert_dt for off-line testing, ex.2016-04-01T14:47:11.883 | string 
 ```
 
 #### Fields definition
-Name (outer) | Name (nested) | Description 
---- | --- | --- 
-recomd_id | | recommendation id  
-recomd_list | |an array which contains recommendation items
- | id | item (goods) id
- | name | item (goods) name
- | score | item (goods) ranking score
- | sale_price | item (goods) price
- | category_code | the category code which item belongs to
- | goods_page_url | the goods page url 
- | goods_img_url | the goods image url 
- | msg | the methodology of the recommendation 
- | msg_type | the methodology of the recommendation 
- | msg_score | the score of methodology 
- | why | recommendation reason 
- | ref_item_list | ref_item list
- | group_id | recommendation group
+Name | Description
+--- | --- 
+recomd_id | recommendation id
+recomd_list | an array which contains recommendation items
+id | item (goods) id
+name | item (goods) name
+score | item (goods) ranking score
+sale_price | item (goods) price
+category_code | the category code which item belongs to
+goods_page_url | the goods page url 
+goods_img_url | the goods image url 
+msg | the methodology of the recommendation 
+msg_type | the methodology of the recommendation 
+msg_score | the score of methodology 
+why | recommendation reason 
+ref_item_list | ref_item list
+group_id | recommendation group
 
 
 ### DHermes
