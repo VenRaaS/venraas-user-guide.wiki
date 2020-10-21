@@ -164,6 +164,36 @@ For more information about installing the Google Tag Manager snippet, visit our 
     }
   }
 
+  //venraas trans_i for 購物車頁面,訂單/結帳頁面
+  function ven_trans_i(trans_i) {
+    dataLayer.push({
+      "ven_weblog.trans_i": trans_i
+    });
+  }
+
+  //venraas ref_info for 購物車頁面
+  function ven_ref_info(ref_info) {
+    dataLayer.push({
+      "ven_recomd.ref_info": ref_info
+    });
+  }
+
+  //venraas w_categ_info
+  function ven_w_categ_info(w_categ_info) {
+    dataLayer.push({
+      "ven_recomd.w_categ_info": w_categ_info
+    });
+  }
+
+  //venraas cartAdd for 商品頁面
+  //將商品放入購物車時呼叫
+  function ven_cartAdd(gid) {
+    dataLayer.push({
+      "ven_weblog.gid": gid,
+      "event" : "venCartAdd"
+    });
+  }
+
  (function() {
     //ven_int(token, domain);
     //token : VenRaaS 提供的token
