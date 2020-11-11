@@ -19,7 +19,7 @@
     * [Goods.tsv](#goodstsv)
     * [Category.tsv](#categorytsv)
     * [GoodsCateCode.tsv](#goodscatecodetsv)
-    * [Orderlist.tsv](#orderlisttsv)
+    * [OrderList_${yyyyMMdd}.tsv](#orderlisttsv)
     * [Customer.tsv](#customertsv-optional)
 
 ## Overview
@@ -221,7 +221,7 @@ DISPLAY_START_DATE | 商品於分類上架時間(時間格式yyyy-MM-dd hh:mm:ss
 DISPLAY_END_DATE | 商品於分類下架時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) |
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
-##### Orderlist.tsv
+##### OrderList_${yyyyMMdd}.tsv
 Column name | Description | Required
 --- | --- | ---
 UID | 客編 | v
