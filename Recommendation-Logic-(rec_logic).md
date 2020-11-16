@@ -4,7 +4,7 @@
   * [一個 Rec_logic 範例](#一個-rec_logic-範例)
   * [Rec API 參考 Rec_logic 產生推薦項目的運作方式](#rec-api-參考-rec_logic-產生推薦項目的運作方式)
 
-* [演算法 Alg](#演算法-alg)
+* [模型演算法 Alg](#模型演算法-alg)
   * [I2I_Model](#alg-i2i_model)
   * [C2I_Model](#alg-c2i_model)
   * [CP2I_Model](#alg-cp2i_model)
@@ -33,7 +33,7 @@
 ### Rec_logic 及其成員
 Rec_logic 是一個 [Rec API](https://github.com/VenRaaS/venraas-user-guide/wiki/Recommendation-Request-(Rec-API)) 的傳入參數，語法採用 JSON 格式，用來與 Rec API 溝通，可透過修改 rec_logic 來設計推薦清單的內容。<br/>
 <br/>
-Rec_logic 的成員有 [演算法 Alg](#演算法-alg) 跟 [邏輯 Logic](#邏輯-logic)，Rec_logic、Alg 跟 Logic 都提供了相關參數可做設定。Alg 會根據演算法邏輯產生「演算法推薦項目 (rec_gids)」，Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，一個 rec_logic 可同時使用多個 Logic，從參數 'logic_list' 做設定，每個 Logic 也可同時使用多個 Alg，從參數 'alg_list' 做設定。<br/>
+Rec_logic 的成員有 [模型演算法 Alg](#模型演算法-alg) 跟 [邏輯 Logic](#邏輯-logic)，Rec_logic、Alg 跟 Logic 都提供了相關參數可做設定。Alg 會根據模型演算法邏輯產生「模型演算法推薦項目 (rec_gids)」，Logic 可結合多個 Alg 依照特定推薦邏輯產生出「邏輯推薦項目 (rec_items)」，一個 rec_logic 可同時使用多個 Logic，從參數 'logic_list' 做設定，每個 Logic 也可同時使用多個 Alg，從參數 'alg_list' 做設定。<br/>
 <br/>
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/rec_logic_architecture.JPG)<br/>
 
@@ -109,13 +109,13 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
 Rec API 會依照 logic_list 內 Logic 的順序，從第一個 Logic 開始使用，若已經產生出足夠的 rec_items，便會停止參考後續的 Logic。<br/>
 
 
-## 演算法 Alg
+## 模型演算法 Alg
 
-Alg 會從後端資料庫讀取 model 資料，根據演算法邏輯產生 rec_gids，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定。<br/>
+Alg 會從後端資料庫讀取 model 資料，根據模型演算法邏輯產生 rec_gids，參考的 model 可從參數 'ref_model' 做設定，Alg 也提供了其他相關參數可做設定。<br/>
 
 ### Alg 'I2I_Model'
 
-#### 演算法說明
+#### 模型演算法說明
 參考 Rec API 傳入之 gid 產生推薦項目，會用 gid 去後端資料庫查詢 key 包含有 gid 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *i2i* count 100
@@ -139,7 +139,7 @@ redis-node-01:6379> lrange "[\"com_mod_20200101\",\"i2i_test\",\"gid3\"]" 0 -1
 redis-node-01:6379>
 ```
 
-#### 演算法參數
+#### 模型演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'I2I_Model' | String | V
@@ -150,7 +150,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 ### Alg 'C2I_Model'
 
-#### 演算法說明
+#### 模型演算法說明
 參考 Rec API 傳入之 categ_code 產生推薦項目，會用 categ_code 去後端資料庫查詢 key 包含有 category_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *tp* count 100
@@ -174,7 +174,7 @@ redis-node-01:6379> lrange "[\"com_mod_20200101\",\"tp\",\"categ_code3\"]" 0 -1
 redis-node-01:6379>
 ```
 
-#### 演算法參數
+#### 模型演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'C2I_Model' | String | V
@@ -185,8 +185,8 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 ### Alg 'CP2I_Model'
 
-#### 演算法說明
-參考 Rec API 傳入之 categ_code 產生推薦項目，演算法會找到 categ_code 的上一層 parent_categ_code，再用 parent_categ_code 去後端資料庫查詢 key 包含有 parent_categ_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
+#### 模型演算法說明
+參考 Rec API 傳入之 categ_code 產生推薦項目，模型演算法會找到 categ_code 的上一層 parent_categ_code，再用 parent_categ_code 去後端資料庫查詢 key 包含有 parent_categ_code 資訊 且 value 為 gid list 的 model 產生 rec_gids，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *tp* count 100
 1) "666"
@@ -209,7 +209,7 @@ redis-node-01:6379> lrange "[\"com_mod_20200101\",\"tp\",\"categ_code3\"]" 0 -1
 redis-node-01:6379>
 ```
 
-#### 演算法參數
+#### 模型演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'CP2I_Model' | String | V
@@ -220,7 +220,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 ### Alg 'U2I_Model'
 
-#### 演算法說明
+#### 模型演算法說明
 參考 Rec API 傳入之 uid 產生推薦項目，會用 uid 去後端資料庫查詢 key 包含有 uid 資訊 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
 ```
 redis-node-01:6379> scan 0 match *u2i_test* count 100
@@ -244,7 +244,7 @@ redis-node-01:6379> lrange "[\"com_mod_20200101\",\"u2i_test\",\"uid3\"]" 0 -1
 redis-node-01:6379>
 ```
 
-#### 演算法參數
+#### 模型演算法參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'U2I_Model' | String | V
@@ -255,14 +255,14 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
 
 
 ## 邏輯 Logic
-Logic 可結合多個演算法依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的演算法，Logic 也提供了其他相關參數可做設定。<br/>
+Logic 可結合多個模型演算法依照特定推薦邏輯產生出 rec_items，可透過參數 'alg_list' 設定要使用的模型演算法，Logic 也提供了其他相關參數可做設定。<br/>
 
 ### Logic 'CurrentItem'
 
 #### 邏輯說明
-參考目前頁面的資訊產生推薦項目，可透過 Rec API 參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的演算法。<br/>
+參考目前頁面的資訊產生推薦項目，可透過 Rec API 參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個模型演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的模型演算法。<br/>
 <br/>
-CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考 Rec API 傳入之參數(e.g. gid or categ_code)，先使用 Alg1 參考 current_item_info1 (e.g. gid) 產生 8 個 rec_gids，若不足 8 個演算法推薦項目，再使用 Alg2 參考 current_item_info2 (e.g. categ_code) 產生 8 個演算法推薦項目，最後會被推薦出來的 rec_items 會有 7 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。因 topk 設為 8，但 CurrentItem 實際只產生出 7 個 rec_items，剩下的 1 個 rec_items 將由後續的 Logic 產生。<br/>
+CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考 Rec API 傳入之參數(e.g. gid or categ_code)，先使用 Alg1 參考 current_item_info1 (e.g. gid) 產生 8 個 rec_gids，若不足 8 個模型演算法推薦項目，再使用 Alg2 參考 current_item_info2 (e.g. categ_code) 產生 8 個模型演算法推薦項目，最後會被推薦出來的 rec_items 會有 7 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。因 topk 設為 8，但 CurrentItem 實際只產生出 7 個 rec_items，剩下的 1 個 rec_items 將由後續的 Logic 產生。<br/>
 
 ![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example5.JPG)<br/>
 
@@ -270,18 +270,18 @@ CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentItem' | String | V
-alg_list | 使用的 [演算法 Alg](#演算法-alg) 清單 | List<Object> | V | 
-weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
+alg_list | 使用的 [模型演算法 Alg](#模型演算法-alg) 清單 | List<Object> | V | 
+weight_of_alg_rec_gids_size | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 key_tag_list_score_weight | key tag score 權重<br/>預設值為 100  | double |  
-use_all_alg_rec_gids | 是否參考所有演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
+use_all_alg_rec_gids | 是否參考所有模型演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
 ### Logic 'ClickStream'
 
 #### 邏輯說明
-參考使用者的線上瀏覽歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的演算法。<br/>
+參考使用者的線上瀏覽歷程產生推薦項目，依照 alg_list 內 Alg 的順序，從第一個模型演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的模型演算法。<br/>
 <br/>
 歷程取得的方式是根據 Rec API 參數傳入之 ven_guid 或 uid，透過 User Alignment 得到 user 的跨裝置瀏覽歷程，每個 uid 最多參考近 6 個 ven_guid，每個 ven_guid 最多參考近 61 個歷程，這些歷程會被存在「歷程池(cs_pool)」中，依時間由新到舊排列，最新的歷程會被放在第一個，優先被使用，ClickStream 會從歷程池中取得「參考歷程(ref_cs)」用來產生推薦清單。<br/>
 <br/>
@@ -293,7 +293,7 @@ ClickStream 產生推薦清單的方式以下圖做說明，假設 topk 設為 8
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'ClickStream' | String | V
-alg_list | 使用的 [演算法 Alg](#演算法-alg) 清單 | List<Object> | V | 
+alg_list | 使用的 [模型演算法 Alg](#模型演算法-alg) 清單 | List<Object> | V | 
 random_cs_pool_order | 是否隨機排序歷程池(cs_pool)中的歷程<br/>預設值為 false | boolean | 
 num_of_ref_cs | 參考歷程(ref_cs)的數量<br/>預設值為 5 | int |
 random_ref_cs_order | 是否隨機排序從歷程池取出來的參考歷程(ref_cs)<br/>預設值為 true | boolean | 
@@ -303,13 +303,13 @@ append_cartadd_goods_to_ref_cs | 是否將 cartadd_goods 放在參考歷程(ref_
 num_of_ref_cartadd_goods | 參考 cartadd_goods 的數量<br/>預設值為 5 | int | 
 cs_must_in_current_categ_code | 參考歷程的 gid 是否必須隸屬於 Rec API 參數傳入之 category_code 下，通常用於分類頁推薦<br/>預設值為 false | boolean | 
 insert_cs_item_to_rec_items_first | 是否將歷程本身(CS_ITEM)加入到推薦清單<br/>預設值為 true | boolean | 
-weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
-max_size_of_rec_item_per_op | 限制每個歷程參考每個演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
+weight_of_alg_rec_gids_size | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
+max_size_of_rec_item_per_op | 限制每個歷程參考每個模型演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
 group_category_code_le | 參考第幾層的 category_code 進行 grouping，用來限制每個 group 的商品數<br/>預設值為 "" (表示不做 grouping) | String | 
 max_size_of_rec_item_per_group | 限制每個 group 的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
 add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 key_tag_list_score_weight | key tag score 權重<br/>預設值為 100 | double |  
-use_all_alg_rec_gids | 是否參考所有演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
+use_all_alg_rec_gids | 是否參考所有模型演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
@@ -326,13 +326,13 @@ WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'WhiteCategory' | String | V
-weight_of_alg_rec_gids_size | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
+weight_of_alg_rec_gids_size | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 
 
 ### Logic 'CurrentPosition'
 
 #### 邏輯說明
-參考目前頁面的資訊產生推薦項目，可透過 Rec API 參數 f_categ_info、w_categ_info 或 ref_info 傳入，並透過 ref_from 設定參考來源，依照 alg_list 內 Alg 的順序，從第一個演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的演算法。<br/>
+參考目前頁面的資訊產生推薦項目，可透過 Rec API 參數 f_categ_info、w_categ_info 或 ref_info 傳入，並透過 ref_from 設定參考來源，依照 alg_list 內 Alg 的順序，從第一個模型演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的模型演算法。<br/>
 <br/>
 CurrentPosition 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，ref_info 的數量為 2，每個 Alg 會同時參考 2 個 ref_info 項目，採平均分配的方式決定每個 ref_info 項目參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 ref_info 項目最多會採用 4 個 rec_gids，Alg1 因為只產生了 7 個 rec_gids，不足 8 個，再以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23、rec_gid24 及 rec_gid31。<br/>
 
@@ -342,12 +342,12 @@ CurrentPosition 產生推薦清單的方式以下圖做說明，假設 topk 設�
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'CurrentPosition' | String | V
-alg_list | 使用的 [演算法 Alg](#演算法-alg) 清單 | List<Object> | V | 
+alg_list | 使用的 [模型演算法 Alg](#模型演算法-alg) 清單 | List<Object> | V | 
 ref_from | 參考來源，可設定為 f_categ_info、w_categ_info 或 ref_info<br/>預設值為 "ref_info" | String | 
 num_of_ref_info_item | 參考 ref_info 項目的數量<br/>預設值為 Integer.MAX_VALUE | int | 
 random_ref_info_item_order | 隨機或依排列順序選取 ref_info 項目<br/>預設值為 true | boolean | 
-max_size_of_rec_item_per_alg | 限制每個演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
-weight_of_topk | 調整演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
+max_size_of_rec_item_per_alg | 限制每個模型演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
+weight_of_topk | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 
 
 ### Logic 'GlobalTP'
@@ -391,7 +391,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 ### 進階用法
 
 #### Ensemble
-Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目的分數，將推薦項目依照結合過後的分數由高到低排序，分數最高的推薦項目會在第一個。使用 Ensemble 能產生出更精準的推薦清單。<br/>
+Ensemble 是指同時使用多個模型演算法，結合多個模型演算法推薦項目的分數，將推薦項目依照結合過後的分數由高到低排序，分數最高的推薦項目會在第一個。使用 Ensemble 能產生出更精準的推薦清單。<br/>
 示範的 rec_logic 如下：
 ```
 {
@@ -428,8 +428,8 @@ Ensemble 是指同時使用多個演算法，結合多個演算法推薦項目�
 (4) weight 可調整 Alg 的分數權重，score = score * weight<br/>
 (5) 選擇使用 Alg 'C2I_Model' 加入做 Ensemble<br/>
 (6) C2I_Model 參考 'tp' model<br/>
-(7) 調整 weight_of_alg_rec_gids_size，加大參考演算法推薦項目數量的權重，在 ensemble 通常會設成 topk<br/>
-(8) use_all_alg_rec_gids 設定為 true，讓所有演算法項目都可以拿進來做 ensemble，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的演算法推薦項目<br/>
+(7) 調整 weight_of_alg_rec_gids_size，加大參考模型演算法推薦項目數量的權重，在 ensemble 通常會設成 topk<br/>
+(8) use_all_alg_rec_gids 設定為 true，讓所有模型演算法項目都可以拿進來做 ensemble，不會因為邏輯推薦項目(rec_items)數量已滿足 topk 而停止參考後續的模型演算法推薦項目<br/>
 (9) sort_by_score 設定為 true，讓推薦項目根據做過 ensemble 的 score 排序<br/>
 
 
