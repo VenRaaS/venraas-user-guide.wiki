@@ -27,9 +27,7 @@ We recommend POST with Json form (parameters) for production recommendation requ
 
 * jQuery invoking sample
   ```
-  $.ajax({type:"POST", contentType: "application/json", dataType: "json", url:"https://apih.venraas.tw/hermes/api/goods/rank", data:'{"token":"xVtZLw5p4n","rec_pos":"p","rec_type":"ClickStream","uid":"venraaspt.gtm","device":"pc","topk":10,"ven_guid":"ven_guid","ven_session":"ven_session"}', success:function (data) {
-    console.log(data);
-}});
+  $.ajax({type:"POST", contentType: "application/json", dataType: "json", url:"https://apih.venraas.tw/hermes/api/goods/rank", data:'{"token":"xVtZLw5p4n","rec_pos":"p","rec_type":"ClickStream","uid":"venraaspt.gtm","device":"pc","topk":10,"ven_guid":"ven_guid","ven_session":"ven_session"}', success:function (data) { console.log(data); }});
   ```
 
 ##### Basic
