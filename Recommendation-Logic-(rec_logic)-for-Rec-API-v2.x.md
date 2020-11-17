@@ -8,12 +8,13 @@
   * [I2I_Model](#alg-i2i_model)
   * [C2I_Model](#alg-c2i_model)
   * [CP2I_Model](#alg-cp2i_model)
-  * [U2I_Model](#alg-u2i_model)   
+  * [U2I_Model](#alg-u2i_model)
+  * [T2I_Model](#alg-t2i_model)  new
 
 * [邏輯 Logic](#邏輯-logic)
   * [CurrentItem](#logic-currentitem)
   * [ClickStream](#logic-clickstream)
-  * [WhiteCategory](#logic-whitecategory)
+  * <s>[WhiteCategory](#logic-whitecategory)</s>
   * [CurrentPosition](#logic-currentposition)
   * [GlobalTP](#logic-globaltp)
   * [Group_FavorCateg](#logic-group_favorcateg)
