@@ -25,6 +25,13 @@ We recommend POST with Json form (parameters) for production recommendation requ
 #### Examples - POST with Json form
 * `Content-Type: application/json` should be described in [http header](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields).
 
+##### jQuery invoking sample
+```
+$.ajax({type:"POST", contentType: "application/json", dataType: "json", url:"https://apih.venraas.tw/hermes/api/goods/rank", data:'{"token":"xVtZLw5p4n","rec_pos":"p","rec_type":"ClickStream","uid":"venraaspt.gtm","device":"pc","topk":10,"ven_guid":"ven_guid","ven_session":"ven_session"}', success:function (data) {
+    console.log(data);
+}});
+```
+
 ##### Basic
 
 ###### Portal page - rec_type="ClickStream", rec_pos="p"
