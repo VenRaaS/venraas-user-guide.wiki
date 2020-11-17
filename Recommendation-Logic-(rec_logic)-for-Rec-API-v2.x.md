@@ -14,11 +14,12 @@
 * [邏輯 Logic](#邏輯-logic)
   * [CurrentItem](#logic-currentitem)
   * [ClickStream](#logic-clickstream)
-  * <s>[WhiteCategory](#logic-whitecategory)</s>
   * [CurrentPosition](#logic-currentposition)
   * [GlobalTP](#logic-globaltp)
+  * [TagList](#logic-taglist)
   * [Group_FavorCateg](#logic-group_favorcateg)
   * [FavoriteCategory](#logic-favoritecategory)
+  * <s>[WhiteCategory](#logic-whitecategory)</s>
 
 * [進階用法](#進階用法)
   * [Ensemble](#ensemble)
