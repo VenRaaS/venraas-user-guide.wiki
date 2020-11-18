@@ -64,7 +64,7 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
             "alg_list":[ ---------------------------------------- (3)
                {
                   "alg_name":"I2I_Model", ----------------------- (4)
-                  "ref_model":"cooc_pn",
+                  "ref_model":"cvpn_i2i",
                   "random_by_vig":false ------------------------- (5)
                },
                {
@@ -100,7 +100,7 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
 ```
 (1) 透過 'logic_list' 設定要使用的 Logic，此 rec_logic 會依序使用 CurrentItem、WhiteCategory 及 GlobalTP 這三個 Logic<br/>
 (2) 選擇使用 Logic 'CurrentItem'<br/>
-(3) 透過 'alg_list' 設定要使用的 Alg，此 rec_logic 會依序使用 I2I_Model、I2I_Model、CP2I_Model 及 C2I_Model 這四個 Alg<br/>
+(3) 透過 'alg_list' 設定要使用的 Alg，此 rec_logic 會依序使用 I2I_Model、I2I_Model、C2I_Model 及 CP2I_Model 這四個 Alg<br/>
 (4) 選擇使用 Alg 'I2I_Model'<br/>
 (5) Alg 有相關參數可做調整<br/>
 (6) Logic 有相關參數可做調整<br/>
@@ -145,7 +145,7 @@ redis-node-01:6379>
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 alg_name | 必須設定為 'I2I_Model' | String | V
-ref_model | 參考的 model name，例如 'cooc_i2i' | String | V
+ref_model | 參考的 model name，例如 'cvpn_i2i' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
