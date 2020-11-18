@@ -404,7 +404,7 @@ Ensemble 是指同時使用多個模型演算法，結合多個模型演算法�
             "alg_list":[
                {
                   "alg_name":"I2I_Model", ----------------------- (2)
-                  "ref_model":"cooc_pn", ------------------------ (3)
+                  "ref_model":"cvpn_i2i", ----------------------- (3)
                   "weight":1 ------------------------------------ (4)
                },
                {
@@ -426,7 +426,7 @@ Ensemble 是指同時使用多個模型演算法，結合多個模型演算法�
 ```
 (1) 選擇使用 Logic 'CurrentItem' 做 Ensemble<br/>
 (2) 選擇使用 Alg 'I2I_Model' 加入做 Ensemble<br/>
-(3) I2I_Model 參考 'cooc_pn' model<br/>
+(3) I2I_Model 參考 'cvpn_i2i' model<br/>
 (4) weight 可調整 Alg 的分數權重，score = score * weight<br/>
 (5) 選擇使用 Alg 'C2I_Model' 加入做 Ensemble<br/>
 (6) C2I_Model 參考 'tp' model<br/>
@@ -452,7 +452,7 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
             "alg_list":[
                {
                   "alg_name":"I2I_Model",
-                  "ref_model":"cooc_pn",
+                  "ref_model":"cvpn_i2i",
                   "weight":1
                },
                {
