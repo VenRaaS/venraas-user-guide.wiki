@@ -19,7 +19,6 @@
   * [TagList](#logic-taglist)
   * [Group_FavorCateg](#logic-group_favorcateg)
   * [FavoriteCategory](#logic-favoritecategory)
-  * <s>[WhiteCategory](#logic-whitecategory)</s>
 
 * [進階用法](#進階用法)
   * [Ensemble](#ensemble)
@@ -350,22 +349,6 @@ use_all_alg_rec_gids | 是否參考所有模型演算法推薦項目，通常用
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
-### Logic 'WhiteCategory'
-
-#### 邏輯說明
-參考 Rec API 參數傳入之 w_categ_info 使用 C2I_Model 產生推薦項目。<br/>
-<br/>
-WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，w_categ_info 的數量為 2，C2I_Model 會同時參考 2 個 w_categ_info，採平均分配的方式決定每個 w_categ_info 參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 w_categ_info 最多會採用 4 個 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。<br/>
-
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)<br/>
-
-#### 邏輯參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-logic_name | 必須設定為 'WhiteCategory' | String | V
-weight_of_alg_rec_gids_size | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
-
-
 ### Logic 'CurrentPosition'
 
 #### 邏輯說明
@@ -396,6 +379,22 @@ weight_of_topk | 調整模型演算法推薦項目數量的權重，參考[推�
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
 logic_name | 必須設定為 'GlobalTP' | String | V
+
+
+### Logic 'TagList'
+
+#### 邏輯說明
+參考 Rec API 參數傳入之 tag 使用 T2I_Model 產生推薦項目。<br/>
+<br/>
+WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，w_categ_info 的數量為 2，C2I_Model 會同時參考 2 個 w_categ_info，採平均分配的方式決定每個 w_categ_info 參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 w_categ_info 最多會採用 4 個 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。<br/>
+
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)<br/>
+
+#### 邏輯參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+logic_name | 必須設定為 'WhiteCategory' | String | V
+weight_of_alg_rec_gids_size | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
 
 
 ### Logic 'Group_FavorCateg'
