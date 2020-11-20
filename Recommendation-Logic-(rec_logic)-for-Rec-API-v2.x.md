@@ -75,12 +75,12 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
                {
                   "alg_name":"C2I_Model",
                   "ref_model":"tp",
-                  "is_random_by_vig":false
+                  "random_by_vig":false
                },
                {
                   "alg_name":"CP2I_Model",
                   "ref_model":"tp",
-                  "is_random_by_vig":false
+                  "random_by_vig":false
                }
             ],
             "weight_of_alg_rec_gids_size":1.5, ------------------ (6)
