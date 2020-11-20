@@ -9,7 +9,7 @@
   * [C2I_Model](#alg-c2i_model)
   * [CP2I_Model](#alg-cp2i_model)
   * [U2I_Model](#alg-u2i_model)
-  * [T2I_Model](#alg-t2i_model) --------------> new
+  * [T2I_Model](#alg-t2i_model)
 
 * [邏輯 Logic](#邏輯-logic)
   * [CurrentItem](#logic-currentitem)
@@ -251,6 +251,41 @@ redis-node-01:6379>
 --- | --- | --- | --- 
 alg_name | 必須設定為 'U2I_Model' | String | V
 ref_model | 參考的 model name，例如 'uuu_u2i' | String | V
+weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
+random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
+
+
+### Alg 'T2I_Model'
+
+#### 模型演算法說明
+參考 tag 產生推薦項目，會用 tag 去後端資料庫查詢 key 包含有 tag 資訊 且 value 為 gid list 的 model 產生推薦項目，一個 model 包含多筆 model rules，資料範例如下：<br/>
+```
+redis-node-01:6379> scan 0 match *t2i_test* count 100
+1) "666"
+2)  1) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_A=tag_value1\"]"
+    2) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_A=tag_value2\"]"
+    3) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_A=tag_value3\"]"
+    4) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_B=tag_value4\"]"
+    5) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_B=tag_value5\"]"
+    6) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_B=tag_value6\"]"
+    7) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_C=tag_value7\"]"
+    8) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_C=tag_value8\"]"
+    9) "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_C=tag_value9\"]"
+redis-node-01:6379>
+```
+
+一條 model rule 的資料範例如下：
+```
+redis-node-01:6379> lrange "[\"com_mod_20200101\",\"t2i_test\",\"tag_field_A=tag_value3\"]" 0 -1
+1) "{\"indicators_raw\": \"rec_gid31:94.9,rec_gid32:94.5,rec_gid33:94.4,rec_gid34:94.2\"}"
+redis-node-01:6379>
+```
+
+#### 模型演算法參數
+參數名稱 | 說明 | 型態 | 必填 
+--- | --- | --- | --- 
+alg_name | 必須設定為 'T2I_Model' | String | V
+ref_model | 參考的 model name，例如 'ttt_t2i' | String | V
 weight | 設定 model 推薦項目 score 的權重，通常用於 [Ensemble](#ensemble)<br/>預設值為 1 | double |
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 true | boolean | 
 
