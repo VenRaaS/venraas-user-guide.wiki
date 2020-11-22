@@ -393,8 +393,20 @@ TagList 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，t
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
-logic_name | 必須設定為 'WhiteCategory' | String | V
-weight_of_alg_rec_gids_size | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
+logic_name | 必須設定為 'TagList' | String | V
+alg_list | 使用的 [模型演算法 Alg](#模型演算法-alg) 清單 | List<Object> | V | 
+num_of_ref_tag | 參考 ref_info 項目的數量<br/>預設值為 Integer.MAX_VALUE | int | 
+random_ref_tag_order | 隨機或依排列順序選取 ref_info 項目<br/>預設值為 true | boolean | 
+max_size_of_rec_item_per_alg | 限制每個模型演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
+weight_of_topk | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
+append_current_item_tag_list_to_ref_tag_list | 是否將當下 item 的 tag 加到 ref_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+i2t_ref_model | 參考 ref_info 項目的數量<br/>預設值為 "i2t" | String | 
+append_current_user_tag_list_to_ref_tag_list | 是否將當下 user 的 tag 加到 ref_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+u2t_ref_model | 參考 ref_info 項目的數量<br/>預設值為 "u2t" | String | 
+add_rescore_tag_list_score | 是否要將 rescore tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+weight_of_rescore_tag_list_score | rescore tag score 權重<br/>預設值為 100 | double |  
+use_all_alg_rec_gids | 是否參考所有模型演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
+sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
 
 ### Logic 'Group_FavorCateg'
