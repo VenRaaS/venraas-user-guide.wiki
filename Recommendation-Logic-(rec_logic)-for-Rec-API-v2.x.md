@@ -345,7 +345,7 @@ max_size_of_rec_item_per_op | 限制每個歷程參考每個模型演算法可�
 group_category_code_le | 參考第幾層的 category_code 進行 grouping，用來限制每個 group 的商品數<br/>預設值為 "" (表示不做 grouping) | String | 
 max_size_of_rec_item_per_group | 限制每個 group 的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
 add_rescore_tag_list_score | 是否要將 rescore tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
-rescore_tag_list_score_weight | rescore tag score 權重<br/>預設值為 100 | double |  
+weight_of_rescore_tag_list_score | rescore tag score 權重<br/>預設值為 100 | double |  
 use_all_alg_rec_gids | 是否參考所有模型演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
