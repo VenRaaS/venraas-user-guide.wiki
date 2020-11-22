@@ -46,11 +46,11 @@ filter_out_non_repurchase_items | 是否過濾掉 user 已買過且一段時間�
 repurchase_items_consider_category_le | 過濾不會重複購買推薦項目時，參考的類別階層(category_le)<br/>預設值為 "3" | String | 
 repurchase_items_also_consider_ref_info | 過濾不會重複購買推薦項目時，是否也考慮 Rec API 傳入之 ref_info<br/>預設值為 false | boolean | 
 filter_out_last_60_unfav_items | 是否過濾近 60 個 [unfavadd](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-action) 商品<br/>預設值為 false | boolean | 
-detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 user 的歷程 key_tag 並加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+detect_goods_name_key_tag_list_by_click_stream | 是否從瀏覽歷程偵測 user 的歷程 key_tag 並加到 rescore_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 detect_goods_name_key_tag_list_ref_cs_num | 偵測歷程 key_tag 的歷程參考數量<br/>預設值為 5，通常用於 [Tag Re-Order](#tag-re-order) | int | 
 goods_name_key_tag_list_min_sup | 偵測歷程 key_tag 的 min support，min support 越大，產生的 key_tag 會越少但越精準<br/>預設值為 0.6，通常用於 [Tag Re-Order](#tag-re-order) | double | 
-add_current_item_tag_list_to_key_tag_list | 是否將當下 item 的 tag 加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
-add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 key_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+add_current_item_tag_list_to_rescore_tag_list | 是否將當下 item 的 tag 加到 rescore_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+add_current_user_tag_list_to_rescore_tag_list | 是否將當下 user 的 tag 加到 rescore_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 
 
 ### 一個 Rec_logic 範例
@@ -296,7 +296,7 @@ Logic 可結合多個模型演算法依照特定推薦邏輯產生出 rec_items�
 ### Logic 'CurrentItem'
 
 #### 邏輯說明
-參考目前頁面的資訊產生推薦項目，可透過 Rec API 參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個模型演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的模型演算法。<br/>
+參考目前頁面的資訊產生推薦項目，可透過 Rec API 參數 gid、categ_code 或 uid 傳入，依照 alg_list 內 Alg 的順序，從第一個模型演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的模型演算法。<br/>
 <br/>
 CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考 Rec API 傳入之參數(e.g. gid or categ_code)，先使用 Alg1 參考 current_item_info1 (e.g. gid) 產生 8 個 rec_gids，若不足 8 個模型演算法推薦項目，再使用 Alg2 參考 current_item_info2 (e.g. categ_code) 產生 8 個模型演算法推薦項目，最後會被推薦出來的 rec_items 會有 7 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。因 topk 設為 8，但 CurrentItem 實際只產生出 7 個 rec_items，剩下的 1 個 rec_items 將由後續的 Logic 產生。<br/>
 
@@ -308,8 +308,8 @@ CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8
 logic_name | 必須設定為 'CurrentItem' | String | V
 alg_list | 使用的 [模型演算法 Alg](#模型演算法-alg) 清單 | List<Object> | V | 
 weight_of_alg_rec_gids_size | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
-add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
-key_tag_list_score_weight | key tag score 權重<br/>預設值為 100  | double |  
+add_rescore_tag_list_score | 是否要將 rescore tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+rescore_tag_list_score_weight | rescore tag score 權重<br/>預設值為 100  | double |  
 use_all_alg_rec_gids | 是否參考所有模型演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
@@ -343,8 +343,8 @@ weight_of_alg_rec_gids_size | 調整模型演算法推薦項目數量的權重�
 max_size_of_rec_item_per_op | 限制每個歷程參考每個模型演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
 group_category_code_le | 參考第幾層的 category_code 進行 grouping，用來限制每個 group 的商品數<br/>預設值為 "" (表示不做 grouping) | String | 
 max_size_of_rec_item_per_group | 限制每個 group 的商品數<br/>預設值為 Integer.MAX_VALUE | int | 
-add_key_tag_list_score | 是否要將 key tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
-key_tag_list_score_weight | key tag score 權重<br/>預設值為 100 | double |  
+add_rescore_tag_list_score | 是否要將 rescore tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+rescore_tag_list_score_weight | rescore tag score 權重<br/>預設值為 100 | double |  
 use_all_alg_rec_gids | 是否參考所有模型演算法推薦項目，通常用於 [Ensemble](#ensemble)。<br/>預設值為 false | boolean | 
 sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false | boolean | 
 
@@ -497,8 +497,8 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
             ],
             "weight_of_alg_rec_gids_size":15,
             "use_all_alg_rec_gids":true,
-            "add_key_tag_list_score":true, ---------------------- (1)
-            "key_tag_list_score_weight":100, -------------------- (2)
+            "add_rescore_tag_list_score":true, ------------------ (1)
+            "rescore_tag_list_score_weight":100, ---------------- (2)
             "sort_by_score":true -------------------------------- (3)
          },
          {
@@ -509,10 +509,10 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
    }
 }
 ```
-(1) add_key_tag_list_score 設定為 true，將 key_tag 的分數加到推薦項目的分數上<br/>
-(2) key_tag_list_score_weight 用來設定 tag 分數的權重，tag score = tag score * key_tag_list_score_weight<br/>
-(3) sort_by_score 設定為 true，讓推薦項目根據加上 key_tag score 的分數排序<br/>
-(4) 若 detect_goods_name_key_tag_list_by_click_stream 設定為 true，可從瀏覽歷程偵測 user 的歷程 key_tag 並加到 key_tag list<br/>
+(1) add_rescore_tag_list_score 設定為 true，將 rescore_tag 的分數加到推薦項目的分數上<br/>
+(2) rescore_tag_list_score_weight 用來設定 tag 分數的權重，tag score = tag score * rescore_tag_list_score_weight<br/>
+(3) sort_by_score 設定為 true，讓推薦項目根據加上 rescore_tag score 的分數排序<br/>
+(4) 若 detect_goods_name_rescore_tag_list_by_click_stream 設定為 true，可從瀏覽歷程偵測 user 的歷程 rescore_tag 並加到 rescore_tag list<br/>
 
 ## 補充說明
 
