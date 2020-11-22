@@ -384,11 +384,11 @@ logic_name | 必須設定為 'GlobalTP' | String | V
 ### Logic 'TagList'
 
 #### 邏輯說明
-參考 Rec API 參數傳入之 tag 使用 T2I_Model 產生推薦項目。<br/>
+參考 Tag 的資訊產生推薦項目，可透過 Rec API 參數 ref_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個模型演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的模型演算法。<br/>
 <br/>
-WhiteCategory 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，w_categ_info 的數量為 2，C2I_Model 會同時參考 2 個 w_categ_info，採平均分配的方式決定每個 w_categ_info 參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 w_categ_info 最多會採用 4 個 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid14、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。<br/>
+TagList 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，tag 的數量為 2，每個 Alg 會同時參考 2 個 tag 項目，採平均分配的方式決定每個 tag 項目參考的 rec_gids 數量，即 8 / 2 = 4 (無條件進位取 4)，每個 tag 項目最多會採用 4 個 rec_gids，Alg1 因為只產生了 7 個 rec_gids，不足 8 個，再以同樣方式繼續使用 Alg2 產生 rec_gids，最後會被推薦出來的 rec_items 共有 8 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23、rec_gid24 及 rec_gid31。<br/>
 
-![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example7.JPG)<br/>
+![](https://raw.githubusercontent.com/VenRaaS/venraas-user-guide/master/img/redis_ref_model_example11.JPG)<br/>
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
