@@ -512,7 +512,7 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
             "weight_of_alg_rec_gids_size":15,
             "use_all_alg_rec_gids":true,
             "add_rescore_tag_list_score":true, ------------------ (1)
-            "rescore_tag_list_score_weight":100, ---------------- (2)
+            "weight_of_rescore_tag_list_score":100, ------------- (2)
             "sort_by_score":true -------------------------------- (3)
          },
          {
@@ -524,7 +524,7 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
 }
 ```
 (1) add_rescore_tag_list_score 設定為 true，將 rescore_tag 的分數加到推薦項目的分數上<br/>
-(2) rescore_tag_list_score_weight 用來設定 tag 分數的權重，tag score = tag score * rescore_tag_list_score_weight<br/>
+(2) weight_of_rescore_tag_list_score 用來設定 tag 分數的權重，tag score = tag score * rescore_tag_list_score_weight<br/>
 (3) sort_by_score 設定為 true，讓推薦項目根據加上 rescore_tag score 的分數排序<br/>
 (4) 若 detect_goods_name_rescore_tag_list_by_click_stream 設定為 true，可從瀏覽歷程偵測 user 的歷程 rescore_tag 並加到 rescore_tag list<br/>
 
