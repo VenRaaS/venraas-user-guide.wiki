@@ -87,10 +87,6 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
             "sort_by_score":false
          },
          {
-            "logic_name":"WhiteCategory",
-            "weight_of_alg_rec_gids_size":1.5
-         },
-         {
             "logic_name":"GlobalTP"
          }
       ],
