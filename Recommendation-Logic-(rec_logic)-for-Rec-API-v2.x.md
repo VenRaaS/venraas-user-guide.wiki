@@ -94,7 +94,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_non_repurchase_items": true ------------------- (7)
+      "random_by_vig": true ------------------------------------- (7)
    }
 }
 ```
