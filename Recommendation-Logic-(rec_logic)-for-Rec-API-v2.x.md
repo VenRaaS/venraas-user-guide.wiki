@@ -401,9 +401,9 @@ num_of_ref_tag | 參考 ref_info 項目的數量<br/>預設值為 Integer.MAX_VA
 random_ref_tag_order | 隨機或依排列順序選取 ref_info 項目<br/>預設值為 true | boolean | 
 max_size_of_rec_item_per_alg | 限制每個模型演算法可推薦出的商品個數<br/>預設值為 Integer.MAX_VALUE | int | 
 weight_of_topk | 調整模型演算法推薦項目數量的權重，參考[推薦項目數量權重調整機制](#推薦項目數量權重調整機制)<br/>預設值為 1 | double | 
-append_current_item_tag_list_to_ref_tag_list | 是否將當下 item 的 tag 加到 ref_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+append_current_item_tag_list_to_ref_tag_list | 是否將當下 item 的 tag 加到 ref_tag list<br/>預設值為 false | boolean | 
 i2t_ref_model | 啟用 append_current_item_tag_list_to_ref_tag_list 時，參考的 i2t_ref_model<br/>預設值為 "i2t" | String | 
-append_current_user_tag_list_to_ref_tag_list | 是否將當下 user 的 tag 加到 ref_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+append_current_user_tag_list_to_ref_tag_list | 是否將當下 user 的 tag 加到 ref_tag list<br/>預設值為 false | boolean | 
 u2t_ref_model | 啟用 append_current_user_tag_list_to_ref_tag_list 時，參考的 u2t_ref_model<br/>預設值為 "u2t" | String | 
 add_rescore_tag_list_score | 是否要將 rescore tag score 加到原有 score，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 weight_of_rescore_tag_list_score | rescore tag score 權重<br/>預設值為 100 | double |  
@@ -416,7 +416,7 @@ sort_by_score | 根據 score 對推薦清單進行排序<br/>預設值為 false 
 #### 邏輯說明
 參考使用者的線上歷程產生樓層推薦，樓層推薦包含樓層的排序及各樓層的推薦商品。<br/>
 <br/>
-樓層的排序會參考使用者的短期歷程(近15步商品頁及分類頁歷程)及長期歷程(歷程池中的所有歷程)進行彙整，彙整出 user 的偏好類別及偏好樓層，依 user 的樓層偏好程度將樓層由上到下排列。每個樓層內的推薦商品會參考 user 的偏好類別產生推薦。<br/>
+樓層的排序會參考使用者在歷程池中的所有歷程進行彙整，彙整出 user 的偏好類別及偏好樓層，依 user 的樓層偏好程度將樓層由上到下排列。每個樓層內的推薦商品會參考 user 的偏好類別產生推薦。<br/>
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
