@@ -85,18 +85,14 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
             "sort_by_score":false
          },
          {
-            "logic_name":"WhiteCategory",
-            "weight_of_alg_rec_gids_size":1.5
-         },
-         {
             "logic_name":"GlobalTP"
          }
       ],
-      "filter_out_non_repurchase_items": true ------------------- (7)
+      "random_by_vig": true ------------------------------------- (7)
    }
 }
 ```
-(1) 透過 'logic_list' 設定要使用的 Logic，此 rec_logic 會依序使用 CurrentItem、WhiteCategory 及 GlobalTP 這三個 Logic<br/>
+(1) 透過 'logic_list' 設定要使用的 Logic，此 rec_logic 會依序使用 CurrentItem 及 GlobalTP 這兩個 Logic<br/>
 (2) 選擇使用 Logic 'CurrentItem'<br/>
 (3) 透過 'alg_list' 設定要使用的 Alg，此 rec_logic 會依序使用 I2I_Model、I2I_Model、C2I_Model 及 CP2I_Model 這四個 Alg<br/>
 (4) 選擇使用 Alg 'I2I_Model'<br/>
