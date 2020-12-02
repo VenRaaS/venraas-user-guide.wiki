@@ -94,7 +94,7 @@ random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<b
    }
 }
 ```
-(1) 透過 'logic_list' 設定要使用的 Logic，此 rec_logic 會依序使用 CurrentItem、WhiteCategory 及 GlobalTP 這三個 Logic<br/>
+(1) 透過 'logic_list' 設定要使用的 Logic，此 rec_logic 會依序使用 CurrentItem 及 GlobalTP 這兩個 Logic<br/>
 (2) 選擇使用 Logic 'CurrentItem'<br/>
 (3) 透過 'alg_list' 設定要使用的 Alg，此 rec_logic 會依序使用 I2I_Model、I2I_Model、C2I_Model 及 CP2I_Model 這四個 Alg<br/>
 (4) 選擇使用 Alg 'I2I_Model'<br/>
