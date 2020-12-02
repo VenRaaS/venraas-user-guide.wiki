@@ -256,7 +256,7 @@ Logic 可結合多個模型演算法依照特定推薦邏輯產生出 rec_items�
 ### Logic 'CurrentItem'
 
 #### 邏輯說明
-參考目前頁面的資訊產生推薦項目，可透過 Rec API 參數 gid、categ_code、uid 或 key_tag_list 傳入，依照 alg_list 內 Alg 的順序，從第一個模型演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的模型演算法。<br/>
+參考目前頁面的資訊產生推薦項目，可透過 Rec API 參數 gid、categ_code 或 uid 傳入，依照 alg_list 內 Alg 的順序，從第一個模型演算法開始使用，若已經產生出足夠的推薦項目，便會停止參考後續的模型演算法。<br/>
 <br/>
 CurrentItem 產生推薦清單的方式以下圖做說明，假設 topk 設為 8，參考 Rec API 傳入之參數(e.g. gid or categ_code)，先使用 Alg1 參考 current_item_info1 (e.g. gid) 產生 8 個 rec_gids，若不足 8 個模型演算法推薦項目，再使用 Alg2 參考 current_item_info2 (e.g. categ_code) 產生 8 個模型演算法推薦項目，最後會被推薦出來的 rec_items 會有 7 個，依序為 rec_gid11、rec_gid12、rec_gid13、rec_gid21、rec_gid22、rec_gid23 及 rec_gid24。因 topk 設為 8，但 CurrentItem 實際只產生出 7 個 rec_items，剩下的 1 個 rec_items 將由後續的 Logic 產生。<br/>
 
