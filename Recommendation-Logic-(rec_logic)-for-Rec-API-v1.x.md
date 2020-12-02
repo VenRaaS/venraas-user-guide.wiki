@@ -62,7 +62,7 @@ add_current_user_tag_list_to_key_tag_list | 是否將當下 user 的 tag 加到 
             "alg_list":[ ---------------------------------------- (3)
                {
                   "alg_name":"I2I_Model", ----------------------- (4)
-                  "ref_model":"cooc_pn",
+                  "ref_model":"cvpn_i2i",
                   "random_by_vig":false ------------------------- (5)
                },
                {
