@@ -254,3 +254,21 @@ EDM_YN | Y, N 是否接收eDM (ex: Y=yes, N=no) | v [for eDM]
 RETA_YN | Y,N 是否接收Retargeting (ex: Y=yes, N=no) | v [for Retargeting]
 EMAIL | 電子郵件地址 | v [for eDM,Retargeting]
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
+
+##### goods2tag - 商品標籤附屬檔 (optional)
+| **Column name** | **Description**                                                                    | **Required** |
+| --------------- | ---------------------------------------------------------------------------------- | ------------ |
+| gid             | 商品代碼                                                                               | v            |
+| field           | tag 的類別，<br>例如：brand, module, year, …                                              | v            |
+| tag_id          | tag 的標籤代碼，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤代碼需要對應一致，<br>例如：TOYOTA, RAV4, … | v            |
+| update_time     | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)                             | v            |
+
+
+
+##### uid2tag - 使用者標籤附屬檔  (optional)
+| **Column name** | **Description**                                                                    | **Required** |
+| --------------- | ---------------------------------------------------------------------------------- | ------------ |
+| uid             | 商品代碼                                                                               | v            |
+| field           | tag 的類別，<br>例如：brand, module, year, …                                              | v            |
+| tag_id          | tag 的標籤代碼，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤代碼需要對應一致，<br>例如：TOYOTA, RAV4, … | v            |
+| update_time     | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)                             | v            |
