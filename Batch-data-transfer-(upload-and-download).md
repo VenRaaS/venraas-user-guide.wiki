@@ -21,6 +21,8 @@
     * [GoodsCateCode.tsv](#goodscatecodetsv)
     * [OrderList_${yyyyMMdd}.tsv](#orderlist_yyyymmddtsv)
     * [Customer.tsv](#customertsv-optional)
+    * [goods2tag.tsv](#goods2tagtsv-optional)
+    * [uid2tag.tsv](#uid2tagtsv-optional)
 
 ## Overview
 ![](https://storage.googleapis.com/venraas-github/img/raas_bdt.PNG)
@@ -255,7 +257,8 @@ RETA_YN | Y,N 是否接收Retargeting (ex: Y=yes, N=no) | v [for Retargeting]
 EMAIL | 電子郵件地址 | v [for eDM,Retargeting]
 UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26) | v
 
-##### goods2tag - 商品標籤附屬檔 (optional)
+##### goods2tag.tsv (optional)
+定義：商品標籤附屬檔 
 | **Column name** | **Description**                                                                    | **Required** |
 | --------------- | ---------------------------------------------------------------------------------- | ------------ |
 | gid             | 商品代碼                                                                               | v            |
@@ -265,7 +268,8 @@ UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09
 
 
 
-##### uid2tag - 使用者標籤附屬檔  (optional)
+##### uid2tag.tsv (optional)
+定義：使用者標籤附屬檔 
 | **Column name** | **Description**                                                                    | **Required** |
 | --------------- | ---------------------------------------------------------------------------------- | ------------ |
 | uid             | 商品代碼                                                                               | v            |
