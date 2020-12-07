@@ -262,8 +262,8 @@ UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09
 | **Column name** | **Description**                                                                    | **Required** |
 | --------------- | ---------------------------------------------------------------------------------- | ------------ |
 | gid             | 商品代碼                                                                               | v            |
-| field           | tag 的類別，<br>例如：brand, module, year, …                                              | v            |
-| tag_id          | tag 的標籤代碼，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤代碼需要對應一致，<br>例如：TOYOTA, RAV4, … | v            |
+| field           | 標籤 的類別，<br>例如：brand, module, year, …                                              | v            |
+| tag_id          | 標籤 的代碼，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤代碼需要對應一致，<br>例如：TOYOTA, RAV4, … | v            |
 | update_time     | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)                             | v            |
 
 
@@ -272,7 +272,7 @@ UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09
 定義：使用者標籤附屬檔 
 | **Column name** | **Description**                                                                    | **Required** |
 | --------------- | ---------------------------------------------------------------------------------- | ------------ |
-| uid             | 商品代碼                                                                               | v            |
-| field           | tag 的類別，<br>例如：brand, module, year, …                                              | v            |
-| tag_id          | tag 的標籤代碼，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤代碼需要對應一致，<br>例如：TOYOTA, RAV4, … | v            |
+| uid             | 客編                                                                               | v            |
+| field           | 標籤 的類別，<br>例如：brand, module, year, …                                              | v            |
+| tag_id          | 標籤 的代碼，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤代碼需要對應一致，<br>例如：TOYOTA, RAV4, … | v            |
 | update_time     | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)                             | v            |
