@@ -261,8 +261,8 @@ UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09
 定義：商品標籤附屬檔 
 | **Column name** | **Description**                                                                    | **Required** |
 | --------------- | ---------------------------------------------------------------------------------- | ------------ |
-| gid             | 商品代碼,                                                                               | v            |
-| field           | 標籤 的欄位，<br>例如：brand, model, year, …                                              | v            |
+| gid             | 商品代碼                                                                               | v            |
+| field           | 標籤 欄位，<br>例如：brand, model, year, tag_id, …                                              | v            |
 | value          | 標籤 值，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤值需要對應一致，<br>例如：TOYOTA, RAV4, … | v            |
 | update_time     | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)                             | v            |
 
@@ -272,7 +272,7 @@ UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09
 定義：使用者標籤附屬檔 
 | **Column name** | **Description**                                                                    | **Required** |
 | --------------- | ---------------------------------------------------------------------------------- | ------------ |
-| uid             | 客編,                                                                               | v            |
-| field           | 標籤 的欄位，<br>例如：brand, model, year, …                                              | v            |
+| uid             | 客編                                                                               | v            |
+| field           | 標籤 欄位，<br>例如：brand, model, year, AA123, …                                              | v            |
 | value          | 標籤 值，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤值需要對應一致，<br>例如：TOYOTA, RAV4, … | v            |
 | update_time     | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)                             | v            |
