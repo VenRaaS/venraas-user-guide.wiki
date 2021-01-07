@@ -296,20 +296,20 @@ recomd_id | recommendation id
 took| how many milliseconds the major recommendation process took to execute
 timed_out| whether the major recommendation process timed out (default timeout is 1000ms)
 recomd_list | an array which contains recommendation items
-id | the id of rec_item
-name | the name of rec_item
-score | the score of rec_item
-sale_price | the sale_price of rec_item
+id | the id of return object
+name | the name of return object
+score | the score of return object
+sale_price | the sale_price of return object
 category_code | the category code which item belongs to
-goods_page_url | the goods_page_url of rec_item
-goods_img_url | the goods_img_url of rec_item
+goods_page_url | the goods_page_url of return object
+goods_img_url | the goods_img_url of return object
 msg | the major method text of the recommendation
 msg_type | the major method type of the recommendation
 msg_score | the score of major method
 why | recommendation reason
 ref_item_list | the reference items are used in recommendation process
-rescore_key_tag_list | the tags are used in rescore process
-group_id | the group_id of rec_item
+rescore_tag_list | the rescore tags are used in recommendation process
+group_id | the group_id of return object
 field | the field of tag
 value | the value of tag
 
