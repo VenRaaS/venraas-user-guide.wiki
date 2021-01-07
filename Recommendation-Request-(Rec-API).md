@@ -225,7 +225,7 @@ rec_code | recommendation code | string | |
 w_categ_info | white category code, the recommendation items must belong to the $w_categ_code | object array | | the code should belongs with the direct ancestor of the $categ_code
 b_categ_info | black category code, the recommendation items can't be derived from the $b_categ_code | object array | | 
 ref_tag_list | reference tag list | object array | | 
-rescore_tag_list | tag list for rescore | object array | | 
+rescore_tag_list | tag list for rescoring | object array | | 
 topk | number of response objects | number | 15 | v
 geo_lat | Latitude of the device | number | |
 geo_lon | Longitude of the device | number | |
@@ -309,6 +309,8 @@ msg_score | the score of major method
 why | recommendation reason
 ref_item_list | the list of reference items is used in recommendation process
 group_id | the group_id of rec_item
+field | the field of tag
+value | the value of tag
 
 
 ### DHermes
