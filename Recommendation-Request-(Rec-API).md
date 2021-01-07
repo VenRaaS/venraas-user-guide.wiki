@@ -307,7 +307,8 @@ msg | the major method text of the recommendation
 msg_type | the major method type of the recommendation
 msg_score | the score of major method
 why | recommendation reason
-ref_item_list | the list of reference items is used in recommendation process
+ref_item_list | the reference items are used in recommendation process
+rescore_key_tag_list | the tags are used in rescore process
 group_id | the group_id of rec_item
 field | the field of tag
 value | the value of tag
