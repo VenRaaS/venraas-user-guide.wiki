@@ -357,25 +357,25 @@ the action won't be sent to server immediately until `venraas.tracking('send');`
 
 ##### definition of action
 
-Code | Name | Description
---- | --- | --- 
-pageload | browsing general page | 瀏覽一般網頁
-cartload | browsing shopping cart page | 瀏覽購物車網頁
+Code | Name | Description | Require
+--- | --- | --- | ---
+pageload | browsing general page | 瀏覽一般網頁 | V
+cartload | browsing shopping cart page | 瀏覽購物車網頁 | V
 orderload | browsing order/checkout page | 瀏覽結帳網頁
-reccall | log recomd_id into the field of \"now_rec\" | 記錄本次推薦ID
-po | posting | 撰寫/發表內容
-rep | replying | 回應內容
-favadd | mark an item as favorite | 將商品標記為喜愛
-favrm | remove item from favorite set | 將商品移從喜愛標記
-unfavadd | mark an item as unfavorite | 將商品標記為不喜愛
-unfavrm | remove item from unfavorite set | 將商品移除不喜愛標記
-follow | follow an item | 將商品加入追蹤清單
-followrm | remove an item from following list | 將商品從追蹤清單移除
-cartadd | add item into shopping cart | 將商品加入購物車
-cartrm | remove item from shopping cart | 將商品從購物車移除
-checkout | checkout order | 結帳行為
-login | login page | 帳號登入
-logout | logout page | 帳號登出
+reccall | log recomd_id into the field of \"now_rec\" | 記錄本次推薦ID | V
+po | posting | 撰寫/發表內容 |
+rep | replying | 回應內容 |
+favadd | mark an item as favorite | 將商品標記為喜愛 | 
+favrm | remove item from favorite set | 將商品移從喜愛標記 | 
+unfavadd | mark an item as unfavorite | 將商品標記為不喜愛 |
+unfavrm | remove item from unfavorite set | 將商品移除不喜愛標記 |
+follow | follow an item | 將商品加入追蹤清單 |
+followrm | remove an item from following list | 將商品從追蹤清單移除 |
+cartadd | add item into shopping cart | 將商品加入購物車 | V
+cartrm | remove item from shopping cart | 將商品從購物車移除 |
+checkout | checkout order | 結帳行為 | V
+login | login page | 帳號登入 |
+logout | logout page | 帳號登出 |
 
 ##### definition of page type
 
