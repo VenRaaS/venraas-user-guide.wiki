@@ -362,7 +362,7 @@ Code | Name | Description | Require
 pageload | browsing general page | 瀏覽一般網頁 | V
 cartload | browsing shopping cart page | 瀏覽購物車網頁 | V
 orderload | browsing order/checkout page | 瀏覽結帳網頁
-reccall | log recomd_id into the field of \"now_rec\" | 記錄本次推薦ID | V
+reccall | log recomd_id into the field of \"now_rec\" | 記錄本次推薦ID | V 
 po | posting | 撰寫/發表內容 |
 rep | replying | 回應內容 |
 favadd | mark an item as favorite | 將商品標記為喜愛 | 
@@ -379,18 +379,18 @@ logout | logout page | 帳號登出 |
 
 ##### definition of page type
 
-Code | Name | Description
---- | --- | --- 
-p | portal | 網站入口首頁
-hap | hall page | 各大館的首頁
-cap | category page | 分類頁面
-gop | good page | 單一商品頁面
-scp | shopping cart page | 購物車頁面
-orp | order/checkout page | 訂單結帳完成頁
-edm | edm page | edm 頁面
-sep | search page | 搜尋頁面
-login | login page | 帳號登入頁面
-logout | logout page | 帳號登出頁面
+Code | Name | Description | Require
+--- | --- | --- | ---
+p | portal | 網站入口首頁 | V
+hap | hall page | 各大館的首頁 |
+cap | category page | 分類頁面 | V
+gop | good page | 單一商品頁面 | V
+scp | shopping cart page | 購物車頁面 | V
+orp | order/checkout page | 訂單結帳完成頁 | V
+edm | edm page | edm 頁面 |
+sep | search page | 搜尋頁面 | 
+login | login page | 帳號登入頁面 | 
+logout | logout page | 帳號登出頁面 |
 
 
 ##### definition of device type
