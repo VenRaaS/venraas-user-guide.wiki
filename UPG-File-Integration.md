@@ -17,8 +17,8 @@
 # Input File Spec
 ## **user_prefer_goods**
 - File Name: **user_prefer_goods.tsv** (Required)
-- All upload table are `**with title headline**`
-- Data column definition:
+  - All upload table are `**with title headline**`
+  - Data column definition:
 
 | **Column**  | **Description**                           | **Required** | **Sample**                       |
 | ----------- | ----------------------------------------- | ------------ | -------------------------------- |
