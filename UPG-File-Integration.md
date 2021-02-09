@@ -16,7 +16,7 @@
 
 # Input File Spec
 ## **user_prefer_goods**
-- File Name: **user_prefer_goods.tsv**
+- File Name: **user_prefer_goods.tsv** (Required)
 - All upload table are `**with title headline**`
 - Data column definition:
 
@@ -31,7 +31,7 @@
 
 ## **goods_promo**
 - 記錄目前正在促銷的清單，推薦清單將會參考促銷商品優先排序
-- File Name: **goods_promo.tsv**
+- File Name: **goods_promo.tsv** (Optional)
   - All upload table are `**with title headline**`
   - Data column definition:
 
@@ -47,7 +47,7 @@
 # Feedback File Spec
 ## **recomduse_history**
 - 記錄實際發送清單
-- File Name: **recomduse_history.tsv**
+- File Name: **recomduse_history.tsv** (Optional)
   - All upload table are `**with title headline**`
   - Data column definition:
 
