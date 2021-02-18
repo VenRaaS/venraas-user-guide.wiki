@@ -144,6 +144,7 @@ Kindly note that system accepts **update request once per 10 minutes**, the exce
 |                 | Shell command                   | packs local directory                | Google Storage Path                                           |
 | --------------- | ------------------------------- | ------------------------------------ | ------------------------------------------------------------- |
 | upg             | `./retargeting_upg.sh upload`   | `retargeting/upg/input`              | `gs://ven-cust-$CODENAME/retargeting/upg/input/`              |
+|                 | `./retargeting_upg.sh feedback` | `retargeting/upg/feedback`           | `gs://ven-cust-$CODENAME/retargeting/upg/feedback/`              |
 |                 | `./retargeting_upg.sh download` | `retargeting/upg/output`             | `gs://ven-cust-$CODENAME/retargeting/upg/output/`             |
 | edm             | `./retargeting_edm.sh upload`   | `retargeting/edm/input`              | `gs://ven-cust-$CODENAME/retargeting/edm/input/`              |
 |                 | `./retargeting_edm.sh download` | `retargeting/edm/output`             | `gs://ven-cust-$CODENAME/retargeting/edm/output/`             |
