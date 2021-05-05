@@ -6,7 +6,7 @@
       * [Portal page](#portal-page---rec_typeclickstream-rec_posp)
       * [Category page](#category-page---rec_typeclickstream-rec_poscap)
       * [Goods page](#goods-page---rec_typealsoview-rec_posgop)
-      * [Cover Recommendation](#goods-page---rec_typealsoview-rec_posgop)
+      * [Cover Recommendation](#cover-recommendation---rec_typecoverrec)
     * [Advance](#advanced)
       * [Category page (Leaf)](#category-page-leaf---rec_typeclickstream-rec_poscap_leaf)
       * [Goods page (Click Stream)](#goods-page-click-stream---rec_typeclickstream-rec_posgop_cs)
