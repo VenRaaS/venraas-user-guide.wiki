@@ -90,7 +90,7 @@ https://apih.venraas.tw/hermes/api/goods/rank
 ```
 
 
-###### Cover Recommendation - rec_type="CoverRec"
+###### Cover Recommendation - rec_type="CoverRec", rec_pos="cover_rec"
 ```
 POST
 https://apih.venraas.tw/hermes/api/goods/rank
