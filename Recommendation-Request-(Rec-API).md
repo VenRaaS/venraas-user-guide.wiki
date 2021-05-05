@@ -95,6 +95,7 @@ POST
 https://apih.venraas.tw/hermes/api/goods/rank
 
 {
+    "rec_pos":"cover_rec",
     "rec_type":"CoverRec",
     "token":"${token_value}",
     "topk":60
