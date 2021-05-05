@@ -88,6 +88,20 @@ https://apih.venraas.tw/hermes/api/goods/rank
 }
 ```
 
+
+###### Cover Recommendation - rec_type="CoverRec"
+```
+POST
+https://apih.venraas.tw/hermes/api/goods/rank
+
+{
+    "rec_type":"CoverRec",
+    "token":"${token_value}",
+    "topk":60
+}
+```
+
+
 ##### Advanced
 
 ###### Portal page - rec_type="ClickStream", rec_pos="p_more"
