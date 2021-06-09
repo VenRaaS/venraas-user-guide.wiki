@@ -263,8 +263,8 @@ UPDATE_TIME | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09
 | **Column name** | **Description**                                                                    | **Required** |
 | --------------- | ---------------------------------------------------------------------------------- | ------------ |
 | gid             | 商品代碼                                                                               | v            |
-| field           | 標籤 欄位，<br>例如：brand, model, year, tag_id, …                                              | v            |
-| value          | 標籤 值，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤值需要對應一致，<br>例如：TOYOTA, RAV4, AA123, … | v            |
+| field           | 標籤 欄位，<br>例如：brand, model, year, tag_id,size_id …                                              | v            |
+| value          | 標籤 值，<br>格式：string<br>註：uid2tag 與 good2tag 指標籤值需要對應一致，<br>例如：TOYOTA, RAV4, AA123, AA0101-M … | v            |
 | update_time     | 更新時間(時間格式yyyy-MM-dd hh:mm:ss, EX: 2015-01-01 12:09:26)                             | v            |
 
 
