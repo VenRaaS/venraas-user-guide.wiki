@@ -223,7 +223,7 @@ GET
 https://apih.venraas.tw/hermes/api/goods/rank?rec_pos=p&rec_type=ClickStream&ven_session=00032e56-3624-45e8-991a-7cf8602e1c45.api-group-pxc920170213.se&ven_guid=c4539880-71cb-4ac2-8720-890651b8a10a.api-group-n9t320150822&device=pc&token=${token_value}&topk=10&uid=w%2BTHTJbJd1uDNYJttgytCw==
 ```
 
-url should be encoded, ie. '+' => '%2B'
+url should be encoded, e.g. '+' => '%2B'
 
 #### Parameters definition
 Name| Description | Json type | Default | Required
