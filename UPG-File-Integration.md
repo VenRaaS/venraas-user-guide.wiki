@@ -79,7 +79,7 @@
 | alg_code    | 方法組合的邏輯，                                                                           | 1_AR_order_promote      |
 | upg_id      | 此檔推薦的唯一編號 unique id                                                                |                         |
 | group_key   | A/B Testing 使用的控制組觀察組識別頻道                                                          | ALL                     |
-| url_para    | - Base64 Encode (upg_ID,uid,group_key)，- 埋碼，eDM 產品 link url 的最後加上&edm_source= |                         |
+| hash_value    | - Base64 Encode (upg_ID,uid,group_key)，- 埋碼，eDM 產品 link url 的最後加上&edm_source= |                         |
 | update_time | data updated time                                                                                   | 2018-02-07 00:59:46.000 |
 
 
