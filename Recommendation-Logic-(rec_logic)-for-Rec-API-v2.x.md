@@ -19,6 +19,7 @@
   * [TagList](#logic-taglist)
   * [Group_FavorCateg](#logic-group_favorcateg)
   * [FavoriteCategory](#logic-favoritecategory)
+  * [GetItems_ESL2BoolQS](#logic-getitems_esl2boolqs)
 
 * [進階用法](#進階用法)
   * [Ensemble](#ensemble)
