@@ -437,7 +437,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 ### Logic 'GetItems_ESL2BoolQS'
 
 #### 邏輯說明
-參考使用者的線上瀏覽歷程推薦偏好類別(favorite category)。<br/>
+查詢 Elasticsearch 中帶有標籤(Tags)的商品，產生標籤搜尋推薦項目，欲查詢的語法可透過 Rec API 參數 query_string 傳入。<br/>
 
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
