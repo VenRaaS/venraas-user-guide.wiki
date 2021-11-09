@@ -442,7 +442,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 #### 邏輯參數
 參數名稱 | 說明 | 型態 | 必填 
 --- | --- | --- | --- 
-logic_name | 必須設定為 'FavoriteCategory' | String | V
+logic_name | 必須設定為 'GetItems_ESL2BoolQS' | String | V
 append_user_tags_to_query_string | 是否將 user tags 加入至 query_string 做搜尋<br/>預設值為 true | String |
 
 
