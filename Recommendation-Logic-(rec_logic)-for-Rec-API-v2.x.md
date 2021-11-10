@@ -19,7 +19,6 @@
   * [TagList](#logic-taglist)
   * [Group_FavorCateg](#logic-group_favorcateg)
   * [FavoriteCategory](#logic-favoritecategory)
-  * [GetItems_ESL2BoolQS](#logic-getitems_esl2boolqs)
 
 * [進階用法](#進階用法)
   * [Ensemble](#ensemble)
@@ -432,19 +431,6 @@ group_category_le | 統計偏好類別的 le<br/>預設值為 "3" | String |
 --- | --- | --- | --- 
 logic_name | 必須設定為 'FavoriteCategory' | String | V
 category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
-
-
-### Logic 'GetItems_ESL2BoolQS'
-
-#### 邏輯說明
-搜尋 Elasticsearch 中帶有標籤(Tags)的商品，產生標籤搜尋推薦項目，搜尋的語法可透過 Rec API 參數 query_string 傳入。<br/>
-
-#### 邏輯參數
-參數名稱 | 說明 | 型態 | 必填 
---- | --- | --- | --- 
-logic_name | 必須設定為 'GetItems_ESL2BoolQS' | String | V
-append_user_tags_to_query_string | 是否將 user tags 加入至 query_string 做搜尋<br/>預設值為 true | String |
-
 
 
 ### 進階用法
