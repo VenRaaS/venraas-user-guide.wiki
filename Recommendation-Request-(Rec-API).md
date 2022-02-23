@@ -240,6 +240,7 @@ rec_type | recommendation type | string | | v
 rec_code | recommendation code | string | |
 w_categ_info | white category code, the recommendation items must belong to the $w_categ_code | object array | | the code should belongs with the direct ancestor of the $categ_code
 b_categ_info | black category code, the recommendation items can't be derived from the $b_categ_code | object array | | 
+blocklist | block item list<br/>e.g."blocklist"=[{"id":"gid01"},{"categ_code":"categ_code01"}] | object array | | 
 ref_tag_list | reference tag list | object array | | 
 rescore_tag_list | tag list for rescoring | object array | | 
 topk | number of response objects | number | 15 | v
