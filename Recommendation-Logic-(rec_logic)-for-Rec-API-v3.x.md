@@ -444,6 +444,7 @@ category_le | 統計第幾層的偏好類別<br/>預設值為 "4" | String |
 --- | --- | --- | --- 
 logic_name | 必須設定為 'GetItems_ESL2BoolQS' | String | V
 append_user_tags_to_query_string | 是否將 user tags 加入至 query_string 做搜尋<br/>預設值為 true | String |
+u2t_ref_model | 啟用 append_user_tags_to_query_string 時，參考的 u2t_ref_model<br/>預設值為 "u2t" | String |
 min_score | 搜尋結果的分數至少要多少分才能成為標籤搜尋推薦項目<br/>預設值為 1.0 | Double |
 
 
