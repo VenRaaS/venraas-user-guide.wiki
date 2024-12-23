@@ -52,6 +52,7 @@ detect_goods_name_key_tag_list_ref_cs_num | 偵測歷程 key_tag 的歷程參考
 goods_name_key_tag_list_min_sup | 偵測歷程 key_tag 的 min support，min support 越大，產生的 key_tag 會越少但越精準<br/>預設值為 0.6，通常用於 [Tag Re-Order](#tag-re-order) | double | 
 add_current_item_tag_list_to_rescore_tag_list | 是否將當下 item 的 tag 加到 rescore_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 add_current_user_tag_list_to_rescore_tag_list | 是否將當下 user 的 tag 加到 rescore_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
+show_all_rescore_tag_list | 是否呈現所有 rescore_tag list，通常用於 [Tag Re-Order](#tag-re-order)<br/>預設值為 false | boolean | 
 random_by_vig | 是否啟用 [VIG 隨機換位機制](#vig-隨機換位機制)<br/>預設值為 false | boolean | 
 
 
