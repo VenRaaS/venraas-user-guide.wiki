@@ -505,6 +505,8 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
 ```
 {
    "rec_logic":{
+      "add_current_user_tag_list_to_rescore_tag_list": true, --- (1)
+      "show_all_rescore_tag_list": true, ----------------------- (2)
       "logic_list":[
          {
             "logic_name":"CurrentItem",
@@ -522,22 +524,24 @@ Tag Re-Order 是指參考「商品被標記的 tag (item-tag)」及「使用者�
             ],
             "weight_of_alg_rec_gids_size":15,
             "use_all_alg_rec_gids":true,
-            "add_rescore_tag_list_score":true, ------------------ (1)
-            "weight_of_rescore_tag_list_score":100, ------------- (2)
-            "sort_by_score":true -------------------------------- (3)
+            "add_rescore_tag_list_score":true, ------------------ (3)
+            "weight_of_rescore_tag_list_score":100, ------------- (4)
+            "sort_by_score":true -------------------------------- (5)
          },
          {
             "logic_name":"GlobalTP"
          }
       ],
-      "detect_goods_name_key_tag_list_by_click_stream":false ---- (4)
+      "detect_goods_name_key_tag_list_by_click_stream":false ---- (6)
    }
 }
 ```
-(1) add_rescore_tag_list_score 設定為 true，將 rescore_tag 的分數加到推薦項目的分數上<br/>
-(2) weight_of_rescore_tag_list_score 用來設定 tag 分數的權重，tag score = tag score * rescore_tag_list_score_weight<br/>
-(3) sort_by_score 設定為 true，讓推薦項目根據加上 rescore_tag score 的分數排序<br/>
-(4) 若 detect_goods_name_rescore_tag_list_by_click_stream 設定為 true，可從瀏覽歷程偵測 user 的歷程 rescore_tag 並加到 rescore_tag list<br/>
+(1) add_current_user_tag_list_to_rescore_tag_list 設定為 true，將 user 身上帶的 tag 加入 rescore_tag_list<br/>
+(2) show_all_rescore_tag_list 設定為 true，將呈現所有 show_all_rescore_tag_list；若設定為 false，只為呈現有 match 的 tag<br/>
+(3) add_rescore_tag_list_score 設定為 true，將 rescore_tag 的分數加到推薦項目的分數上<br/>
+(4) weight_of_rescore_tag_list_score 用來設定 tag 分數的權重，tag score = tag score * rescore_tag_list_score_weight<br/>
+(5) sort_by_score 設定為 true，讓推薦項目根據加上 rescore_tag score 的分數排序<br/>
+(6) 若 detect_goods_name_rescore_tag_list_by_click_stream 設定為 true，可從瀏覽歷程偵測 user 的歷程 rescore_tag 並加到 rescore_tag list<br/>
 
 ## 補充說明
 
